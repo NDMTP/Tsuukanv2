@@ -1,0 +1,13 @@
+[2026-04-20 10:09:59.1398] [ERROR] 取り込み設定ができていません。 - CtrlLib.ClsMsgBox.Init() 
+[2026-04-20 17:52:08.9281] [ERROR] System.Data.SqlClient.SqlException: 制約 'PK__trn_kenp__C378F318D2CAAB9C' の PRIMARY KEY 違反。オブジェクト 'dbo.trn_kenpin_add' には重複するキーを挿入できません。重複するキーの値は (101, 1) です。
+ステートメントは終了されました。 - CtrlLib.ClsMsgBox.ShowMessage() System.Data.SqlClient.SqlException (0x80131904): 制約 'PK__trn_kenp__C378F318D2CAAB9C' の PRIMARY KEY 違反。オブジェクト 'dbo.trn_kenpin_add' には重複するキーを挿入できません。重複するキーの値は (101, 1) です。
+ステートメントは終了されました。
+   場所 SmtLib.DataBaseObjects.SQLServer.ExecuteNonQuery(String query, SqlParameter[] params) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\99.SmtLib\00.DataBaseObjects\SQLServer.cs:行 243
+   場所 SmtLib.DataBaseObjects.SQLServer.ExecuteNonQuery(StringBuilder query, List`1 params) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\99.SmtLib\00.DataBaseObjects\SQLServer.cs:行 262
+   場所 DBLib.MSSQL.dbBase`1.INSERT(Boolean isIdentity) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\MSSQL\dbBase.cs:行 243
+   場所 HanyoKenpinLib.Classes.clsImport.Execute(String file_path, Boolean impadd, Boolean header) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Classes\clsImport.cs:行 211
+   場所 HanyoKenpinLib.Forms.frmImport.ucFunction1_F1(EventArgsFunctionButtonClick e) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Forms\05.検品データ取り込み\frmImport.cs:行 80
+ClientConnectionId:eec71db6-41e9-45e3-852a-d4cd54e59a58
+Error Number: 2627、State: 1、Class: 14
+[2026-04-20 17:52:09.0049] [ERROR] 制約 'PK__trn_kenp__C378F318D2CAAB9C' の PRIMARY KEY 違反。オブジェクト 'dbo.trn_kenpin_add' には重複するキーを挿入できません。重複するキーの値は (101, 1) です。
+ステートメントは終了されました。 - CtrlLib.ClsMsgBox.Init() 

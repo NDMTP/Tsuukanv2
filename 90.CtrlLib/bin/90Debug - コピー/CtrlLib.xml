@@ -1,0 +1,3396 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>CtrlLib</name>
+    </assembly>
+    <members>
+        <member name="T:CtrlLib.BranchForm">
+            <summary>ダイアログ用のフォーム</summary>
+        </member>
+        <member name="M:CtrlLib.BranchForm.#ctor">
+            <summary>初期設定</summary>
+        </member>
+        <member name="F:CtrlLib.BranchForm.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:CtrlLib.BranchForm.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:CtrlLib.BranchForm.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="T:CtrlLib.MainForm">
+            <summary>画面用のフォーム</summary>
+        </member>
+        <member name="M:CtrlLib.MainForm.#ctor">
+            <summary>初期設定</summary>
+        </member>
+        <member name="M:CtrlLib.MainForm.Initialize(System.String,System.String,System.String)">
+            <summary>初期設定</summary>
+            <param name="pProgramID">画面ID</param>
+            <param name="pTitle">画面タイトル</param>
+            <param name="pProgramName">プログラム名</param>
+        </member>
+        <member name="F:CtrlLib.MainForm.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MainForm.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:CtrlLib.MainForm.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:CtrlLib.MainForm.pnHeader">
+            <summary>ヘッダーパネル</summary>
+        </member>
+        <member name="F:CtrlLib.MainForm.lblScreenName">
+            <summary>画面名</summary>
+        </member>
+        <member name="T:CtrlLib.MyControls.Label">
+            <summary>
+            ラベル共通機能
+            </summary>
+            <remarks></remarks>
+            <history>
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            Create
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            </history>
+        </member>
+        <member name="P:CtrlLib.MyControls.Label.TextAlign">
+            <summary>テキストの配置</summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.Label.#ctor">
+            <summary>初期設定</summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.ucLabel.components">
+            <summary> 
+            必要なデザイナー変数です。
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.ucLabel.Dispose(System.Boolean)">
+            <summary> 
+            使用中のリソースをすべてクリーンアップします。
+            </summary>
+            <param name="disposing">マネージド リソースを破棄する場合は true を指定し、その他の場合は false を指定します。</param>
+        </member>
+        <member name="M:CtrlLib.MyControls.ucLabel.InitializeComponent">
+            <summary> 
+            デザイナー サポートに必要なメソッドです。このメソッドの内容を 
+            コード エディターで変更しないでください。
+            </summary>
+        </member>
+        <member name="T:CtrlLib.MyControls.ToggleButton">
+            <summary>トグルボタン共通機能</summary>
+        </member>
+        <member name="E:CtrlLib.MyControls.ToggleButton.SliderValueChanged">
+            <summary>ステータス変更のイベント</summary>
+        </member>
+        <member name="T:CtrlLib.MyControls.ToggleButton.SliderChangedEventHandler">
+            <summary>スライダーイベントのハンドル</summary>
+            <param name="sender">送信対象</param>
+            <param name="e">引数</param>
+        </member>
+        <member name="M:CtrlLib.MyControls.ToggleButton.#ctor">
+            <summary>初期設定</summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.ToggleButton.OnEnabledChanged(System.EventArgs)">
+            <summary>有効化のステータス変更に</summary>
+            <param name="e">引数</param>
+        </member>
+        <member name="M:CtrlLib.MyControls.ToggleButton.OnMouseDown(System.Windows.Forms.MouseEventArgs)">
+            <summary>左クリックにステータス更新</summary>
+            <param name="e">引数</param>
+        </member>
+        <member name="M:CtrlLib.MyControls.ToggleButton.OnPaint(System.Windows.Forms.PaintEventArgs)">
+            <summary>描画イベント</summary>
+            <param name="e">引数</param>
+        </member>
+        <member name="M:CtrlLib.MyControls.ToggleButton.OnResize(System.EventArgs)">
+            <summary>サイズ変更のイベント</summary>
+            <param name="e"></param>
+        </member>
+        <member name="M:CtrlLib.MyControls.ToggleButton.toggle">
+            <summary>ステータスを変更</summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.ToggleButton.ShowText">
+            <summary>テキスト表示</summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.ToggleButton.IsOn">
+            <summary>有効化</summary>
+            <remarks>True：有効化、False：無効化</remarks>
+        </member>
+        <member name="P:CtrlLib.MyControls.ToggleButton.BorderColor">
+            <summary>ボーダー色</summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.ToggleButton.DefaultSize">
+            <summary>元々のサイズ</summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.ToggleButton.onText">
+            <summary>有効化のテキスト</summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.ToggleButton.offText">
+            <summary>無効化のテキスト</summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.ToggleButton.onColor">
+            <summary>有効化の色</summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.ToggleButton.offColor">
+            <summary>無効化の色</summary>
+        </member>
+        <member name="T:CtrlLib.MyControls.GridColumnInfo">
+            <summary>
+            DataGridViewカラム設定
+            </summary>
+            <remarks>
+            コードにて[DatagridView]の項目を定義する為、カラムに対する設定値を設定するクラス
+            ⇒ 当該のクラスを用いて良いか未確認(※ 既存のSourceに合わせるほうが望ましい？)の為、
+            内部クラスとして定義する。もし、当該のようなクラスが用いれる場合は、共通に定義したほうが嬉しいです。
+            </remarks>
+        </member>
+        <member name="T:CtrlLib.MyControls.GridColumnInfo.ColumnType">
+            <summary>
+            定数：[dataGridView]列種類
+            </summary>
+            <remarks>
+            Columnのプロパティ[ColumnType]はデザイナのみで、
+            各カラム列のクラスを一覧表示している為、プロパティを操作できない。
+            よって、各カラムの定数を設定。
+            </remarks>
+        </member>
+        <member name="F:CtrlLib.MyControls.GridColumnInfo.ColumnType.TextBox">
+            <summary> テキスト型[DataGridViewTextBoxColumnクラス] </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.GridColumnInfo.ColumnType.CheckBox">
+            <summary> チェックボックス型[DataGridViewCheckBoxColumnクラス] </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.GridColumnInfo.ColumnType.Image">
+            <summary> イメージ型[DataGridViewImageColumnクラス] </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.GridColumnInfo.ColumnType.Button">
+            <summary> ボタン型[DataGridViewButtonColumnクラス] </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.GridColumnInfo.ColumnType.ComboBox">
+            <summary> ドロップダウンリスト型[DataGridViewComboBoxColumnクラス] </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.GridColumnInfo.ColumnType.Link">
+            <summary> リンク(アドレス)型[DataGridViewLinkColumnクラス] </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.GridColumnInfo.Type">
+            <summary>
+             カラム型(DataGridView　Column class)
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.GridColumnInfo.ColunmName">
+            <summary>
+             カラム名(DataGridView)
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.GridColumnInfo.HeaderDispName">
+            <summary>
+             カラム表示名(DataGridView)
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.GridColumnInfo.SortMode">
+            <summary>
+            カラムのソート仕様
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.GridColumnInfo.IsReadOnly">
+            <summary>
+            カラムの読取可否
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.GridColumnInfo.Width">
+            <summary>
+            カラムの幅(px)
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.GridColumnInfo.IsVisible">
+            <summary>
+            カラムの可視可否
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.GridColumnInfo.CellStyle">
+            <summary>
+            カラムのスタイル
+            </summary>
+            <remarks>
+            個別で項目セルのスタイルを定義する場合に用いる。
+            カスタムされたスタイルを設定する。
+            </remarks>
+        </member>
+        <member name="P:CtrlLib.MyControls.GridColumnInfo.HeaderStyle">
+            <summary>
+            カラムヘッダのスタイル
+            </summary>
+            <remarks>
+            個別で項目ヘッダのスタイルを定義する場合に用いる。
+            カスタムされたスタイルを設定する。
+            </remarks>
+        </member>
+        <member name="P:CtrlLib.MyControls.GridColumnInfo.DataBindColunmName">
+            <summary>
+             データ連携(DataColumn)時の項目名(DataTableのカラム名)
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.GridColumnInfo.#ctor">
+            <summary>
+            コンストラクタ
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.GridColumnInfo.#ctor(System.String,System.String,System.Int32,System.Boolean)">
+            <summary>
+            コンストラクタ
+            </summary>
+            <param name="colName"> カラム名 </param>
+            <param name="headerDispName"> ヘッダ表示文字 </param>
+            <param name="width"> 列幅 </param>
+            <param name="IsReadOnly"> 読み取り専用判定 </param>
+        </member>
+        <member name="M:CtrlLib.MyControls.GridColumnInfo.CellStyle_Right(System.String)">
+            <summary>
+            表示設定(上下/中央・左右/右詰)
+            </summary>
+            <param name="format"> 表示書式(初期値：なし) </param>
+            <returns> CellStyle </returns>
+            <remarks>
+            基本的なカラムスタイル(上下/中央・左右/右詰)の定義。
+            public [static]で定義するが、インスタンス化が望ましい場合は[static]定義を用いないこと。
+            [static] ⇒ CellStyle = GridColumnInfo.CellStyle_Center("yyyy/MM/dd")
+            非[static] ⇒ CellStyle = new GridColumnInfo().CellStyle_Center("yyyy/MM/dd")。
+             ※ 使用される箇所の度に、当該クラスのインスタンス作成⇒破棄の想定。
+            </remarks>
+        </member>
+        <member name="M:CtrlLib.MyControls.GridColumnInfo.CellStyle_Center(System.String)">
+            <summary>
+            表示位置設定(上下/中央・左右/中央)
+            </summary>
+            <param name="format"> 表示書式(初期値：なし) </param>
+            <returns> CellStyle </returns>
+            <remarks>
+            基本的なカラムスタイル(上下/中央・左右/中央)の定義。
+            public [static]で定義するが、インスタンス化が望ましい場合は[static]定義を用いないこと。
+            [static] ⇒ CellStyle = GridColumnInfo.CellStyle_Center("yyyy/MM/dd")
+            非[static] ⇒ CellStyle = new GridColumnInfo().CellStyle_Center("yyyy/MM/dd")。
+             ※ 使用される箇所の度に、当該クラスのインスタンス作成⇒破棄の想定。
+            </remarks>
+        </member>
+        <member name="M:CtrlLib.MyControls.GridColumnInfo.CleateTextBoxColumn">
+            <summary>
+            カラム設定(TextBoxカラム)
+            </summary>
+            <returns> 各プロパティの値を用いた[DataGridViewTextBoxColumn] </returns>
+        </member>
+        <member name="M:CtrlLib.MyControls.GridColumnInfo.CleateCheckBoxColumn">
+            <summary>
+            カラム設定(CheckBoxカラム)
+            </summary>
+            <returns> 各プロパティの値を用いた[DataGridViewCheckBoxColumn] </returns>
+        </member>
+        <member name="T:CtrlLib.MyControls.DataGridView">
+            <summary>
+            出力機能があるデータグリッドビュー
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.DataGridView.DataGridColumns">
+            <summary>
+            カラム設定(定義)
+            </summary>
+            <remarks>
+            Setアクセサ内で、自身のプロパティを呼び出すと再帰LOOP(StackOverflow)が発生する。
+            当該の回避の為、プロパティにバッキング(静的変数)を用いる。
+            もしくは、自動実装(public List＜GridColumnInfo＞ DataGridColumns { get; set; })にて定義後、
+            別のフェーズ(設定処理)などでカラム設定をおこなうようにすること。
+            ※ [CleateTextBoxColumn]以外のセルを使用する場合は、修正を要す。
+               List＜GridColumnInfo＞に型の引数を用意 ⇒　
+               [CleateTextBoxColumn]を変更(修正)し、ほかの型のカラムを設定する　等
+               画面のコンストラクタ(InitializeComponent)でも呼び出される。その際のSetの値はNull。
+               ⇒ Nullの値が設定された場合、何もしないとする。
+            ※ デザイナでカラムを定義・設定した場合、当該プロパティに値をSetするとカラム定義は書換られます。
+            </remarks>
+        </member>
+        <member name="M:CtrlLib.MyControls.DataGridView.UseRowSelectedDefaultGridStyle(System.Boolean)">
+            <summary>
+            明細(GRID)設定 / 一覧表示用
+            </summary>
+            <remarks>
+            一覧表示用の明細設定
+            ・ 複数行の選択 ⇒ 非許可。
+            ・ セルの選択単位 ⇒ 行選択。
+            ・ ヘッダ表示設定(白：背景 / 選択色：青)
+            ・ ヘッダ高さ調整 ⇒ 非許可。　 
+            ・ 列幅調整 ⇒ 許可。。
+            </remarks>
+        </member>
+        <member name="P:CtrlLib.MyControls.DataGridView.DataTable">
+            <summary>
+            DataTableを取得
+            </summary>
+            <remarks>
+            DataGridViewの内容を[DataTable]に変換する。
+            </remarks>
+        </member>
+        <member name="P:CtrlLib.MyControls.DataGridView.SourceConvertToDataTable">
+            <summary>
+            DataSourceよりDataTableを生成
+            </summary>
+            <remarks>
+            DataSourceに設定されている[DataTable]の
+            Column名をDataGridViewに表示されているヘッダの表示めいに変更して
+            DataTableを返す。
+            ※ Data自体はそのままの内容。
+            </remarks>
+        </member>
+        <member name="M:CtrlLib.MyControls.DataGridView.ExportText(System.String,SmtLib.clsExport.TextType,System.String,System.Boolean,System.Boolean)">
+            <summary>
+            テキストフォーマットに出力
+            </summary>
+            <param name="filePath">出力先</param>
+            <param name="type">ファイルの拡張子</param>
+            <param name="delimiter">区切り</param>
+            <param name="exportHeader">ヘッダを出力</param>
+            <param name="exportQuotation">データがクォーテーションに入れる</param>
+        </member>
+        <member name="M:CtrlLib.MyControls.DataGridView.ExportExcel(System.Collections.Generic.List{SmtLib.clsExport.SheetFormat},System.String,System.Boolean)">
+            <summary>
+            エクセルフォーマットに出力
+            </summary>
+            <param name="lstSheet">シート一覧</param>
+            <param name="filepath">出力先</param>
+            <param name="exportHeader">ヘッダを出力</param>
+        </member>
+        <member name="M:CtrlLib.MyControls.DataGridView.IsInputKey(System.Windows.Forms.Keys)">
+            <summary>
+            
+            </summary>
+            <param name="keyData"></param>
+            <returns></returns>
+        </member>
+        <member name="M:CtrlLib.MyControls.DataGridView.searchFuncButton(System.Windows.Forms.Control,System.Windows.Forms.Keys)">
+            <summary>
+            入力されたキーに対応するファンクションを捜索します。
+            見つかった場合はファンクションを実行します。
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.DataGridView.searchFuncButton(System.Windows.Forms.Control.ControlCollection,System.Windows.Forms.Keys)">
+            <summary>
+            入力されたキーに対応するファンクションを捜索します。
+            見つかった場合はファンクションを実行します。
+            </summary>
+        </member>
+        <member name="T:CtrlLib.MyControls.BaseButton">
+            <summary>
+            メニュー用ボタン
+            </summary>
+            <remarks></remarks>
+            <history>
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            Create
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            </history>
+        </member>
+        <member name="P:CtrlLib.MyControls.BaseButton.Caption">
+            <summary> 表示名 </summary>
+        </member>
+        <member name="E:CtrlLib.MyControls.BaseButton.FunctionKeyDown">
+            <summary> コントロールにフォーカスがあるときに ファンクション キーが押されると KeyDown イベントの前に発生します。 </summary>
+        </member>
+        <member name="T:CtrlLib.MyControls.BaseButton.FunctionKeyDownEventHandler">
+            <summary>FunctionKeyDownイベントのハンドル</summary>
+            <param name="sender"></param>
+            <param name="e"></param>
+        </member>
+        <member name="E:CtrlLib.MyControls.BaseButton.AllowKeyDown">
+            <summary> コントロールにフォーカスがあるときに カーソル キーが押されると KeyDown イベントの前に発生します。 </summary>
+        </member>
+        <member name="T:CtrlLib.MyControls.BaseButton.AllowKeyDownEventHandler">
+            <summary>AllowKeyDownイベントのハンドル</summary>
+            <param name="sender"></param>
+            <param name="e"></param>
+        </member>
+        <member name="M:CtrlLib.MyControls.BaseButton.OnCreateControl">
+            <summary> 作成イベント </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.BaseButton.DoClick">
+            <summary> クリック時のイベントを発生させます。 </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.BaseButton.OnKeyDown(System.Windows.Forms.KeyEventArgs)">
+            <summary> KeyDownイベント </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.BaseButton.IsInputKey(System.Windows.Forms.Keys)">
+            <summary> ボタンでKeyDownイベントを発生させる </summary>
+        </member>
+        <member name="T:CtrlLib.MyControls.MenuButton">
+            <summary>
+            メニュー用ボタン
+            </summary>
+            <remarks></remarks>
+            <history>
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            Create
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            </history>
+        </member>
+        <member name="F:CtrlLib.MyControls.MenuButton.m_menu_id">
+            <summary> メニュー番号 </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.MenuButton.m_menu_func">
+            <summary> メニュー番号 </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.MenuButton.m_menu_name">
+            <summary> メニュー名 </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.MenuButton.MenuId">
+            <summary> メニュー番号 </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.MenuButton.MenuFunc">
+            <summary>
+            メニュー番号
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.MenuButton.#ctor">
+            <summary>
+            初期設定
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.MenuButton.InitButton(System.Int32,System.String,System.Int32,System.Boolean,System.Boolean,System.Boolean)">
+            <summary>
+            コントロール初期化
+            </summary>
+            <param name="_menu_id"> ボタンに割り当てる番号 </param>
+            <param name="_menu_name"> 機能名 </param>
+            <param name="_caption_length">キャプションの桁数</param>
+            <param name="_show_menu_id"> 番号表示しない場合、False を指定 </param>
+            <param name="_execution_authority"> 実行権限がない場合、False を指定 </param>
+            <param name="_isVisible">表示・非表示</param>
+        </member>
+        <member name="M:CtrlLib.MyControls.MenuButton.InitButton(System.Windows.Forms.Keys,System.String,System.Int32,System.Boolean,System.Boolean)">
+            <summary>
+            コントロール初期化
+            </summary>
+            <param name="_menu_func"> ボタンに割り当てる番号 </param>
+            <param name="_menu_name"> 機能名 </param>
+            <param name="_caption_length">キャプションの桁数</param>
+            <param name="_show_menu_id"> 番号表示しない場合、False を指定 </param>
+            <param name="_execution_authority"> 実行権限がない場合、False を指定 </param>
+        </member>
+        <member name="T:CtrlLib.MyControls.CheckBox">
+            <summary>
+            チェックボックス共通機能
+            </summary>
+            <remarks></remarks>
+            <history>
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            Create
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            </history>
+        </member>
+        <member name="P:CtrlLib.MyControls.CheckBox.Caption">
+            <summary> コントロールに関連付けられた '表示名' を取得または設定します。 </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.CheckBox.AlertCaption">
+            <summary> 警告表示用の表示名を取得または設定します。 </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.CheckBox.GroupName">
+            <summary> コントロールのグループ名を取得または設定します。 </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.CheckBox.ChangeFlg">
+            <summary> コントロールの値が変わったかどうかを示します。 </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.CheckBox.#ctor">
+            <summary>初期設定</summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.CheckBox.OnKeyDown(System.Windows.Forms.KeyEventArgs)">
+            <summary> KeyDownイベント </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.CheckBox.OnPreviewKeyDown(System.Windows.Forms.PreviewKeyDownEventArgs)">
+            <summary>カーソルキーは KeyDown イベントが発生しないので、発生させるようにする</summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.CheckBox.OnCheckedChanged(System.EventArgs)">
+            <summary> チェックボックス変更 </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.CheckBox.OnCreateControl">
+            <summary> 作成イベント </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.CheckBox.OnEnter(System.EventArgs)">
+            <summary> フォーカス中のイベント</summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.CheckBox.OnLeave(System.EventArgs)">
+            <summary> フォーカスが切れたのイベント</summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.CheckBox.OnMouseEnter(System.EventArgs)">
+            <summary> マウスが入るのイベント </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.CheckBox.OnMouseLeave(System.EventArgs)">
+            <summary> マウスが出るのイベント </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.CheckBox.ValidateCheck">
+            <summary> チェック状態を取得します。 </summary>
+        </member>
+        <member name="T:CtrlLib.MyControls.CheckedListBox">
+            <summary>
+            チェックボックスリスト
+            </summary>
+            <remarks></remarks>
+            <history>
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            Create
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            </history>
+        </member>
+        <member name="P:CtrlLib.MyControls.CheckedListBox.AllowEmpty">
+            <summary> 空の文字列を許可するかどうかを示す値を取得または設定します。 </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.CheckedListBox.Caption">
+            <summary> コントロールに関連付けられた '表示名' を取得または設定します。 </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.CheckedListBox.AlertCaption">
+            <summary> 警告表示用の表示名を取得または設定します。 </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.CheckedListBox.ChangeFlg">
+            <summary> コントロールの値が変わったかどうかを示します。 </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.CheckedListBox.SelectedList">
+            <summary> コードの取得・セット </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.CheckedListBox.#ctor">
+            <summary>
+            初期設定
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.CheckedListBox.OnKeyDown(System.Windows.Forms.KeyEventArgs)">
+            <summary> KeyDownイベント </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.CheckedListBox.OnPreviewKeyDown(System.Windows.Forms.PreviewKeyDownEventArgs)">
+            <summary> PreviewKeyDown </summary>
+            <remarks>カーソルキーは KeyDown イベントが発生しないので、発生させるようにする</remarks>
+        </member>
+        <member name="M:CtrlLib.MyControls.CheckedListBox.OnCreateControl">
+            <summary>
+            作成イベント
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.CheckedListBox.OnEnter(System.EventArgs)">
+            <summary> フォーカス中のイベント</summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.CheckedListBox.OnLeave(System.EventArgs)">
+            <summary> フォーカスが切れたのイベント</summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.CheckedListBox.OnMouseEnter(System.EventArgs)">
+            <summary> マウスが入るのイベント </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.CheckedListBox.OnMouseLeave(System.EventArgs)">
+            <summary> マウスが出るのイベント </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.CheckedListBox.AddItem(System.String,System.String)">
+            <summary>
+            値の追加
+            </summary>
+            <param name="_text">表示文字</param>
+            <param name="_value">選択の値</param>
+        </member>
+        <member name="M:CtrlLib.MyControls.CheckedListBox.Clear">
+            <summary>
+            クリア
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.CheckedListBox.RemoveItem(System.String)">
+            <summary>
+            アイテムを削除
+            </summary>
+            <param name="_value">選択の値</param>
+        </member>
+        <member name="M:CtrlLib.MyControls.CheckedListBox.ValidateText">
+            <summary>
+            検証
+            </summary>
+            <returns>ErrorNumbers</returns>
+        </member>
+        <member name="T:CtrlLib.MyControls.CustomPanel">
+            <summary>
+            カスタムパネル
+            </summary>
+            <remarks></remarks>
+            <history>
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            Create
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            </history>
+        </member>
+        <member name="P:CtrlLib.MyControls.CustomPanel.Border3D">
+            <summary>
+            ボーダーラインを無効化・有効化
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.CustomPanel.OnPaint(System.Windows.Forms.PaintEventArgs)">
+            <summary>ペイントのイベント</summary>
+            <param name="e"></param>
+        </member>
+        <member name="T:CtrlLib.MyControls.ColorLabelBox">
+            <summary>
+            背景色がありラベルボックス
+            </summary>
+            <remarks></remarks>
+            <history>
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            Create
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            </history>
+        </member>
+        <member name="M:CtrlLib.MyControls.ColorLabelBox.#ctor">
+            <summary>
+            初期設定
+            </summary>
+            <remarks>Color.xmlファイルから背景色を表示</remarks>
+        </member>
+        <member name="T:CtrlLib.MyControls.LabelBox">
+            <summary>
+            ラベルボックス共通機能
+            </summary>
+            <remarks></remarks>
+            <history>
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            Create
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            </history>
+        </member>
+        <member name="M:CtrlLib.MyControls.LabelBox.#ctor">
+            <summary>
+            初期設定
+            </summary>
+        </member>
+        <member name="T:CtrlLib.MyControls.TransparentLabel">
+            <summary>
+            背景色なしラベル
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.TransparentLabel.Dispose(System.Boolean)">
+            <summary>
+            UserControl はコンポーネント一覧をクリーンアップするために dispose をオーバーライドします。
+            </summary>
+            <param name="disposing"></param>
+        </member>
+        <member name="M:CtrlLib.MyControls.TransparentLabel.#ctor">
+            <summary>
+            初期設定
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.TransparentLabel.OnTextChanged(System.EventArgs)">
+            <summary>
+            テキストを変更のイベント
+            </summary>
+            <param name="e"></param>
+        </member>
+        <member name="M:CtrlLib.MyControls.TransparentLabel.OnSizeChanged(System.EventArgs)">
+            <summary>
+            コントロールのサイズを変更のイベント
+            </summary>
+            <param name="e"></param>
+        </member>
+        <member name="M:CtrlLib.MyControls.TransparentLabel.OnPaddingChanged(System.EventArgs)">
+            <summary>
+            コントロールのパディングを変更のイベント
+            </summary>
+            <param name="e"></param>
+        </member>
+        <member name="M:CtrlLib.MyControls.TransparentLabel.OnPaintBackground(System.Windows.Forms.PaintEventArgs)">
+            <summary>
+            背景色を描くのイベント
+            </summary>
+            <param name="pevent"></param>
+        </member>
+        <member name="M:CtrlLib.MyControls.TransparentLabel.OnPaint(System.Windows.Forms.PaintEventArgs)">
+            <summary>
+            コントロールを描くのイベント
+            </summary>
+            <param name="e"></param>
+        </member>
+        <member name="T:CtrlLib.MyControls.RadioButton">
+            <summary>
+            ラジオボタン共通機能
+            </summary>
+            <remarks></remarks>
+            <history>
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            Create
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            </history>
+        </member>
+        <member name="P:CtrlLib.MyControls.RadioButton.Caption">
+            <summary> コントロールに関連付けられた '表示名' を取得または設定します。 </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.RadioButton.AlertCaption">
+            <summary> 警告表示用の表示名を取得または設定します。 </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.RadioButton.GroupName">
+            <summary> コントロールのグループ名を取得または設定します。 </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.RadioButton.ChangeFlg">
+            <summary> コントロールの値が変わったかどうかを示します。 </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.RadioButton.#ctor">
+            <summary>
+            初期設定
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.RadioButton.OnKeyDown(System.Windows.Forms.KeyEventArgs)">
+            <summary>
+            KeyDownイベント
+            </summary>
+            <param name="e"></param>
+            <remarks></remarks>
+        </member>
+        <member name="M:CtrlLib.MyControls.RadioButton.OnCreateControl">
+            <summary>コントロールの初期化</summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.RadioButton.OnCheckedChanged(System.EventArgs)">
+            <summary>チェック状態の変更</summary>
+            <param name="e"></param>
+        </member>
+        <member name="M:CtrlLib.MyControls.RadioButton.ValidateCheck">
+            <summary>
+            チェック状態の取得
+            </summary>
+            <returns>ErrorNumbers</returns>
+            <remarks></remarks>
+        </member>
+        <member name="M:CtrlLib.MyControls.RadioButton.OnEnter(System.EventArgs)">
+            <summary> フォーカス中のイベント</summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.RadioButton.OnLeave(System.EventArgs)">
+            <summary> フォーカスが切れたのイベント</summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.RadioButton.OnMouseEnter(System.EventArgs)">
+            <summary> マウスが入るのイベント </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.RadioButton.OnMouseLeave(System.EventArgs)">
+            <summary> マウスが出るのイベント </summary>
+        </member>
+        <member name="T:CtrlLib.MyControls.BaseTextBox">
+            <summary>
+            テキストボックス共通機能
+            </summary>
+            <remarks></remarks>
+            <history>
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            Create
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            </history>
+        </member>
+        <member name="T:CtrlLib.MyControls.BaseTextBox.WindowMessages">
+            <summary> WindowMessages(WndProc) </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.BaseTextBox.BackColor">
+            <remarks> デザイン時に BackColor プロパティを非表示にします。 </remarks>
+            <summary> コントロールの背景色 </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.BaseTextBox.AllowEmpty">
+            <summary> 空の文字列を許可するかどうかを示す値を取得または設定します。 </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.BaseTextBox.AllowEnterInput">
+            <summary> 改行入力の許可の取得/設定。Enterによる入力チェックはできなくなります。 </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.BaseTextBox.Caption">
+            <summary>
+            コントロールに関連付けられた '表示名' を取得または設定します。
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.BaseTextBox.IsValidCharacter">
+            <summary> 有効な文字かどうかを調べるためのメソッドを取得または設定します。 </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.BaseTextBox.PasteType">
+            <summary> 貼り付けの動作を示す値を取得または設定します。 </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.BaseTextBox.TextEditFormat">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.BaseTextBox.TextDisplayFormat">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.BaseTextBox.LastErrorNumber">
+            <summary> コントロールの検証によって得られる、エラー コードを取得します。 </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.BaseTextBox.ChangeFlg">
+            <remarks> コントロールの値が変わったかどうかを示します。 </remarks>
+        </member>
+        <member name="M:CtrlLib.MyControls.BaseTextBox.#ctor">
+            <summary>
+            作成
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.BaseTextBox.OnCreateControl">
+            <summary>
+            作成イベント
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.BaseTextBox.OnEnter(System.EventArgs)">
+            <summary>
+            フォーカス中のイベント
+            </summary>
+            <param name="e"></param>
+        </member>
+        <member name="M:CtrlLib.MyControls.BaseTextBox.OnLeave(System.EventArgs)">
+            <summary>
+            フォーカスが切れたのイベント
+            </summary>
+            <param name="e"></param>
+        </member>
+        <member name="M:CtrlLib.MyControls.BaseTextBox.OnKeyDown(System.Windows.Forms.KeyEventArgs)">
+            <summary>
+            キー押下時イベント
+            </summary>
+            <param name="e"></param>
+        </member>
+        <member name="M:CtrlLib.MyControls.BaseTextBox.OnKeyPress(System.Windows.Forms.KeyPressEventArgs)">
+            <summary>
+            キー押下時のイベント
+            </summary>
+            <param name="e"></param>
+        </member>
+        <member name="M:CtrlLib.MyControls.BaseTextBox.OnTextChanged(System.EventArgs)">
+            <summary>
+            テキストを変更した時のイベント
+            </summary>
+            <param name="e"></param>
+        </member>
+        <member name="M:CtrlLib.MyControls.BaseTextBox.WndProc(System.Windows.Forms.Message@)">
+            <summary>
+            
+            </summary>
+            <param name="m"></param>
+        </member>
+        <member name="M:CtrlLib.MyControls.BaseTextBox.OnEnabledChanged(System.EventArgs)">
+            <summary>
+            有効化のステータスを変更した時のイベント
+            </summary>
+            <param name="e"></param>
+        </member>
+        <member name="M:CtrlLib.MyControls.BaseTextBox.OnReadOnlyChanged(System.EventArgs)">
+            <summary>
+            Readonlyを変更した時のイベント
+            </summary>
+            <param name="e"></param>
+        </member>
+        <member name="M:CtrlLib.MyControls.BaseTextBox.OnPaint(System.Windows.Forms.PaintEventArgs)">
+            <summary>
+            TextBoxを描画する
+            </summary>
+            <param name="e"></param>
+        </member>
+        <member name="E:CtrlLib.MyControls.BaseTextBox.Pasted">
+            <summary> コントロールに '貼り付け' が行われた場合に発生します。 </summary>
+        </member>
+        <member name="T:CtrlLib.MyControls.BaseTextBox.PastedEventHandler">
+            <summary>
+            Pastedイベントの代表者
+            </summary>
+            <param name="sender"></param>
+            <param name="e"></param>
+        </member>
+        <member name="E:CtrlLib.MyControls.BaseTextBox.OnPasted">
+            <summary>
+            コントロールに '貼り付け' が行っている場合に発生します。
+            </summary>
+        </member>
+        <member name="T:CtrlLib.MyControls.BaseTextBox.OnPastedEventHandler">
+            <summary>
+            OnPastedイベントの代表者
+            </summary>
+            <param name="e"></param>
+        </member>
+        <member name="E:CtrlLib.MyControls.BaseTextBox.AllowKeyDown">
+            <summary> コントロールにフォーカスがあるときに カーソル キーが押されると KeyDown イベントの前に発生します。 </summary>
+        </member>
+        <member name="T:CtrlLib.MyControls.BaseTextBox.AllowKeyDownEventHandler">
+            <summary>
+            AllowKeyDownイベントの代表者
+            </summary>
+            <param name="sender"></param>
+            <param name="e"></param>
+        </member>
+        <member name="E:CtrlLib.MyControls.BaseTextBox.EnterKeyDown">
+            <summary> コントロールにフォーカスがあるときに Enterキーが押されると KeyDown イベントの前に発生します。 </summary>
+        </member>
+        <member name="T:CtrlLib.MyControls.BaseTextBox.EnterKeyDownEventHandler">
+            <summary>
+            EnterKeyDownイベントの代表者
+            </summary>
+            <param name="sender"></param>
+            <param name="e"></param>
+        </member>
+        <member name="E:CtrlLib.MyControls.BaseTextBox.FunctionKeyDown">
+            <summary> コントロールにフォーカスがあるときに ファンクション キーが押されると KeyDown イベントの前に発生します。 </summary>
+        </member>
+        <member name="T:CtrlLib.MyControls.BaseTextBox.FunctionKeyDownEventHandler">
+            <summary>
+            FunctionKeyDownの代表者
+            </summary>
+            <param name="sender"></param>
+            <param name="e"></param>
+        </member>
+        <member name="E:CtrlLib.MyControls.BaseTextBox.DeleteOrBackKeyDownBefore">
+            <summary> Enter処理の最初 </summary>
+        </member>
+        <member name="T:CtrlLib.MyControls.BaseTextBox.DeleteOrBackKeyDownBeforeEventHandler">
+            <summary>
+            DeleteOrBackKeyDownBeforeイベントの代表者
+            </summary>
+            <param name="sender"></param>
+            <param name="e"></param>
+        </member>
+        <member name="M:CtrlLib.MyControls.BaseTextBox.Focus">
+            <summary>
+            フォーカス
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.BaseTextBox.SetLastError(CtrlLib.MyControls.ErrorNumbers)">
+            <summary>
+            最終のエラーをセット
+            </summary>
+            <param name="_error_number"></param>
+        </member>
+        <member name="M:CtrlLib.MyControls.BaseTextBox.ValidateText(System.String)">
+            <summary>
+            コントロールの検証を行い、結果をエラー コードとして返します。
+            </summary>
+            <remarks>オーバーライドをしてユーザー独自の検証を行う場合、SetLastError メソッドを呼び出してから終了してください。</remarks>
+        </member>
+        <member name="T:CtrlLib.MyControls.DateBox">
+            <summary>
+            日付共通機能
+            </summary>
+            <remarks></remarks>
+            <history>
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            Create
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            </history>
+            <memo>
+            MM/ddがないフォーマットでのLabel設定は表示されますがおかしくなるためしないようにしてください。
+            Labelは曜日(何曜日)表示用です。
+            </memo>
+        </member>
+        <member name="P:CtrlLib.MyControls.DateBox.DateFormat">
+            <summary>
+            日付の形式
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.DateBox.MaxLength">
+            <summary>
+            テキストの文字数
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.DateBox.FormatString">
+            <summary>
+            日付の形式のテキスト
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.DateBox.HasWeekdayLabel">
+            <summary>
+            曜日表示ラベル
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.DateBox.Value">
+            <summary>
+            テキストで値を取得・編集
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.DateBox.DateValue">
+            <summary>
+            日付で値を取得
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.DateBox.Weekday">
+            <summary>
+            曜日を取得
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.DateBox.#ctor">
+            <summary>
+            初期設定
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.DateBox.OnCreateControl">
+            <summary>
+            作成イベント
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.DateBox.Dispose(System.Boolean)">
+            <summary>
+            コントロールを取消
+            </summary>
+            <param name="disposing"></param>
+        </member>
+        <member name="M:CtrlLib.MyControls.DateBox.OnKeyDown(System.Windows.Forms.KeyEventArgs)">
+            <summary>
+            キーを押下したイベント
+            </summary>
+            <param name="e"></param>
+            <remarks></remarks>
+        </member>
+        <member name="M:CtrlLib.MyControls.DateBox.DateDisplayFormat(System.Object,System.String)">
+            <summary>
+            表示用に編集
+            </summary>
+            <remarks></remarks>
+            <memo>
+            年度があるかつ年を入力しない場合
+            １～３月は年度を＋１して表示
+            年度があるけど年が入力できる場合
+            入力された値で表示
+            </memo>
+        </member>
+        <member name="M:CtrlLib.MyControls.DateBox.IsDateChar(System.Object,System.Char)">
+            <summary>
+            日付形式に無効な文字かをチェック
+            </summary>
+            <param name="sender">実行したオブジェクト</param>
+            <param name="c">チェック文字</param>
+            <returns>Boolean</returns>
+        </member>
+        <member name="M:CtrlLib.MyControls.DateBox.IsTimeChar(System.Object,System.Char)">
+            <summary>
+            時間形式に無効な文字かをチェック
+            </summary>
+            <param name="sender">実行したオブジェクト</param>
+            <param name="c">チェック文字</param>
+            <returns>Boolean</returns>
+        </member>
+        <member name="M:CtrlLib.MyControls.DateBox.SetPatan">
+            <summary>
+            日付形式から形式文字を設定
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.DateBox.ValidateText(System.String)">
+            <summary>
+            日付形式に無効なテキストかをチェック
+            </summary>
+            <param name="_source">テキスト</param>
+            <returns>ErrorNumbers</returns>
+        </member>
+        <member name="T:CtrlLib.MyControls.FileBox">
+            <summary>
+            ファイル用テキストボックス
+            </summary>
+            <remarks></remarks>
+            <history>
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            Create
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            </history>
+        </member>
+        <member name="P:CtrlLib.MyControls.FileBox.InputPattern">
+            <summary> コントロールで値固定のため非表示 </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.FileBox.AllowDrop">
+            <summary> コントロールで値固定のため非表示 </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.FileBox.#ctor">
+            <summary>初期設定</summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.FileBox.FileBox_DragDrop(System.Object,System.Windows.Forms.DragEventArgs)">
+            <summary>
+            ドラッグドロップ処理
+            </summary>
+            <param name="sender"></param>
+            <param name="e"></param>
+            <remarks></remarks>
+        </member>
+        <member name="M:CtrlLib.MyControls.FileBox.FileBox_DragEnter(System.Object,System.Windows.Forms.DragEventArgs)">
+            <summary>
+            ドラッグ可能にする
+            </summary>
+            <param name="sender"></param>
+            <param name="e"></param>
+            <remarks></remarks>
+        </member>
+        <member name="T:CtrlLib.MyControls.NumberBox">
+            <summary>
+            数字ボックス共通機能
+            </summary>
+            <remarks></remarks>
+            <history>
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            Create
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            </history>
+        </member>
+        <member name="F:CtrlLib.MyControls.NumberBox.MAX_INTEGER_LENGTH">
+            <summary> 整数部指定可能最大桁数 </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.NumberBox.MAX_DECIMAL_LENGTH">
+            <summary> 小数部指定可能最大桁数 </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.NumberBox.m_integer_length">
+            <summary> 整数部最大桁数 </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.NumberBox.m_decimal_length">
+            <summary> 小数部最大桁数 </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.NumberBox.m_AllowNegativeValue">
+            <summary>  </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.NumberBox.Value">
+            <summary>
+            現在の値を取得します。
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.NumberBox.IntValue">
+            <summary>
+            現在の値を数値型で取得します。
+            数値に変換できなかった場合は 0 を返します。
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.NumberBox.DbValue">
+            <summary>
+            現在の値を取得します。
+            入力されていない場合は Null 値を返します。
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.NumberBox.AllowNegativeValue">
+            <summary>
+            負数の入力を許可するかどうかを取得または設定します。
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.NumberBox.IntegerLength">
+            <summary>
+            整数部に入力できる最大桁数を取得または設定します。
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.NumberBox.DecimalLength">
+            <summary>
+            小数部に入力できる最大桁数を取得または設定します。
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.NumberBox.DisplayWithFormat">
+            <summary>
+            カンマ区割り
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.NumberBox.#ctor">
+            <summary>
+            初期設定
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.NumberBox.OnEnter(System.EventArgs)">
+            <summary>
+            フォーカスのイベント
+            </summary>
+            <param name="e"></param>
+        </member>
+        <member name="M:CtrlLib.MyControls.NumberBox.OnKeyPress(System.Windows.Forms.KeyPressEventArgs)">
+            <summary>
+            キーを押下したイベント
+            </summary>
+            <param name="e"></param>
+        </member>
+        <member name="M:CtrlLib.MyControls.NumberBox.OnKeyDown(System.Windows.Forms.KeyEventArgs)">
+            <summary>
+            キーを押下したイベント
+            </summary>
+            <param name="e"></param>
+        </member>
+        <member name="M:CtrlLib.MyControls.NumberBox.NumberBox_OnPasted(CtrlLib.EventArgsHandled)">
+            <summary>
+            貼り付けイベント
+            </summary>
+            <param name="e"></param>
+        </member>
+        <member name="M:CtrlLib.MyControls.NumberBox.DisplayFormat(System.Object,System.String)">
+            <summary> 画面表示用にフォーマットする </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.NumberBox.ValidateText(System.String)">
+            <summary>
+            入力値の検証を行います。
+            </summary>
+        </member>
+        <member name="T:CtrlLib.MyControls.StringBox">
+            <summary>
+            改行対応テキストボックス
+            </summary>
+            <remarks></remarks>
+            <history>
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            Create
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            </history>
+        </member>
+        <member name="P:CtrlLib.MyControls.StringBox.InputPattern">
+            <summary>
+            テキスト入力パターンを設定、取得します。
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.StringBox.AllowVerticalBar">
+            <summary> バーティカルバー「|」文字を入力可能かどうか設定します。 </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.StringBox.AllowQuotation">
+            <summary> クォーテーション文字を入力可能かどうか設定します。 </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.StringBox.#ctor">
+            <summary>
+            初期設定
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.StringBox.OnCreateControl">
+            <summary>
+            作成イベント
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.StringBox.OnEnter(System.EventArgs)">
+            <summary>
+            フォーカス中のイベント
+            </summary>
+            <param name="e"></param>
+        </member>
+        <member name="M:CtrlLib.MyControls.StringBox.OnKeyPress(System.Windows.Forms.KeyPressEventArgs)">
+            <summary>
+            キーを押下したイベント
+            </summary>
+            <param name="e"></param>
+        </member>
+        <member name="M:CtrlLib.MyControls.StringBox.OnKeyDown(System.Windows.Forms.KeyEventArgs)">
+            <summary>
+            キーを押下したイベント
+            </summary>
+            <param name="e"></param>
+        </member>
+        <member name="E:CtrlLib.MyControls.StringBox.EnterKeyDownBefore">
+            <summary> Enter処理の最初 </summary>
+        </member>
+        <member name="T:CtrlLib.MyControls.StringBox.EnterKeyDownBeforeEventHandler">
+            <summary>
+            
+            </summary>
+            <param name="sender"></param>
+            <param name="e"></param>
+        </member>
+        <member name="E:CtrlLib.MyControls.StringBox.Pasting">
+            <summary>
+            StringBox コントロール内で Pasted イベントの処理をつぶしていたため、
+            上位で対応できるように イベントを発行します。
+            </summary>
+        </member>
+        <member name="T:CtrlLib.MyControls.StringBox.PastingEventHandler">
+            <summary>
+            
+            </summary>
+            <param name="sender"></param>
+            <param name="e"></param>
+        </member>
+        <member name="M:CtrlLib.MyControls.StringBox.StringBox_OnPasted(CtrlLib.EventArgsHandled)">
+            <summary>
+            貼り付けイベント
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.StringBox.IsStringChar(System.Object,System.Char)">
+            <summary>
+            入力した値は文字かチェック
+            </summary>
+            <param name="sender"></param>
+            <param name="c">文字</param>
+            <returns></returns>
+        </member>
+        <member name="M:CtrlLib.MyControls.StringBox.ValidateText(System.String)">
+            <summary>
+            無効なテキストかをチェック
+            </summary>
+            <param name="_source"></param>
+            <returns>ErrorNumbers</returns>
+        </member>
+        <member name="T:CtrlLib.MyControls.TimeBox">
+            <summary>
+            時間ボックスの共通機能
+            </summary>
+            <remarks></remarks>
+            <history>
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            Create
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            </history>
+            <memo>
+            MM/ddがないフォーマットでのLabel設定は表示されますがおかしくなるためしないようにしてください。
+            Labelは曜日(何曜日)表示用です。
+            </memo>
+        </member>
+        <member name="P:CtrlLib.MyControls.TimeBox.ImeMode">
+            <summary>
+            IMEモード
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.TimeBox.TimeFormat">
+            <summary>
+            時間形式
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.TimeBox.MaxLength">
+            <summary>
+            最大の桁数
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.TimeBox.FormatString">
+            <summary>
+            形式文字
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.TimeBox.Value">
+            <summary>
+            値
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.TimeBox.#ctor">
+            <summary>
+            初期設定
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.TimeBox.OnCreateControl">
+            <summary>
+            作成イベント
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.TimeBox.Dispose(System.Boolean)">
+            <summary>
+            コントロールを取消
+            </summary>
+            <param name="disposing"></param>
+        </member>
+        <member name="M:CtrlLib.MyControls.TimeBox.OnKeyDown(System.Windows.Forms.KeyEventArgs)">
+            <summary>
+            KeyDown
+            </summary>
+            <param name="e"></param>
+            <remarks></remarks>
+        </member>
+        <member name="M:CtrlLib.MyControls.TimeBox.TimeDisplayFormat(System.Object,System.String)">
+            <summary>
+            表示用に編集
+            </summary>
+            <remarks></remarks>
+            <memo>
+            年度があるかつ年を入力しない場合
+            １～３月は年度を＋１して表示
+            年度があるけど年が入力できる場合
+            入力された値で表示
+            </memo>
+        </member>
+        <member name="M:CtrlLib.MyControls.TimeBox.IsDateChar(System.Object,System.Char)">
+            <summary>
+            日付形式に無効な文字かをチェック
+            </summary>
+            <param name="sender">実行したオブジェクト</param>
+            <param name="c">チェック文字</param>
+            <returns>Boolean</returns>
+        </member>
+        <member name="M:CtrlLib.MyControls.TimeBox.IsTimeChar(System.Object,System.Char)">
+            <summary>
+            時間形式に無効な文字かをチェック
+            </summary>
+            <param name="sender">実行したオブジェクト</param>
+            <param name="c">チェック文字</param>
+            <returns>Boolean</returns>
+        </member>
+        <member name="M:CtrlLib.MyControls.TimeBox.ValidateText(System.String)">
+            <summary>
+            日付形式に無効なテキストかをチェック
+            </summary>
+            <param name="_source">テキスト</param>
+            <returns>ErrorNumbers</returns>
+        </member>
+        <member name="T:CtrlLib.MyControls.ucComboBox">
+            <summary>
+            コンボボックス共通機能
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.ucComboBox.Dispose(System.Boolean)">
+            <summary>
+            UserControl はコンポーネント一覧をクリーンアップするために dispose をオーバーライドします。
+            </summary>
+            <param name="disposing"></param>
+        </member>
+        <member name="P:CtrlLib.MyControls.ucComboBox.Font">
+            <summary>
+            コントロールのフォント
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.ucComboBox.ComboWidth">
+            <summary>
+            コンボボックスの幅を調整
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.ucComboBox.DropDownWidth">
+            <summary>
+            コンボボックスの選択肢幅を調整
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.ucComboBox.DropDownHeight">
+            <summary>
+            コンボボックスの選択肢横を調整
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.ucComboBox.LabelVisible">
+            <summary>
+            ラベルが必要なコンボボックスかどうか
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.ucComboBox.SelectedValue">
+            <summary>
+            コードの取得・セット 
+            　ラベル表示時はコンボボックス部分
+            　ラベルを非表示にしているときは表示されない値
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.ucComboBox.SelectedText">
+            <summary>
+            選択しているテキスト（表示部）
+            　ラベル表示時はラベル部分
+            　ラベルを非表示にしているときはコンボボックスに表示される値
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.ucComboBox.SelectedIndex">
+            <summary>
+            選択しているアイテムの位置
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.ucComboBox.MoveFlg">
+            <summary> コントロールの遷移を制御します。 </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.ucComboBox.CurrentIndex">
+            <summary> 現在のインデックスを取得または設定します。 </summary>
+            <remarks></remarks>
+        </member>
+        <member name="P:CtrlLib.MyControls.ucComboBox.AllowEmpty">
+            <summary> 空の文字列を許可するかどうかを示す値を取得または設定します。 </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.ucComboBox.Caption">
+            <summary> コントロールに関連付けられた '表示名' を取得または設定します。 </summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.ucComboBox.Count">
+            <summary>
+            アイテムのカウント
+            </summary>
+        </member>
+        <member name="E:CtrlLib.MyControls.ucComboBox.SelectedValueChanged">
+            <summary>
+            他のアイテムを選択のイベント
+            </summary>
+        </member>
+        <member name="T:CtrlLib.MyControls.ucComboBox.SelectedValueChangedEventHandler">
+            <summary>
+            他のアイテムを選択のイベント
+            </summary>
+            <param name="sender"></param>
+            <param name="e"></param>
+        </member>
+        <member name="M:CtrlLib.MyControls.ucComboBox.ProcessDialogKey(System.Windows.Forms.Keys)">
+            <summary>
+            キーが押されたのイベント
+            </summary>
+            <param name="keyData"></param>
+            <returns></returns>
+        </member>
+        <member name="M:CtrlLib.MyControls.ucComboBox.ComboBox_Leave(System.Object,System.EventArgs)">
+            <summary>
+            コントロールのフォーカスが切れるのイベント
+            </summary>
+            <param name="sender"></param>
+            <param name="e"></param>
+        </member>
+        <member name="M:CtrlLib.MyControls.ucComboBox.ComboBox_Resize(System.Object,System.EventArgs)">
+            <summary>
+            コントロールのサイズを変更のイベント
+            </summary>
+            <param name="sender"></param>
+            <param name="e"></param>
+        </member>
+        <member name="M:CtrlLib.MyControls.ucComboBox.ComboBox1_SelectedValueChanged(System.Object,System.EventArgs)">
+            <summary>
+            他のアイテムを選択のイベント
+            </summary>
+            <param name="sender"></param>
+            <param name="e"></param>
+        </member>
+        <member name="M:CtrlLib.MyControls.ucComboBox.#ctor">
+            <summary>
+            初期設定
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.ucComboBox.Focus">
+            <summary>
+            フォーカスイベント
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.ucComboBox.OnEnter(System.EventArgs)">
+            <summary>
+            フォーカス中のイベント
+            </summary>
+            <param name="e"></param>
+        </member>
+        <member name="M:CtrlLib.MyControls.ucComboBox.OnCreateControl">
+            <summary>
+            作成イベント
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.ucComboBox.SetLostFocusColor">
+            <summary>
+            フォーカス
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.ucComboBox.AddItem(System.String,System.String)">
+            <summary> 
+            値の追加 
+            
+            _text  : ラベル表示時はラベル部分
+                     ラベルを非表示にしているときはコンボボックスに表示される値
+                    
+            _value : ラベル表示時はコンボボックス部分
+                     ラベルを非表示にしているときは表示されない値
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.ucComboBox.AddItem(System.Data.DataTable)">
+            <summary>
+            DataTableでComboBoxに追加
+            一列目を text、二列目を value として追加
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.ucComboBox.Clear">
+            <summary>
+            すべてのアイテムをクリア
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.ucComboBox.RemoveItem(System.String)">
+            <summary>
+            アイテムを削除
+            </summary>
+            <param name="_value">アイテム</param>
+        </member>
+        <member name="M:CtrlLib.MyControls.ucComboBox.ValidateText(System.String)">
+            <summary>
+            無効なテキストかをチェック
+            </summary>
+            <param name="_source"></param>
+            <returns>ErrorNumbers</returns>
+        </member>
+        <member name="T:CtrlLib.MyControls.Common">
+            <summary>
+            コントロールの共通機能
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.Common.SetToolStripStatusLabel(System.Windows.Forms.Control,System.String)">
+            <summary>
+            ベースフォームの左下にテキストを表示
+            </summary>
+            <param name="_control">コントロール</param>
+            <param name="_txt">表示テキスト</param>
+        </member>
+        <member name="M:CtrlLib.MyControls.Common.GetOwnerForm(System.Windows.Forms.Control)">
+            <summary>
+            コントロールから現在のベースフォームを取得
+            </summary>
+            <param name="_control">コントロール</param>
+            <returns></returns>
+        </member>
+        <member name="T:CtrlLib.MyControls.Common.StcCheckBoxList">
+            <summary>チェックボックス</summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.Common.StcCheckBoxList.control">
+            <summary>チェックボックスコントロール</summary>
+        </member>
+        <member name="P:CtrlLib.MyControls.Common.StcCheckBoxList.Value">
+            <summary>値</summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.Common.CompareTabIndex(System.Windows.Forms.Control,System.Windows.Forms.Control)">
+            <summary> TabIndex の比較 </summary>
+            <param name="x"> ControlX </param>
+            <param name="y"> ControlY </param>
+        </member>
+        <member name="M:CtrlLib.MyControls.Common.SortedControls(System.Windows.Forms.Control)">
+            <summary> コントロールに格納されているすべてのコントロール コレクションを TabIndex 順にソートされた配列として取得します。 </summary>
+            <param name="_control"> 検索する親コンテナを指定してください。(フォーム、ダイアログ など) </param>
+        </member>
+        <member name="M:CtrlLib.MyControls.Common.InputAllItemCheck(CtrlLib.MyForms.BaseForm,System.Windows.Forms.Control,System.Boolean)">
+            <summary> カスタムコントロールの入力チェック </summary>
+            <remarks> ここを修正時コントロールのOnKeyDowmを確認してください。 </remarks>
+            <param name="_form">ベースフォーム</param>
+            <param name="_control">入力確認を行うコントロールを別途指定する時は _control パラメーターに親となるコントロールを指定します。</param>
+            <param name="_baseEnableFlg">有効化フラグ</param>
+        </member>
+        <member name="M:CtrlLib.MyControls.Common.IsInPutTxtChar(System.String,CtrlLib.MyControls.InputPatterns,System.Int32,System.Boolean,System.Boolean)">
+            <summary> 値のチェックを行う </summary>
+            <param name="strValue"> チェックする値 </param>
+            <param name="intInputPtn"> EnumInpTxtChar </param>
+            <param name="intMaxLength"> 桁数 </param>
+            <param name="AllowInputQuotation"> クオーテーションを許可 </param>
+            <param name="AllowInputVerticalBar"> バーチカルバーを許可 </param>
+            <returns> EnumErrNumber </returns>
+        </member>
+        <member name="M:CtrlLib.MyControls.Common.ControlKeyDownErr(CtrlLib.MyControls.ErrorNumbers)">
+            <summary> KeyDown時のエラーメッセージ </summary>
+            <param name="_error_number"></param>
+            <returns></returns>
+        </member>
+        <member name="M:CtrlLib.MyControls.Common.ControlKeyDownErr(CtrlLib.MyControls.ErrorNumbers,System.Windows.Forms.Control,System.String[])">
+            <summary> KeyDown時のエラーメッセージ </summary>
+        </member>
+        <member name="M:CtrlLib.MyControls.Common.SetDateProperty(CtrlLib.MyControls.DateFormats,System.Int32@,System.String@)">
+            <summary> 日付入力パターンでPropertyを変更 </summary>
+            <param name="_customFormat">DateFormats</param>
+            <param name="_MaxLength">返す桁数</param>
+            <param name="_formatString">返すDateFormats</param>
+        </member>
+        <member name="M:CtrlLib.MyControls.Common.SetTimeProperty(CtrlLib.MyControls.TimeFormats,System.Int32@,System.String@)">
+            <summary> 時間入力パターンでPropertyを変更 </summary>
+            <param name="_customFormat">DateFormats</param>
+            <param name="_MaxLength">返す桁数</param>
+            <param name="_formatString">返すDateFormats</param>
+        </member>
+        <member name="M:CtrlLib.MyControls.Common.InputHaniCheck(System.String,System.String,System.Boolean)">
+            <summary> 入力値の範囲チェック </summary>
+            <param name="_strFrom"> 前 </param>
+            <param name="_strTo"> 後 </param>
+            <param name="_bolDate"> 省略可：省略時は日付じゃない </param>
+            <returns> 範囲OKまたは空白：True NG：False </returns>
+        </member>
+        <member name="M:CtrlLib.MyControls.Common.SetCheckBoxList(System.Windows.Forms.Control,System.Data.DataTable,System.Int32,System.String,System.String,System.String,System.Boolean,System.String)">
+            <summary>チェックボックス一覧のセット</summary>
+            <param name="_ctl">コントロール</param>
+            <param name="_dt">DataTable</param>
+            <param name="_MaxCnt">カウント</param>
+            <param name="_CtlNM">コントロール名</param>
+            <param name="_FieldCD">列コード</param>
+            <param name="_FieldNM">列名</param>
+            <param name="_CheckMode">チェック状況</param>
+            <param name="_FieldCheck">チェック列名</param>
+            <returns></returns>
+        </member>
+        <member name="M:CtrlLib.MyControls.Common.SelectNextControl(System.Windows.Forms.Control@,System.Windows.Forms.Control,System.Boolean)">
+            <summary> 次のコントロールへフォーカスを移動する </summary>
+            <param name="_current_control"> 現在のコントロール </param>
+            <param name="_parent_control"> 移動先選択用(Panelとかあるため) </param>
+            <param name="_forward"> オーダー内を前方に移動する場合は true。後方に移動する場合は false。 </param>
+        </member>
+        <member name="T:CtrlLib.MyControls.IsValidCharDelegate">
+            <summary>有効な文字デリゲート</summary>
+            <param name="sender">送信したオブジェクト</param>
+            <param name="c">文字</param>
+            <returns>True：有効、False：無効</returns>
+        </member>
+        <member name="T:CtrlLib.MyControls.TextEditFormatDelegate">
+            <summary>編集文字列</summary>
+            <param name="sender">送信したオブジェクト</param>
+            <param name="s">文字列</param>
+            <returns>文字列</returns>
+        </member>
+        <member name="T:CtrlLib.MyControls.TextDisplayFormatDelegate">
+            <summary>表示文字列</summary>
+            <param name="sender">送信したオブジェクト</param>
+            <param name="s">文字列</param>
+            <returns>文字列</returns>
+        </member>
+        <member name="T:CtrlLib.MyControls.ErrorNumbers">
+            <summary>
+            入力チェックのエラー番号
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="F:CtrlLib.MyControls.ErrorNumbers.OK">
+            <summary> エラーなし </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.ErrorNumbers.IsTextEmpty">
+            <summary> 必須テキスト空白 </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.ErrorNumbers.IsSelectEmpty">
+            <summary> 必須項目未選択 </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.ErrorNumbers.IsInputErr">
+            <summary> 日付などのフォーマットエラー </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.ErrorNumbers.IsLength">
+            <summary> 文字の長さエラー </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.ErrorNumbers.InvalidCharError">
+            <summary> 禁則文字エラー </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.ErrorNumbers.InvalidCastError">
+            <summary> 入力値無効エラー </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.ErrorNumbers.MinusError">
+            <summary> マイナス入力エラー </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.ErrorNumbers.ZeroError">
+            <summary> ゼロ入力エラー </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.ErrorNumbers.DecimalError">
+            <summary> 小数入力不可エラー </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.ErrorNumbers.DateError1900">
+            <summary> 1900以前を制限 </summary>
+        </member>
+        <member name="T:CtrlLib.MyControls.InputPatterns">
+            <summary>
+            テキストボックスの入力パターン
+            </summary>
+            <remarks></remarks>
+            <memo>追加時は複数個所修正が必要となります。</memo>
+        </member>
+        <member name="F:CtrlLib.MyControls.InputPatterns.All">
+            <summary>すべて</summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.InputPatterns.Alphabet">
+            <summary>アルファベット＋数字</summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.InputPatterns.AlphabetOnly">
+            <summary>アルファベットのみ</summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.InputPatterns.Code">
+            <summary> Code(アルファベット＋数字) </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.InputPatterns.CodeSp">
+            <summary> CodeSp(アルファベット＋数字＋記号) </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.InputPatterns.Number">
+            <summary> Number（数字オンリー） </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.InputPatterns.KatakanaHalf">
+            <summary> KanaHalf(半角「カタカナ＋数字＋スペース」) </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "F:CtrlLib.MyControls.InputPatterns.Mail" -->
+        <member name="F:CtrlLib.MyControls.InputPatterns.File">
+            <summary>ファイル</summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.InputPatterns.Tel">
+            <summary>電話番号</summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.InputPatterns.Zip">
+            <summary>急便番号</summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.InputPatterns.Barcode">
+            <summary>バーコード</summary>
+        </member>
+        <member name="T:CtrlLib.MyControls.DateFormats">
+            <summary>
+            日付の入力パターン
+            </summary>
+            <remarks></remarks>
+            <memo>追加時はCommonのSetDatePropertyにも追加お願いします。</memo>
+        </member>
+        <member name="F:CtrlLib.MyControls.DateFormats.yyyyMMdd">
+            <summary>年月日</summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.DateFormats.yyyyMM">
+            <summary>年月</summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.DateFormats.MMdd">
+            <summary>月日</summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.DateFormats.yyyy">
+            <summary>年</summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.DateFormats.MM">
+            <summary>月</summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.DateFormats.dd">
+            <summary>日</summary>
+        </member>
+        <member name="T:CtrlLib.MyControls.TimeFormats">
+            <summary>
+            時間の入力パターン
+            </summary>
+            <remarks></remarks>
+            <memo>追加時はCommonのSetTimePropertyにも追加お願いします。</memo>
+        </member>
+        <member name="F:CtrlLib.MyControls.TimeFormats.HHmm">
+            <summary>時分</summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.TimeFormats.HH">
+            <summary>時</summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.TimeFormats.mm">
+            <summary>分</summary>
+        </member>
+        <member name="T:CtrlLib.MyControls.CellTypes">
+            <summary>
+            SpreadのCell設定
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="F:CtrlLib.MyControls.CellTypes.Hidden">
+            <summary> 非表示 </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.CellTypes.ReadText">
+            <summary> 読取テキスト </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.CellTypes.ReadNumber">
+            <summary> 読取数字 </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.CellTypes.ReadDate">
+            <summary> 読取日付 </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.CellTypes.ReadCheckBox">
+            <summary> チェックボックス </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.CellTypes.WriteText">
+            <summary> 書込テキスト </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.CellTypes.WriteNumber">
+            <summary> 書込数字 </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.CellTypes.WriteDate">
+            <summary> 書込日付 </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.CellTypes.WriteCheckBox">
+            <summary> チェックボックス </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.CellTypes.ComboBox">
+            <summary> コンボボックス </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.CellTypes.Button">
+            <summary> ボタン </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.CellTypes.Option">
+            <summary> マルチオプション </summary>
+        </member>
+        <member name="T:CtrlLib.MyControls.Cell">
+            <summary>
+            SpreadのCell設定
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="F:CtrlLib.MyControls.Cell.Hidden">
+            <summary> 非表示 </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.Cell.Text">
+            <summary> テキスト </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.Cell.Number">
+            <summary> 数字 </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.Cell.Date">
+            <summary> 日付 </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.Cell.CheckBox">
+            <summary> チェックボックス </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.Cell.ComboBox">
+            <summary> コンボボックス </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.Cell.Button">
+            <summary> ボタン </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.Cell.Option">
+            <summary> マルチオプション </summary>
+        </member>
+        <member name="T:CtrlLib.MyControls.ReadOrWrite">
+            <summary>
+            読み取り書き取り
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="F:CtrlLib.MyControls.ReadOrWrite.Read">
+            <summary> 読み取り </summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.ReadOrWrite.Write">
+            <summary> 書き取り </summary>
+        </member>
+        <member name="T:CtrlLib.MyControls.PasteTypes">
+            <summary>
+            貼り付けタイプ
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="F:CtrlLib.MyControls.PasteTypes.Default">
+            <summary>'貼り付け' の既定の処理を呼び出します。</summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.PasteTypes.Disabled">
+            <summary>'貼り付け' を一切禁止します。</summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.PasteTypes.Range">
+            <summary>MaxLength 以上の桁数になる場合は切り捨てます。</summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.PasteTypes.RangeAndRemove">
+            <summary>コントロールに設定されている有効文字のみ貼り付けます。</summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.PasteTypes.Control">
+            <summary>コントロールに側の処理に依存します。</summary>
+        </member>
+        <member name="T:CtrlLib.MyControls.SpreadModes">
+            <summary>スプレッドモード</summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.SpreadModes.Disp">
+            <summary>表示</summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.SpreadModes.Input">
+            <summary>入力</summary>
+        </member>
+        <member name="T:CtrlLib.MyControls.RowMoveModes">
+            <summary>行を移動のモード</summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.RowMoveModes.Up">
+            <summary>上</summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.RowMoveModes.Down">
+            <summary>下</summary>
+        </member>
+        <member name="T:CtrlLib.MyControls.SpreadPatterns">
+            <summary>スプレッドパータン</summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.SpreadPatterns.Single">
+            <summary>単一</summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.SpreadPatterns.Multi">
+            <summary>複数</summary>
+        </member>
+        <member name="T:CtrlLib.MyControls.SpreadResults">
+            <summary>スプレッド結果</summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.SpreadResults.OK">
+            <summary>成功</summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.SpreadResults.Error">
+            <summary>失敗</summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.SpreadResults.ErrorArgumentNull">
+            <summary>引数NULLのエラー</summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.SpreadResults.ErrorActiveSheetNotFound">
+            <summary>存在していないアクティブシートのエラー</summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.SpreadResults.ErrorRowNotFound">
+            <summary>存在していない行のエラー</summary>
+        </member>
+        <member name="F:CtrlLib.MyControls.SpreadResults.ErrorIndexOutOfRange">
+            <summary>インデックスが範囲外ですのエラー</summary>
+        </member>
+        <member name="T:CtrlLib.Logs">
+            <summary>GlobalContextの共通機能</summary>
+        </member>
+        <member name="P:CtrlLib.Logs.Set">
+            <summary>
+            規定の Logger を使用して ログ出力を行います。
+            </summary>
+        </member>
+        <member name="M:CtrlLib.Logs.Init(NLog.ILogger)">
+            <summary>ログを設置</summary>
+            <param name="log"></param>
+        </member>
+        <member name="T:CtrlLib.SQLLogs">
+            <summary>GlobalContextの共通機能</summary>
+        </member>
+        <member name="P:CtrlLib.SQLLogs.Set">
+            <summary>
+            規定の Logger を使用して ログ出力を行います。
+            </summary>
+        </member>
+        <member name="M:CtrlLib.SQLLogs.Init(NLog.ILogger)">
+            <summary>ログを設置</summary>
+            <param name="log"></param>
+        </member>
+        <member name="T:CtrlLib._99.MyControls._20.Control.NullableNumericUpDown">
+            <summary>Nullをセットできる</summary>
+        </member>
+        <member name="P:CtrlLib._99.MyControls._20.Control.NullableNumericUpDown.Value">
+            <summary>値</summary>
+        </member>
+        <member name="T:CtrlLib._99.MyControls._20.Control.ucGroupBox">
+            <summary>シングルライフ様向きグループボックス</summary>
+        </member>
+        <member name="P:CtrlLib._99.MyControls._20.Control.ucGroupBox.Text">
+            <summary>タイトル</summary>
+        </member>
+        <member name="P:CtrlLib._99.MyControls._20.Control.ucGroupBox.Font">
+            <summary>フォント</summary>
+        </member>
+        <member name="P:CtrlLib._99.MyControls._20.Control.ucGroupBox.HeaderForeColor">
+            <summary>タイトルの文字色</summary>
+        </member>
+        <member name="M:CtrlLib._99.MyControls._20.Control.ucGroupBox.#ctor">
+            <summary>初期設定</summary>
+        </member>
+        <member name="F:CtrlLib._99.MyControls._20.Control.ucGroupBox.components">
+            <summary> 
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:CtrlLib._99.MyControls._20.Control.ucGroupBox.Dispose(System.Boolean)">
+            <summary> 
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:CtrlLib._99.MyControls._20.Control.ucGroupBox.InitializeComponent">
+            <summary> 
+            Required method for Designer support - do not modify 
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="T:CtrlLib.FunctionButtons">
+            <summary> ファンクションボタン設定用構造体 </summary>
+        </member>
+        <member name="P:CtrlLib.FunctionButtons.Caption">
+            <summary>キャプション</summary>
+        </member>
+        <member name="P:CtrlLib.FunctionButtons.Enabled">
+            <summary>有効化</summary>
+        </member>
+        <member name="P:CtrlLib.FunctionButtons.CrLf">
+            <summary>改行</summary>
+        </member>
+        <member name="P:CtrlLib.FunctionButtons.Font">
+            <summary>フォント</summary>
+        </member>
+        <member name="M:CtrlLib.FunctionButtons.#ctor(System.String,System.Boolean,System.Boolean,System.Drawing.Font)">
+            <summary>初期設定</summary>
+            <param name="_caption">キャプション</param>
+            <param name="_enabled">有効化・無効化</param>
+            <param name="_CrLf">改行</param>
+            <param name="_font">フォント</param>
+        </member>
+        <member name="T:CtrlLib.ucFunction">
+            <summary> ファンクションボタン設定用構造体 </summary>
+        </member>
+        <member name="M:CtrlLib.ucFunction.get_FunctionButtonControls(System.Windows.Forms.Keys)">
+            <summary>ファンクションボタンを取得</summary>
+            <param name="key">Keys</param>
+            <returns>BaseButton</returns>
+        </member>
+        <member name="M:CtrlLib.ucFunction.set_FunctionButtonControls(System.Windows.Forms.Keys,CtrlLib.MyControls.BaseButton)">
+            <summary>ファンクションボタンをセット</summary>
+            <param name="key">Keys</param>
+            <param name="value">値</param>
+        </member>
+        <member name="P:CtrlLib.ucFunction.FunctionButtonCount">
+            <summary> ファンクションボタンの数 </summary>
+        </member>
+        <member name="P:CtrlLib.ucFunction.FunctionButtonFont">
+            <summary> ファンクションボタンのフォント </summary>
+        </member>
+        <member name="P:CtrlLib.ucFunction.FunctionButtonSize">
+            <summary> ファンクションボタンのサイズ </summary>
+        </member>
+        <member name="M:CtrlLib.ucFunction.#ctor">
+            <summary>初期設定</summary>
+        </member>
+        <member name="M:CtrlLib.ucFunction.ProcessDialogKey(System.Windows.Forms.Keys)">
+            <summary> フォーム上でファンクション キーが押された時の処理を行います。 </summary>
+        </member>
+        <member name="M:CtrlLib.ucFunction.InitializeFunctionButton">
+            <summary> ファンクションボタン設定 </summary>
+        </member>
+        <member name="M:CtrlLib.ucFunction.SetFunctionButtons(CtrlLib.FunctionButtons[])">
+            <summary> 用意されているファンクション ボタンのテキストと有効/無効の設定を行います。 </summary>
+        </member>
+        <member name="E:CtrlLib.ucFunction.F1">
+            <summary>F1キー</summary>
+        </member>
+        <member name="T:CtrlLib.ucFunction.F1EventHandler">
+            <summary>F1キーイベント</summary>
+        </member>
+        <member name="E:CtrlLib.ucFunction.F2">
+            <summary>F2キー</summary>
+        </member>
+        <member name="T:CtrlLib.ucFunction.F2EventHandler">
+            <summary>F2キーイベント</summary>
+        </member>
+        <member name="E:CtrlLib.ucFunction.F3">
+            <summary>F3キー</summary>
+        </member>
+        <member name="T:CtrlLib.ucFunction.F3EventHandler">
+            <summary>F3キーイベント</summary>
+        </member>
+        <member name="E:CtrlLib.ucFunction.F4">
+            <summary>F4キー</summary>
+        </member>
+        <member name="T:CtrlLib.ucFunction.F4EventHandler">
+            <summary>F4キーイベント</summary>
+        </member>
+        <member name="E:CtrlLib.ucFunction.F5">
+            <summary>F5キー</summary>
+        </member>
+        <member name="T:CtrlLib.ucFunction.F5EventHandler">
+            <summary>F5キーイベント</summary>
+        </member>
+        <member name="E:CtrlLib.ucFunction.F6">
+            <summary>F6キー</summary>
+        </member>
+        <member name="T:CtrlLib.ucFunction.F6EventHandler">
+            <summary>F6キー</summary>
+        </member>
+        <member name="E:CtrlLib.ucFunction.F7">
+            <summary>F7キー</summary>
+        </member>
+        <member name="T:CtrlLib.ucFunction.F7EventHandler">
+            <summary>F7キーイベント</summary>
+        </member>
+        <member name="E:CtrlLib.ucFunction.F8">
+            <summary>F8キー</summary>
+        </member>
+        <member name="T:CtrlLib.ucFunction.F8EventHandler">
+            <summary>F8キーイベント</summary>
+        </member>
+        <member name="E:CtrlLib.ucFunction.F9">
+            <summary>F9キー</summary>
+        </member>
+        <member name="T:CtrlLib.ucFunction.F9EventHandler">
+            <summary>F9キーイベント</summary>
+        </member>
+        <member name="E:CtrlLib.ucFunction.F10">
+            <summary>F10キー</summary>
+        </member>
+        <member name="T:CtrlLib.ucFunction.F10EventHandler">
+            <summary>F10キーイベント</summary>
+        </member>
+        <member name="E:CtrlLib.ucFunction.F11">
+            <summary>F11キー</summary>
+        </member>
+        <member name="T:CtrlLib.ucFunction.F11EventHandler">
+            <summary>F11キーイベント</summary>
+        </member>
+        <member name="E:CtrlLib.ucFunction.F12">
+            <summary>F12キー</summary>
+        </member>
+        <member name="T:CtrlLib.ucFunction.F12EventHandler">
+            <summary>F12キーイベント</summary>
+        </member>
+        <member name="M:CtrlLib.ucFunction.Dispose(System.Boolean)">
+            <summary>UserControl はコンポーネント一覧をクリーンアップするために dispose をオーバーライドします。</summary>
+            <param name="disposing"></param>
+        </member>
+        <member name="T:CtrlLib.Wfr.WfrBase">
+            <summary>
+            Wonderful Report 発行ベースクラス
+            </summary>
+            <remarks></remarks>
+            <history>
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            Create  1.00              Y.Ase       新規作成
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            </history>
+        </member>
+        <member name="F:CtrlLib.Wfr.WfrBase.mlstWfrCsv">
+            <summary> WonderfulReport wfrファイル＋csvファイル </summary>
+        </member>
+        <member name="F:CtrlLib.Wfr.WfrBase.mOutputDir">
+            <summary> Output Directory </summary>
+        </member>
+        <member name="F:CtrlLib.Wfr.WfrBase.mTitle">
+            <summary> Report Title </summary>
+        </member>
+        <member name="F:CtrlLib.Wfr.WfrBase.mReportId">
+            <summary> Report ID </summary>
+        </member>
+        <member name="F:CtrlLib.Wfr.WfrBase.mDriverName">
+            <summary> Printer Driver </summary>
+        </member>
+        <member name="F:CtrlLib.Wfr.WfrBase.mOffsetX">
+            <summary> Offset Value (x軸方向) </summary>
+        </member>
+        <member name="F:CtrlLib.Wfr.WfrBase.mOffsetY">
+            <summary> Offset Value (y軸方向) </summary>
+        </member>
+        <member name="F:CtrlLib.Wfr.WfrBase.mDirection">
+            <summary> 用紙方向 </summary>
+        </member>
+        <member name="F:CtrlLib.Wfr.WfrBase.mPaperNm">
+            <summary> 用紙名 </summary>
+        </member>
+        <member name="F:CtrlLib.Wfr.WfrBase.mExistHeader">
+            <summary> ヘッダー　</summary>
+        </member>
+        <member name="F:CtrlLib.Wfr.WfrBase.mIsPrint">
+            <summary>印刷をしたかどうかを判断するフラグ</summary>
+        </member>
+        <member name="P:CtrlLib.Wfr.WfrBase.CST_WONDERFUL_REPORT_DIR">
+            <summary> WFR参照ディレクトリ </summary>
+        </member>
+        <member name="M:CtrlLib.Wfr.WfrBase.#ctor(System.String,System.Data.DataTable,System.String,System.String,System.String)">
+            <summary>
+            コンストラクタ(DataTableを引き渡してCSV作成から)
+            wfrファイルとcsvファイルが一つだけのパターン
+            </summary>
+            <param name="inTitle"> ウィンドウタイトル </param>
+            <param name="inCsvData"> 帳票出力元データ </param>
+            <param name="inWfrFileName"> wfrファイル名(パスなし） </param>
+            <param name="inPaperNm"> 用紙名 </param>
+        </member>
+        <member name="M:CtrlLib.Wfr.WfrBase.#ctor(System.String,System.Collections.Generic.List{System.Data.DataTable},System.Collections.Generic.List{System.String},System.String,System.String)">
+            <summary>
+            コンストラクタ(DataTableを引き渡してCSV作成から)
+            wfrファイルとcsvファイルが複数ある(wfr:csv 1対1 )パターン
+            </summary>
+        </member>
+        <member name="M:CtrlLib.Wfr.WfrBase.#ctor(System.String,System.Collections.Generic.List{System.Collections.Generic.List{System.Data.DataTable}},System.Collections.Generic.List{System.String},System.String,System.String)">
+            <summary>
+            コンストラクタ(DataTableを引き渡してCSV作成から)
+            wfrファイルとcsvファイルが複数ある(wfr:csv 1対多 )パターン
+            </summary>
+        </member>
+        <member name="M:CtrlLib.Wfr.WfrBase.#ctor(System.String,System.String,System.String,System.String,System.Boolean,System.String)">
+            <summary>
+            コンストラクタ(csv作成後パターン)
+            wfrファイルとcsvファイルが一つだけのパターン
+            </summary>
+        </member>
+        <member name="M:CtrlLib.Wfr.WfrBase.#ctor(System.String,System.Collections.Generic.List{System.String},System.Collections.Generic.List{System.String},System.String,System.Boolean,System.String)">
+            <summary>
+            コンストラクタ(csv作成後パターン)
+            wfrファイルとcsvファイルが複数ある(wfr:csv 1対1 )パターン
+            </summary>
+        </member>
+        <member name="M:CtrlLib.Wfr.WfrBase.#ctor(System.String,System.Collections.Generic.List{System.Collections.Generic.List{System.String}},System.Collections.Generic.List{System.String},System.String,System.Boolean,System.String)">
+            <summary>
+            コンストラクタ(csv作成後パターン)
+            wfrファイルとcsvファイルが複数ある(wfr:csv 1対多 )パターン
+            </summary>
+        </member>
+        <member name="M:CtrlLib.Wfr.WfrBase.Init(System.String,System.Collections.Generic.List{System.Collections.Generic.List{System.Data.DataTable}},System.Collections.Generic.List{System.String},System.String,System.String)">
+            <summary>
+            初期処理 DataTable → csv変換後 
+            </summary>
+        </member>
+        <member name="M:CtrlLib.Wfr.WfrBase.Init(System.String,System.Collections.Generic.List{System.Collections.Generic.List{System.String}},System.Collections.Generic.List{System.String},System.String,System.Boolean,System.String)">
+            <summary>
+            初期処理 csvファイル名
+            </summary>
+        </member>
+        <member name="E:CtrlLib.Wfr.WfrBase.OnPrintAfter">
+            <summary>印字済みのイベント</summary>
+        </member>
+        <member name="T:CtrlLib.Wfr.WfrBase.OnPrintAfterEventHandler">
+            <summary>印字済みイベントのハンドル</summary>
+        </member>
+        <member name="M:CtrlLib.Wfr.WfrBase.ExecutePrint">
+            <summary>
+            印刷実行 プレビュー表示を行わない
+            </summary>
+            <returns></returns>
+            <remarks></remarks>
+        </member>
+        <member name="M:CtrlLib.Wfr.WfrBase.ExecutePreview">
+            <summary>
+            プレビューを表示する
+            </summary>
+            <returns></returns>
+            <remarks></remarks>
+        </member>
+        <member name="M:CtrlLib.Wfr.WfrBase.JoinCsv(System.String[]@,System.Boolean)">
+            <summary>csvファイル用の文字列配列を、csvフォーマットの文字列へ結合します。</summary>
+            <param name="strColumns">文字列配列</param>
+            <param name="_Crlf">改行判定</param>
+            <returns>
+            結合されたcsvフォーマットの文字列を返します。(文字列の終端に、vbCrLf を含みます)、
+            パラメータに誤りがある時は、 String.Empty を返します。</returns>
+            <remarks></remarks>
+        </member>
+        <member name="T:CtrlLib.MyForms.BaseForm">
+            <summary>
+            フォーム共通機能
+            </summary>
+            <summary>
+            BaseForm
+            </summary>
+            <remarks></remarks>
+            <history>
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            Create
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            </history>
+        </member>
+        <member name="M:CtrlLib.MyForms.BaseForm.Dispose(System.Boolean)">
+            <summary>
+            フォームがコンポーネントの一覧をクリーンアップするために dispose をオーバーライドします。
+            </summary>
+            <param name="disposing"></param>
+        </member>
+        <member name="F:CtrlLib.MyForms.BaseForm.components">
+            <summary>Windows フォーム デザイナで必要です。</summary>
+        </member>
+        <member name="M:CtrlLib.MyForms.BaseForm.InitializeComponent">
+            <summary>
+            Windows フォーム デザイナを使用して変更できます。
+            </summary>
+            <remarks>コード エディタを使って変更しないでください。</remarks>
+        </member>
+        <member name="P:CtrlLib.MyForms.BaseForm.StatusStrip1">
+            <summary>
+            状況エリア
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyForms.BaseForm.ToolStripStatusLabel1">
+            <summary>
+            状況テキスト
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyForms.BaseForm.ToolStripProgressBar1">
+            <summary>
+            状況プロセス
+            </summary>
+        </member>
+        <member name="P:CtrlLib.MyForms.BaseForm.OyaForm">
+            <summary>
+            位置調整用の親フォーム（直Ownerに入れると元の画面非表示なるからこっちにね)
+            </summary>
+            <value></value>
+            <returns></returns>
+            <remarks></remarks>
+        </member>
+        <member name="M:CtrlLib.MyForms.BaseForm.ShowDialog(CtrlLib.MyForms.BaseForm)">
+            <summary>
+            画面を表示
+            </summary>
+            <param name="frm">位置調整用の親フォーム（直Ownerに入れると元の画面非表示なるからこっちにね)</param>
+            <returns></returns>
+            <remarks></remarks>
+        </member>
+        <member name="P:CtrlLib.MyForms.BaseForm.OperatingMode">
+            <summary> 画面表示のモード </summary>
+        </member>
+        <member name="P:CtrlLib.MyForms.BaseForm.FormResult">
+            <summary> 画面終了時に戻りモード </summary>
+        </member>
+        <member name="P:CtrlLib.MyForms.BaseForm.ChangeFlg">
+            <summary> コントロールの値が変わったかどうかを示します。 </summary>
+        </member>
+        <member name="P:CtrlLib.MyForms.BaseForm.SysDate">
+            <summary> システム日付 </summary>
+        </member>
+        <member name="P:CtrlLib.MyForms.BaseForm.Info">
+            <summary> 情報 </summary>
+        </member>
+        <member name="P:CtrlLib.MyForms.BaseForm.CloseButton">
+            <summary> 閉じるボタン有効無効 </summary>
+        </member>
+        <member name="P:CtrlLib.MyForms.BaseForm.ProgramID">
+            <summary> 画面ID </summary>
+        </member>
+        <member name="M:CtrlLib.MyForms.BaseForm.#ctor">
+            <summary>
+            初期設定
+            </summary>
+        </member>
+        <member name="E:CtrlLib.MyForms.BaseForm.OnOperatingModeChanged">
+            <summary> 処理モード変更時に発生するイベント </summary>
+        </member>
+        <member name="T:CtrlLib.MyForms.BaseForm.OnOperatingModeChangedEventHandler">
+            <summary>
+            OnOperatingModeChangedイベントの代表者
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyForms.BaseForm.Form_Load(System.Object,System.EventArgs)">
+            <summary> Form_Load </summary>
+        </member>
+        <member name="M:CtrlLib.MyForms.BaseForm.Form_FormClosed(System.Object,System.Windows.Forms.FormClosedEventArgs)">
+            <summary> FormClosed </summary>
+        </member>
+        <member name="M:CtrlLib.MyForms.BaseForm.Form_KeyDown(System.Object,System.Windows.Forms.KeyEventArgs)">
+            <summary> KeyDown </summary>
+        </member>
+        <member name="M:CtrlLib.MyForms.BaseForm.Initialize(System.String,System.String,Microsoft.VisualBasic.ApplicationServices.AssemblyInfo,System.String)">
+            <summary> フォームの初期化 </summary>
+            <param name="_prg_id">画面ID</param>
+            <param name="_form_title"> フォーム名 </param>
+            <param name="_assembly_info">アッセンブリ情報</param>
+            <param name="_colorKbName">色区分</param>
+        </member>
+        <member name="M:CtrlLib.MyForms.BaseForm.Initialize(System.String,System.String,System.String,System.String)">
+            <summary> フォームの初期化 </summary>
+            <param name="_prg_id">画面ID</param>
+            <param name="_form_title"> フォーム名 </param>
+            <param name="program_name">画面名</param>
+            <param name="_colorKbName">色区分</param>
+        </member>
+        <member name="M:CtrlLib.MyForms.BaseForm.FormProcessStart">
+            <summary> 処理実行中のフォームの設定 </summary>
+        </member>
+        <member name="M:CtrlLib.MyForms.BaseForm.FormProcessEnd">
+            <summary> 処理未実行時のフォームの設定 </summary>
+        </member>
+        <member name="P:CtrlLib.MyForms.BaseForm.CreateParams">
+            <summary> 閉じるボタン使用不可化 </summary>
+            <remarks>コントロールボックスの閉じるボタンを使用不可状態にします。</remarks>
+        </member>
+        <member name="M:CtrlLib.MyForms.BaseForm.GetFunctionButtonControls(System.Windows.Forms.Keys)">
+            <summary>
+            ファンクションボタンを取得
+            </summary>
+            <param name="key"></param>
+            <returns></returns>
+        </member>
+        <member name="M:CtrlLib.MyForms.BaseForm.ProcessDialogKey(System.Windows.Forms.Keys)">
+            <summary> フォーム上でファンクション キーが押された時の処理を行います。 </summary>
+        </member>
+        <member name="M:CtrlLib.MyForms.BaseForm.searchFuncButton(System.Windows.Forms.Control.ControlCollection,System.Windows.Forms.Keys)">
+            <summary>
+            入力されたキーに対応するファンクションを捜索します。
+            見つかった場合はファンクションを実行します。
+            </summary>
+        </member>
+        <member name="M:CtrlLib.MyForms.BaseForm.ProgressBarInit(System.Int32,System.String)">
+            <summary>
+            プログレスバー・ラベルの初期化
+            </summary>
+            <param name="_Maximum">プログレスバーのマックス</param>
+            <param name="_LabelDisp">ラベルに表示する値</param>
+            <remarks></remarks>
+        </member>
+        <member name="M:CtrlLib.MyForms.BaseForm.ProgressBarAddValue(System.String)">
+            <summary>
+            プログレスバーのValue＋１とリフレッシュ
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="M:CtrlLib.MyForms.BaseForm.ProgressBarExit">
+            <summary>
+            プログレスバー・ラベルの非表示
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="T:CtrlLib.ucDateTimePicker">
+            <summary>手入力できるデートピッカー</summary>
+        </member>
+        <member name="M:CtrlLib.ucDateTimePicker.Dispose(System.Boolean)">
+            <summary>UserControl はコンポーネント一覧をクリーンアップするために dispose をオーバーライドします。</summary>
+        </member>
+        <member name="M:CtrlLib.ucDateTimePicker.#ctor">
+            <summary>初期設定</summary>
+        </member>
+        <member name="E:CtrlLib.ucDateTimePicker.Dtp_EnterFocusOut">
+            <summary>フォーカス開始のイベント</summary>
+        </member>
+        <member name="T:CtrlLib.ucDateTimePicker.Dtp_EnterFocusOutEventHandler">
+            <summary>フォーカス開始イベントのハンドル</summary>
+        </member>
+        <member name="E:CtrlLib.ucDateTimePicker.Dtp_TextChanged">
+            <summary>テキスト変更のイベント</summary>
+        </member>
+        <member name="T:CtrlLib.ucDateTimePicker.Dtp_TextChangedEventHandler">
+            <summary>テキスト変更のイベントのハンドル</summary>
+        </member>
+        <member name="P:CtrlLib.ucDateTimePicker.Caption">
+            <summary> コントロールに関連付けられた '表示名' を取得または設定します。 </summary>
+        </member>
+        <member name="P:CtrlLib.ucDateTimePicker.AllowEmpty">
+            <summary>空白を許可</summary>
+        </member>
+        <member name="P:CtrlLib.ucDateTimePicker.Value">
+            <summary>値</summary>
+        </member>
+        <member name="M:CtrlLib.ucDateTimePicker.SetValueFromStr(System.String)">
+            <summary>テキストから値をセット</summary>
+            <param name="pstrDate">テキスト</param>
+        </member>
+        <member name="M:CtrlLib.ucDateTimePicker.SetFocus">
+            <summary>フォーカス</summary>
+        </member>
+        <member name="M:CtrlLib.ucDateTimePicker.GetValueStr(System.String)">
+            <summary>値からテキストを取得</summary>
+            <param name="pstrFormat">フォーマット</param>
+            <returns>テキスト</returns>
+        </member>
+        <member name="M:CtrlLib.ucDateTimePicker.SetCaption(System.String)">
+            <summary>キャプションをセット</summary>
+            <param name="pstrCaption"></param>
+        </member>
+        <member name="M:CtrlLib.ucDateTimePicker.OnEnterDown(System.Object,System.Windows.Forms.KeyEventArgs)">
+            <summary>Enterキーを押下したのイベント</summary>
+            <param name="sender"></param>
+            <param name="e"></param>
+        </member>
+        <member name="T:CtrlLib.Message.frmMessage">
+            <summary>
+            カスタムメッセージボックス
+            </summary>
+            <remarks></remarks>
+            <history>
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            Create
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            </history>
+        </member>
+        <member name="M:CtrlLib.Message.frmMessage.Dispose(System.Boolean)">
+            <summary>フォームがコンポーネントの一覧をクリーンアップするために dispose をオーバーライドします。</summary>
+            <param name="disposing"></param>
+        </member>
+        <member name="P:CtrlLib.Message.frmMessage.MessageCD">
+            <summary> メッセージコード </summary>
+        </member>
+        <member name="P:CtrlLib.Message.frmMessage.Message">
+            <summary> メッセージ </summary>
+        </member>
+        <member name="P:CtrlLib.Message.frmMessage.DefaultButton">
+            <summary> メッセージボタン </summary>
+        </member>
+        <member name="P:CtrlLib.Message.frmMessage.MessageCategory">
+            <summary>メッセージ種別</summary>
+        </member>
+        <member name="M:CtrlLib.Message.frmMessage.#ctor">
+            <summary>初期設定</summary>
+        </member>
+        <member name="M:CtrlLib.Message.frmMessage.btnControl">
+            <summary> ボタン表示処理 </summary>
+        </member>
+        <member name="T:CtrlLib.frmPreview">
+            <summary>
+            WonderfulReport帳票プレビュー表示クラス
+            wfrファイルとcsvファイルを紐づけることで帳票プレビューを表示します。
+            プレビューを表示させずに直接印刷ダイアログを表示させることも可能です(DirectPrintメソッド)。
+            </summary>
+            <remarks></remarks>
+            <history>
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            Create  1.00  
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            </history>
+        </member>
+        <member name="M:CtrlLib.frmPreview.Dispose(System.Boolean)">
+            <summary>フォームがコンポーネントの一覧をクリーンアップするために dispose をオーバーライドします。</summary>
+            <param name="disposing"></param>
+        </member>
+        <member name="T:CtrlLib.frmPreview.WfrCsvSet">
+            <summary>
+            wfrファイルとcsvファイルのセット構造体
+            </summary>
+        </member>
+        <member name="F:CtrlLib.frmPreview.WfrCsvSet.WfrName">
+            <summary> wfrファイル（フルパス込） </summary>
+        </member>
+        <member name="F:CtrlLib.frmPreview.WfrCsvSet.CsvName">
+            <summary> CSVファイル（フルパス込） </summary>
+        </member>
+        <member name="T:CtrlLib.frmPreview.CZoom">
+            <summary>表示倍率コンボボックスにセットする構造体</summary>
+        </member>
+        <member name="F:CtrlLib.frmPreview.CZoom.m_strText">
+            <summary>表示倍率コンボボックスに表示するテキスト</summary>
+        </member>
+        <member name="F:CtrlLib.frmPreview.CZoom.m_strZoom">
+            <summary>AxWfrcLib.AxWfrc.SetOptions関数に必要な、帳票の表示倍率文字列</summary>
+        </member>
+        <member name="P:CtrlLib.frmPreview.CZoom.Text">
+            <summary>表示倍率コンボボックスに表示するテキスト</summary>
+        </member>
+        <member name="P:CtrlLib.frmPreview.CZoom.Zoom">
+            <summary>AxWfrcLib.AxWfrc.SetOptions関数に必要な、帳票の表示倍率文字列</summary>
+            <remarks>
+            normal1     | 標準1
+            normal2     | 標準2
+            adjustwidth | 幅を基準
+            whole       | 全体を表示
+            数値        | 表示倍率を指定します。100を指定すると等倍となります。(指定可能範囲:25～1000)
+            Wonderful Report 2005 Help より
+            </remarks>
+        </member>
+        <member name="M:CtrlLib.frmPreview.CZoom.#ctor(System.String@,System.String@)">
+            <summary>コンストラクタ</summary>
+            <param name="strText">表示倍率コンボボックスに表示するテキスト</param>
+            <param name="strZoom">AxWfrcLib.AxWfrc.SetOptions関数に必要な、帳票の表示倍率文字列</param>
+        </member>
+        <member name="F:CtrlLib.frmPreview.mTitle">
+            <summary> Report Title </summary>
+        </member>
+        <member name="F:CtrlLib.frmPreview.mDriverName">
+            <summary> Printer Driver </summary>
+        </member>
+        <member name="F:CtrlLib.frmPreview.mOffsetX">
+            <summary> Offset Value (x軸方向) </summary>
+        </member>
+        <member name="F:CtrlLib.frmPreview.mOffsetY">
+            <summary> Offset Value (y軸方向) </summary>
+        </member>
+        <member name="F:CtrlLib.frmPreview.mstrDirection">
+            <summary> 用紙方向 </summary>
+        </member>
+        <member name="F:CtrlLib.frmPreview.mstrTrayNm">
+            <summary> トレイ名 </summary>
+        </member>
+        <member name="F:CtrlLib.frmPreview.mstrPaperNm">
+            <summary> 用紙名 </summary>
+        </member>
+        <member name="F:CtrlLib.frmPreview.mintMaisu">
+            <summary> 枚数 </summary>
+        </member>
+        <member name="F:CtrlLib.frmPreview.mReportId">
+            <summary> Report Id </summary>
+        </member>
+        <member name="F:CtrlLib.frmPreview.mStatus">
+            <summary>frmPreviewWfrの状態を管理します。</summary>
+        </member>
+        <member name="F:CtrlLib.frmPreview.mIsPrint">
+            <summary>印刷をしたかどうかを判断するフラグ</summary>
+        </member>
+        <member name="P:CtrlLib.frmPreview.mExistHeader">
+            <summary>CSVにヘッダが含まれるかどうかのフラグ</summary>
+        </member>
+        <member name="F:CtrlLib.frmPreview.mlstWfrCsv">
+            <summary>帳票ファイルとCSVのパスのセットリスト</summary>
+        </member>
+        <member name="P:CtrlLib.frmPreview.IsPrint">
+            <summary>印刷フラグを取得します。</summary>
+            <returns>印刷をした時は True を返します。</returns>
+            <remarks>印刷をしたかどうかを判断するフラグ</remarks>
+        </member>
+        <member name="P:CtrlLib.frmPreview.ExistHeader">
+            <summary>
+            ヘッダがあるかどうか
+            </summary>
+            <value></value>
+            <returns></returns>
+            <remarks></remarks>
+        </member>
+        <member name="P:CtrlLib.frmPreview.WfrCsvList">
+            <summary>
+            wfrファイルとCSVのセットリスト
+            </summary>
+            <value></value>
+            <returns></returns>
+            <remarks></remarks>
+        </member>
+        <member name="P:CtrlLib.frmPreview.DriverName">
+            <summary>デフォルトのプリンタ名を取得または設定します。</summary>
+            <remarks>
+            PRINTER.xmlファイルより取得されます。
+            変更する時は、New～ShowDialogメソッドの間で指定します。
+            </remarks>
+        </member>
+        <member name="P:CtrlLib.frmPreview.OffsetX">
+            <summary>x軸座標オフセット値を取得または設定します。(1/10mm)</summary>
+            <remarks>
+            PRINTER.xmlファイルより取得されます。
+            変更する時は、New～ShowDialogメソッドの間で指定します。
+            </remarks>
+        </member>
+        <member name="P:CtrlLib.frmPreview.OffsetY">
+            <summary>y軸座標オフセット値を取得または設定します。(1/10mm)</summary>
+            <remarks>
+            PRINTER.xmlファイルより取得されます。
+            変更する時は、New～ShowDialogメソッドの間で指定します。
+            </remarks>
+        </member>
+        <member name="P:CtrlLib.frmPreview.PaperNm">
+            <summary>用紙名</summary>
+        </member>
+        <member name="P:CtrlLib.frmPreview.Direction">
+            <summary>用紙方向</summary>
+        </member>
+        <member name="P:CtrlLib.frmPreview.Maisu">
+            <summary>枚数</summary>
+        </member>
+        <member name="P:CtrlLib.frmPreview.Status">
+            <summary>状況</summary>
+        </member>
+        <member name="P:CtrlLib.frmPreview.ErrorCode">
+            <summary>エラーコード</summary>
+        </member>
+        <member name="P:CtrlLib.frmPreview.ErrorMessage">
+            <summary>エラーメッセージ</summary>
+        </member>
+        <member name="M:CtrlLib.frmPreview.#ctor(System.Collections.Generic.List{CtrlLib.frmPreview.WfrCsvSet},System.String,System.String,System.Double,System.Double,System.Boolean,System.String,System.String,System.String,System.String,System.Int32)">
+            <summary>コンストラクタ</summary>
+        </member>
+        <member name="M:CtrlLib.frmPreview.frmPreviewWfr_Load(System.Object,System.EventArgs)">
+            <summary>
+            frmPreviewWfr_Load
+            </summary>
+            <param name="sender">Object</param>
+            <param name="e">System.EventArgs</param>
+            <remarks></remarks>
+        </member>
+        <member name="M:CtrlLib.frmPreview.frmPreviewWfr_KeyDown(System.Object,System.Windows.Forms.KeyEventArgs)">
+            <summary>ファンクションボタンを押した時の処理</summary>
+        </member>
+        <member name="P:CtrlLib.frmPreview.CreateParams">
+            <summary>
+            Xボタン使用不可化
+            </summary>
+            <value></value>
+            <returns>System.Windows.Forms.CreateParams</returns>
+            <remarks>コントロールボックスのXボタンを使用不可状態にします。</remarks>
+        </member>
+        <member name="M:CtrlLib.frmPreview.ProcessCmdKey(System.Windows.Forms.Message@,System.Windows.Forms.Keys)">
+            <summary>
+            ProcessCmdKey
+            </summary>
+            <param name="msg">System.Windows.Forms.Message</param>
+            <param name="keyData">System.Windows.Forms.Keys</param>
+            <returns></returns>
+            <remarks></remarks>
+        </member>
+        <member name="M:CtrlLib.frmPreview.FormPreviousPage">
+            <summary>
+            F6:前へ
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="M:CtrlLib.frmPreview.FormNextPage">
+            <summary>
+            F7:次へ
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="M:CtrlLib.frmPreview.FormPrint">
+            <summary>
+            F8:印刷
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="M:CtrlLib.frmPreview.FormClose">
+            <summary>
+            F9:終了
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="M:CtrlLib.frmPreview.InitializefrmPreviewWfr">
+            <summary>初期処理を行います。</summary>
+            <remarks>この関数は、コンストラクタ処理時に1度だけ呼び出してください。</remarks>
+        </member>
+        <member name="M:CtrlLib.frmPreview.OpenReport">
+            <summary>帳票を開きます。</summary>
+        </member>
+        <member name="M:CtrlLib.frmPreview.CloseReport">
+            <summary>帳票を閉じます。</summary>
+        </member>
+        <member name="M:CtrlLib.frmPreview.DirectPrint">
+            <summary>
+            帳票プレビューを表示させずに直接印刷ダイアログを表示させます。
+            </summary>
+        </member>
+        <member name="M:CtrlLib.frmPreview.btnPrintoutHide">
+            <summary>
+            印刷ボタンを非表示にする。
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="M:CtrlLib.frmPreview.UpdatePageNo">
+            <summary>ページ番号を更新します。</summary>
+        </member>
+        <member name="M:CtrlLib.frmPreview.GetAxWfrcErrorMsg(System.Int32)">
+            <summary>エラーメッセージを取得します。</summary>
+        </member>
+        <member name="T:CtrlLib.frmprint">
+            <summary>
+            
+            </summary>
+            <remarks></remarks>
+            <history>
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            Create  1.00  
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            </history>
+        </member>
+        <member name="F:CtrlLib.frmprint.c_ryomenValue">
+            <summary> 両面印刷 コンボボックス表示内容 / Wonderｵﾌﾟｼｮﾝ設定値 </summary>
+        </member>
+        <member name="F:CtrlLib.frmprint.AxWfrc1">
+            <summary>AxWfrcLib.AxWfrcオブジェクト</summary>
+            <remarks>frmPreviewから参照します。</remarks>
+        </member>
+        <member name="F:CtrlLib.frmprint.mDriverName">
+            <summary> Printer Driver </summary>
+        </member>
+        <member name="F:CtrlLib.frmprint.mOffsetX">
+            <summary> Offset Value (x軸方向) </summary>
+        </member>
+        <member name="F:CtrlLib.frmprint.mOffsetY">
+            <summary> Offset Value (y軸方向) </summary>
+        </member>
+        <member name="F:CtrlLib.frmprint.mstrDirection">
+            <summary> 用紙方向 </summary>
+        </member>
+        <member name="F:CtrlLib.frmprint.mstrTrayNm">
+            <summary> トレイ名 </summary>
+        </member>
+        <member name="F:CtrlLib.frmprint.mstrRyomenNm">
+            <summary> 両面設定 </summary>
+        </member>
+        <member name="F:CtrlLib.frmprint.mstrPaperNm">
+            <summary> 用紙名 </summary>
+        </member>
+        <member name="F:CtrlLib.frmprint.mintMaisu">
+            <summary> 枚数 </summary>
+        </member>
+        <member name="F:CtrlLib.frmprint.mIsPrint">
+            <summary>印刷をしたかどうかを判断するフラグ</summary>
+        </member>
+        <member name="P:CtrlLib.frmprint.IsPrint">
+            <summary>印刷フラグを取得します。</summary>
+            <remarks>印刷をした時、True</remarks>
+        </member>
+        <member name="P:CtrlLib.frmprint.OffsetX">
+            <summary>x軸オフセット値を取得または設定します。(1/10mm)</summary>
+            <remarks>
+            1/10mm単位の値を保持します。
+            印刷時、AxWfrcLib.AxWfrc.PrintOutメソッドには1/100mm単位の値をセットします。
+            プリンタ設定フォームでは、0.1mm単位で調整します。 </remarks>
+        </member>
+        <member name="P:CtrlLib.frmprint.OffsetY">
+            <summary>y軸オフセット値を取得または設定します。(1/10mm)</summary>
+            <remarks> 1/10mm単位の値を保持します。
+            印刷時、AxWfrcLib.AxWfrc.PrintOutメソッドには1/100mm単位の値をセットします。
+            プリンタ設定フォームでは、0.1mm単位で調整します。 </remarks>
+        </member>
+        <member name="P:CtrlLib.frmprint.TrayNm">
+            <summary>給紙トレイ</summary>
+        </member>
+        <member name="P:CtrlLib.frmprint.RyomenNm">
+            <summary>
+            両面印刷設定を取得または設定します。
+            </summary>
+        </member>
+        <member name="P:CtrlLib.frmprint.PaperNm">
+            <summary>用紙名</summary>
+        </member>
+        <member name="P:CtrlLib.frmprint.Direction">
+            <summary>印刷方向</summary>
+        </member>
+        <member name="P:CtrlLib.frmprint.IntDirection">
+            <summary>用紙方向</summary>
+        </member>
+        <member name="P:CtrlLib.frmprint.DriverName">
+            <summary>印刷をするプリンタ名を取得または設定します。</summary>
+            <remarks>String.Emptyの時、通常使うプリンタが使用されます。</remarks>
+        </member>
+        <member name="P:CtrlLib.frmprint.Maisu">
+            <summary>枚数</summary>
+        </member>
+        <member name="P:CtrlLib.frmprint.SelectPage">
+            <summary>印刷設定を取得します。</summary>
+        </member>
+        <member name="P:CtrlLib.frmprint.Status">
+            <summary>状況</summary>
+        </member>
+        <member name="M:CtrlLib.frmprint.#ctor(AxWfr2016c.AxWfrControl)">
+            <summary>コンストラクタ</summary>
+            <param name="AxWfrcLib_AxWfrc">frmPreview.AxWfrc1オブジェクトを指定します。</param>
+        </member>
+        <member name="M:CtrlLib.frmprint.frmPrintPage_Load(System.Object,System.EventArgs)">
+            <summary>
+            frmPrintPage_Load
+            </summary>
+            <param name="sender">Object</param>
+            <param name="e">System.EventArgs</param>
+            <remarks></remarks>
+        </member>
+        <member name="P:CtrlLib.frmprint.CreateParams">
+            <summary> Xボタン使用不可化 </summary>
+            <value></value>
+            <returns>System.Windows.Forms.CreateParams</returns>
+            <remarks>コントロールボックスのXボタンを使用不可状態にします。</remarks>
+        </member>
+        <member name="M:CtrlLib.frmprint.ProcessCmdKey(System.Windows.Forms.Message@,System.Windows.Forms.Keys)">
+            <summary>
+            ProcessCmdKey
+            </summary>
+            <param name="msg">System.Windows.Forms.Message</param>
+            <param name="keyData">System.Windows.Forms.Keys</param>
+            <returns></returns>
+            <remarks></remarks>
+        </member>
+        <member name="M:CtrlLib.frmprint.FormPrint(System.Boolean)">
+            <summary>
+            F1:印刷
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="M:CtrlLib.frmprint.FormClose">
+            <summary>
+            F9:終了
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="M:CtrlLib.frmprint.InitializefrmPrintPage(AxWfr2016c.AxWfrControl@)">
+            <summary>初期処理を行います。</summary>
+            <remarks>この関数は、コンストラクタ処理時に1度だけ呼び出してください。</remarks>
+        </member>
+        <member name="M:CtrlLib.frmprint.ExecutePrintout(System.Boolean)">
+            <summary>印刷処理をします。</summary>
+            <remarks>帳票の印刷をして、印刷フラグをTrueに設定します。</remarks>
+        </member>
+        <member name="T:CtrlLib.IPrint">
+            <summary>
+            Wonderful Report 印刷用インターフェイス
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="T:CtrlLib.IPrint.WindowMessages">
+            <summary>
+            Window Messages
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="T:CtrlLib.IPrint.EnumPage">
+            <summary>印刷範囲の設定</summary>
+        </member>
+        <member name="F:CtrlLib.IPrint.EnumPage.PageNone">
+            <summary>印刷範囲が指定されていません。</summary>
+        </member>
+        <member name="F:CtrlLib.IPrint.EnumPage.PageAll">
+            <summary>前頁</summary>
+        </member>
+        <member name="F:CtrlLib.IPrint.EnumPage.PageCurrent">
+            <summary>現在の頁</summary>
+        </member>
+        <member name="F:CtrlLib.IPrint.EnumPage.PageRange">
+            <summary>範囲指定</summary>
+        </member>
+        <member name="T:CtrlLib.IPrint.EnumLineFeed">
+            <summary>csvファイルの行末文字</summary>
+        </member>
+        <member name="F:CtrlLib.IPrint.EnumLineFeed.LineFeedLf">
+            <summary>ControlChars.Cr</summary>
+        </member>
+        <member name="F:CtrlLib.IPrint.EnumLineFeed.LineFeedCr">
+            <summary>ControlChars.Lf</summary>
+        </member>
+        <member name="F:CtrlLib.IPrint.EnumLineFeed.LineFeedCrLf">
+            <summary>ControlChars.CrLf</summary>
+        </member>
+        <member name="T:CtrlLib.IPrint.EnumStatus">
+            <summary>frmPreviewWfrの状態を管理します。</summary>
+        </member>
+        <member name="F:CtrlLib.IPrint.EnumStatus.StatusNone">
+            <summary>初期化されていません。</summary>
+        </member>
+        <member name="F:CtrlLib.IPrint.EnumStatus.StatusOpend">
+            <summary>帳票の表示しています。</summary>
+        </member>
+        <member name="F:CtrlLib.IPrint.EnumStatus.StatusInitialized">
+            <summary>初期化完了</summary>
+        </member>
+        <member name="F:CtrlLib.IPrint.EnumStatus.StatusError">
+            <summary>エラーが発生しました。</summary>
+        </member>
+        <member name="T:CtrlLib.IPrint.EnumResult">
+            <summary> 実行結果 </summary>
+        </member>
+        <member name="F:CtrlLib.IPrint.EnumResult.ResultOK">
+            <summary> OK </summary>
+        </member>
+        <member name="F:CtrlLib.IPrint.EnumResult.ResultError">
+            <summary> エラー </summary>
+        </member>
+        <member name="F:CtrlLib.IPrint.EnumResult.Error_NoneRecord">
+            <summary> レコードなし </summary>
+        </member>
+        <member name="F:CtrlLib.IPrint.EnumResult.Error_MissingCreateDataTable">
+            <summary> データテーブル作成失敗 </summary>
+        </member>
+        <member name="F:CtrlLib.IPrint.EnumResult.Error_MissingReadXml">
+            <summary> Xml読込失敗 </summary>
+        </member>
+        <member name="F:CtrlLib.IPrint.EnumResult.Error_NullParameter">
+            <summary> パラメータエラー </summary>
+        </member>
+        <member name="F:CtrlLib.IPrint.EnumResult.Error_CanGetPrinterInfo">
+            <summary> CanGetPrinterInfo関数 実行エラー </summary>
+        </member>
+        <member name="T:CtrlLib.xmlPrinter">
+            <summary> Printer.xml ノード設定 </summary>
+        </member>
+        <member name="F:CtrlLib.xmlPrinter.XML_PRINTER_ID">
+            <summary> XML ID ノード名 </summary>
+        </member>
+        <member name="F:CtrlLib.xmlPrinter.XML_PRINTER_DRIVER_PATH">
+            <summary> XML PrinterDriverPath ノード名 </summary>
+        </member>
+        <member name="F:CtrlLib.xmlPrinter.XML_PRINTER_OFFSET_X_PATH">
+            <summary> XML PrinterOffsetXPath ノード名 </summary>
+        </member>
+        <member name="F:CtrlLib.xmlPrinter.XML_PRINTER_OFFSET_Y_PATH">
+            <summary> XML PrinterOffsetYPath ノード名 </summary>
+        </member>
+        <member name="F:CtrlLib.xmlPrinter.XML_PRINTER_TRAY_NAME">
+            <summary> XML PrinterTrayName ノード名 </summary>
+        </member>
+        <member name="F:CtrlLib.xmlPrinter.XML_PRINTER_RYOMEN">
+            <summary> XML PrinterRyomen ノード名 </summary>
+        </member>
+        <member name="F:CtrlLib.xmlPrinter.XML_PRINTER_YOSHI_NAME">
+            <summary> XML PrinterYoshiName ノード名 </summary>
+        </member>
+        <member name="M:CtrlLib.xmlPrinter.get_PrinterID(System.String)">
+            <summary>
+            Printer.xml 設定値取得 帳票名
+            </summary>
+            <param name="reportId">レポートID</param>
+        </member>
+        <member name="M:CtrlLib.xmlPrinter.get_PrinterDriverPath(System.String)">
+            <summary>
+            Printer.xml 設定値取得 プリンタドライバ名
+            </summary>
+            <param name="reportId">レポートID</param>
+        </member>
+        <member name="M:CtrlLib.xmlPrinter.set_PrinterDriverPath(System.String,System.String)">
+            <summary>
+            Printer.xml 設定値更新 プリンタドライバ名
+            </summary>
+            <param name="reportId">レポートID</param>
+            <param name="value">設定値</param>
+        </member>
+        <member name="M:CtrlLib.xmlPrinter.get_PrinterOffsetXPath(System.String)">
+            <summary>
+            Printer.xml 設定値取得 横オフセット（mm）
+            </summary>
+            <param name="reportId">レポートID</param>
+        </member>
+        <member name="M:CtrlLib.xmlPrinter.set_PrinterOffsetXPath(System.String,System.String)">
+            <summary>
+            Printer.xml 設定値取得 横オフセット（mm）
+            </summary>
+            <param name="reportId">レポートID</param>
+        </member>
+        <member name="M:CtrlLib.xmlPrinter.get_PrinterOffsetYPath(System.String)">
+            <summary>
+            Printer.xml 設定値取得 縦オフセット（mm）
+            </summary>
+            <param name="reportId">レポートID</param>
+            <returns>縦オフセット（mm）</returns>
+        </member>
+        <member name="M:CtrlLib.xmlPrinter.set_PrinterOffsetYPath(System.String,System.String)">
+            <summary>
+            Printer.xml 設定値更新 縦オフセット（mm）
+            </summary>
+            <param name="reportId">レポートID</param>
+            <param name="value">設定値</param>
+        </member>
+        <member name="M:CtrlLib.xmlPrinter.get_PrinterTrayName(System.String)">
+            <summary>
+            Printer.xml 設定値取得 給紙トレイ
+            </summary>
+            <param name="reportId">レポートID</param>
+            <returns>トレイ名</returns>
+        </member>
+        <member name="M:CtrlLib.xmlPrinter.set_PrinterTrayName(System.String,System.String)">
+            <summary>Printer.xml 設定値更新 給紙トレイ</summary>
+            <param name="reportId">レポートID</param>
+            <param name="value">設定値</param>
+        </member>
+        <member name="M:CtrlLib.xmlPrinter.get_PrinterRyomen(System.String)">
+            <summary>
+            Printer.xml 設定値取得 両面
+            </summary>
+            <param name="reportId">レポートID</param>
+        </member>
+        <member name="M:CtrlLib.xmlPrinter.set_PrinterRyomen(System.String,System.String)">
+            <summary>
+            Printer.xml 設定値更新 両面
+            </summary>
+            <param name="reportId">レポートID</param>
+            <param name="value">設定値</param>
+        </member>
+        <member name="M:CtrlLib.xmlPrinter.get_PrinterYoshiNm(System.String)">
+            <summary>
+            Printer.xml 設定値取得 用紙名
+            </summary>
+            <param name="reportId">レポートID</param>
+        </member>
+        <member name="M:CtrlLib.xmlPrinter.set_PrinterYoshiNm(System.String,System.String)">
+            <summary>
+            Printer.xml 設定値更新 用紙名
+            </summary>
+            <param name="reportId">レポートID</param>
+            <param name="value">設定値</param>
+        </member>
+        <member name="T:CtrlLib.Input.frmNumberInput">
+            <summary>
+            カスタムメッセージボックス
+            </summary>
+            <remarks></remarks>
+            <history>
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            Create
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            </history>
+        </member>
+        <member name="P:CtrlLib.Input.frmNumberInput.MaxLength">
+            <summary> 最大入力桁数 </summary>
+        </member>
+        <member name="P:CtrlLib.Input.frmNumberInput.NumberResult">
+            <summary> 戻り値 </summary>
+        </member>
+        <member name="M:CtrlLib.Input.frmNumberInput.#ctor(CtrlLib.MyControls.StringBox@)">
+            <summary>初期設定</summary>
+            <param name="t">StringBox</param>
+        </member>
+        <member name="T:CtrlLib.ClsMsgBox">
+            <summary>
+            メッセージクラス
+            </summary>
+            <remarks></remarks>
+            <history>
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            Create  1.00
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            </history>
+        </member>
+        <member name="F:CtrlLib.ClsMsgBox.NOT_EXIST_MESSAGE">
+            <summary> メッセージ取得失敗時のメッセージ内容 </summary>
+        </member>
+        <member name="F:CtrlLib.ClsMsgBox.DB_ERROR_MESSAGE">
+            <summary> データベースエラー時のメッセージ内容 </summary>
+        </member>
+        <member name="F:CtrlLib.ClsMsgBox.SYSTEM_ERROR_MESSAGE">
+            <summary> システムエラー時のメッセージ内容 </summary>
+        </member>
+        <member name="T:CtrlLib.ClsMsgBox.DefaultButtons">
+            <summary>デフォルトボタン</summary>
+        </member>
+        <member name="F:CtrlLib.ClsMsgBox.DefaultButtons.Button1">
+            <summary>ボタン１</summary>
+        </member>
+        <member name="F:CtrlLib.ClsMsgBox.DefaultButtons.Button2">
+            <summary>ボタン２</summary>
+        </member>
+        <member name="F:CtrlLib.ClsMsgBox.DefaultButtons.Button3">
+            <summary>ボタン３</summary>
+        </member>
+        <member name="T:CtrlLib.ClsMsgBox.MessageTypes">
+            <summary> メッセージボックスの種類 </summary>
+        </member>
+        <member name="F:CtrlLib.ClsMsgBox.MessageTypes.Normal">
+            <summary> Windows のメッセージボックス </summary>
+        </member>
+        <member name="F:CtrlLib.ClsMsgBox.MessageTypes.Custom">
+            <summary> カスタムタイプ のメッセージボックス(Form) </summary>
+        </member>
+        <member name="M:CtrlLib.ClsMsgBox.ShowMessage(System.String,System.String,System.Windows.Forms.MessageBoxButtons)">
+            <summary> メッセージ表示(置き換えなし) </summary>
+            <param name="title"> メッセージボックスのタイトル </param>
+            <param name="message_cd"> メッセージコード </param>
+            <param name="default_button"> 確認メッセージのみキャンセルボタンへ変更できる </param>
+            <returns> MsgBoxResult </returns>
+        </member>
+        <member name="M:CtrlLib.ClsMsgBox.ShowMessage(System.String,System.String,System.String,System.Windows.Forms.MessageBoxButtons)">
+            <summary> メッセージ表示(置き換え１つ) </summary>
+            <param name="title"> メッセージボックスのタイトル </param>
+            <param name="message_code"> メッセージコード </param>
+            <param name="replace_value"> 置き換え文字列 </param>
+            <param name="default_button"> 確認メッセージのみキャンセルボタンへ変更できる </param>
+            <returns> MsgBoxResult </returns>
+        </member>
+        <member name="M:CtrlLib.ClsMsgBox.ShowMessage(System.String,System.String,System.Exception,System.Windows.Forms.MessageBoxButtons)">
+            <summary> メッセージ表示(置き換え１つ) </summary>
+            <param name="title"> メッセージボックスのタイトル </param>
+            <param name="message_code"> メッセージコード </param>
+            <param name="ex"> 置き換え文字列 </param>
+            <param name="default_button"> 確認メッセージのみキャンセルボタンへ変更できる </param>
+            <returns> MsgBoxResult </returns>
+        </member>
+        <member name="M:CtrlLib.ClsMsgBox.ShowMessage(System.String,System.String,System.String,System.String,System.Windows.Forms.MessageBoxButtons)">
+            <summary> メッセージ表示(置き換え２つ) </summary>
+            <param name="title"> メッセージボックスのタイトル </param>
+            <param name="message_cd"> メッセージコード </param>
+            <param name="replace_value1"> 置き換え文字列１ </param>
+            <param name="replace_value2"> 置き換え文字列２ </param>
+            <param name="default_button"> 確認メッセージのみキャンセルボタンへ変更できる </param>
+            <returns>MsgBoxResult</returns>
+        </member>
+        <member name="M:CtrlLib.ClsMsgBox.ShowMessage(System.String,System.String,System.String[],System.Windows.Forms.MessageBoxButtons)">
+            <summary> メッセージ表示 </summary>
+            <param name="message_code"> メッセージコード </param>
+            <param name="replace_value"> 置き換え文字列 </param>
+            <param name="title"> メッセージボックスのタイトル </param>
+            <param name="default_button"> 確認メッセージのみキャンセルボタンへ変更できる </param>
+            <returns> MsgBoxResult </returns>
+        </member>
+        <member name="M:CtrlLib.ClsMsgBox.Init(CtrlLib.ClsMsgBox.MessageTypes,System.String,System.String[],System.String,System.Windows.Forms.MessageBoxButtons)">
+            <summary> メッセージ作成・表示(共通) </summary>
+            <param name="message_type"> メッセージボックスの種類 </param>
+            <param name="message_code"> メッセージコード </param>
+            <param name="replace_value"> 置き換え文字列 </param>
+            <param name="title"> メッセージボックスのタイトル </param>
+            <param name="default_button"> 確認メッセージのみキャンセルボタンへ変更できる </param>
+            <returns> MsgBoxResult </returns>
+        </member>
+        <member name="M:CtrlLib.ClsMsgBox.ShowCustomMessageBox(System.String,System.String,System.String,System.Windows.Forms.MessageBoxButtons)">
+            <summary> メッセージボックスカスタム </summary>
+            <param name="_message_cd"></param>
+            <param name="Msg"></param>
+            <param name="_title"></param>
+            <param name="_default_button"></param>
+            <returns> MsgBoxResult </returns>
+        </member>
+        <member name="M:CtrlLib.ClsMsgBox.SystemErrorMessage(System.Exception,System.String)">
+            <summary> ビジネスロジックにてException発生時呼び出されるメソッド </summary>
+            <param name="ex"> Exception </param>
+            <param name="title"> タイトル </param>
+        </member>
+        <member name="M:CtrlLib.ClsMsgBox.ShowDataBaseErrorMessage(System.Exception,System.String)">
+            <summary> データベースエラーメッセージ表示 </summary>
+            <param name="_ex"> Exception </param>
+            <param name="_title"> メッセージタイトル </param>
+        </member>
+        <member name="M:CtrlLib.ClsMsgBox.ShowSystemErrorMessage(System.Exception,System.String)">
+            <summary> システムエラーメッセージ表示 </summary>
+            <param name="ex"> Exception </param>
+            <param name="title"> メッセージタイトル </param>
+        </member>
+        <member name="T:CtrlLib.ComboData">
+            <summary>コンボボックスようのデータ</summary>
+        </member>
+        <member name="P:CtrlLib.ComboData.Text">
+            <summary>表示テキスト</summary>
+        </member>
+        <member name="P:CtrlLib.ComboData.Value">
+            <summary>値</summary>
+        </member>
+        <member name="M:CtrlLib.ComboData.#ctor(System.String,System.Object)">
+            <summary>初期設定</summary>
+            <param name="_text">表示テキスト</param>
+            <param name="_value">値</param>
+        </member>
+        <member name="M:CtrlLib.ComboData.ToString">
+            <summary>表示テキストの取得</summary>
+            <returns>表示テキスト</returns>
+        </member>
+        <member name="M:CtrlLib.ComboData.ToValue">
+            <summary>値の取得</summary>
+            <returns>値</returns>
+        </member>
+        <member name="T:CtrlLib.DotNetBarTabControl">
+            <summary>ヘッダーが左のタップコントロール</summary>
+        </member>
+        <member name="M:CtrlLib.DotNetBarTabControl.#ctor">
+            <summary>初期設定</summary>
+        </member>
+        <member name="M:CtrlLib.DotNetBarTabControl.CreateHandle">
+            <summary>ハンドルを作成</summary>
+        </member>
+        <member name="M:CtrlLib.DotNetBarTabControl.OnPaint(System.Windows.Forms.PaintEventArgs)">
+            <summary>ペイントのイベント</summary>
+            <param name="e"></param>
+        </member>
+        <member name="T:CtrlLib.EventArgsHandled">
+            <summary>イベントのハンドル</summary>
+        </member>
+        <member name="P:CtrlLib.EventArgsHandled.Handled">
+            <summary>イベントが処理されたかどうかを示す値を取得または設定します。</summary>
+            <returns>コントロールの既定の処理を省略する場合は true。コントロールの既定の処理と共にイベントも渡す場合は false。</returns>
+        </member>
+        <member name="M:CtrlLib.EventArgsHandled.#ctor">
+            <summary>初期設定</summary>
+        </member>
+        <member name="T:CtrlLib.EventArgsFunctionButtonClick">
+            <summary></summary>
+        </member>
+        <member name="T:CtrlLib.My.Resources.Resources">
+            <summary>
+              ローカライズされた文字列などを検索するための、厳密に型指定されたリソース クラスです。
+            </summary>
+        </member>
+        <member name="P:CtrlLib.My.Resources.Resources.ResourceManager">
+            <summary>
+              このクラスで使用されているキャッシュされた ResourceManager インスタンスを返します。
+            </summary>
+        </member>
+        <member name="P:CtrlLib.My.Resources.Resources.Culture">
+            <summary>
+              すべてについて、現在のスレッドの CurrentUICulture プロパティをオーバーライドします
+              現在のスレッドの CurrentUICulture プロパティをオーバーライドします。
+            </summary>
+        </member>
+        <member name="P:CtrlLib.My.Resources.Resources.avt">
+            <summary>
+              型 System.Drawing.Bitmap のローカライズされたリソースを検索します。
+            </summary>
+        </member>
+        <member name="T:ProgressBarSample.ProgressBarDisplayMode">
+            <summary>
+            ProgressBarDisplayMode
+            </summary>
+        </member>
+        <member name="F:ProgressBarSample.ProgressBarDisplayMode.NoText">
+            <summary>
+            NoText
+            </summary>
+        </member>
+        <member name="F:ProgressBarSample.ProgressBarDisplayMode.Percentage">
+            <summary>
+            Percentage
+            </summary>
+        </member>
+        <member name="F:ProgressBarSample.ProgressBarDisplayMode.CurrProgress">
+            <summary>
+            CurrProgress
+            </summary>
+        </member>
+        <member name="F:ProgressBarSample.ProgressBarDisplayMode.CustomText">
+            <summary>
+            CustomText
+            </summary>
+        </member>
+        <member name="F:ProgressBarSample.ProgressBarDisplayMode.TextAndPercentage">
+            <summary>
+            TextAndPercentage
+            </summary>
+        </member>
+        <member name="F:ProgressBarSample.ProgressBarDisplayMode.TextAndCurrProgress">
+            <summary>
+            TextAndCurrProgress
+            </summary>
+        </member>
+        <member name="T:ProgressBarSample.TextProgressBar">
+            <summary>
+            TextProgressBar
+            </summary>
+        </member>
+        <member name="P:ProgressBarSample.TextProgressBar.TextFont">
+            <summary>
+            TextFont
+            </summary>
+        </member>
+        <member name="P:ProgressBarSample.TextProgressBar.TextColor">
+            <summary>
+            TextColor
+            </summary>
+        </member>
+        <member name="P:ProgressBarSample.TextProgressBar.ProgressColor">
+            <summary>
+            ProgressColor
+            </summary>
+        </member>
+        <member name="P:ProgressBarSample.TextProgressBar.VisualMode">
+            <summary>
+            VisualMode
+            </summary>
+        </member>
+        <member name="P:ProgressBarSample.TextProgressBar.CustomText">
+            <summary>
+            CustomText
+            </summary>
+        </member>
+        <member name="M:ProgressBarSample.TextProgressBar.#ctor">
+            <summary>
+            TextProgressBar
+            </summary>
+        </member>
+        <member name="M:ProgressBarSample.TextProgressBar.OnPaint(System.Windows.Forms.PaintEventArgs)">
+            <summary>
+            OnPaint
+            </summary>
+            <param name="e"></param>
+        </member>
+        <member name="M:ProgressBarSample.TextProgressBar.Dispose">
+            <summary>
+            Dispose
+            </summary>
+        </member>
+    </members>
+</doc>

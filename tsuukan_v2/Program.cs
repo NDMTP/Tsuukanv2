@@ -5,6 +5,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using tsuukan_v2.Form;
 using tsuukan_v2.Forms;
 
 namespace tsuukan_v2
@@ -22,7 +23,7 @@ namespace tsuukan_v2
 
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new MainForm());
+            Application.Run(new frmtanto());
         }
     }
 }

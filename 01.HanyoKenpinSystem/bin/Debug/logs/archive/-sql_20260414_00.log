@@ -1,0 +1,14 @@
+[2026-04-14 17:31:53.8156] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 

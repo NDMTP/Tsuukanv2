@@ -1,0 +1,599 @@
+[2026-06-16 16:35:05.9379] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+  AND jch_delete_datetime is null 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-06-16 16:35:06.9771] [DEBUG] 
+ SELECT 
+  * 
+ FROM 
+    v_juchu_list  
+WHERE 
+  jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 1  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-06-16 16:35:18.6011] [DEBUG] 
+ SELECT 
+  * 
+ FROM 
+    v_juchu_list  
+WHERE 
+  jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 108  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-06-16 16:35:57.6135] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+  AND jch_delete_datetime is null 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-06-16 16:35:59.8224] [DEBUG] 
+ SELECT 
+  * 
+ FROM 
+    v_juchu_list  
+WHERE 
+  jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 59  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-06-16 18:20:49.9588] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-06-16 18:20:49.9703] [DEBUG] 
+SELECT 
+  SCHEMA_NAME(t1.schema_id) AS schemaName 
+ ,t1.name AS tableName 
+ ,t2.name AS columnName 
+ ,t2.is_identity 
+FROM 
+  sys.tables t1 
+INNER JOIN 
+  sys.columns t2 
+  ON t1.object_id = t2.object_id 
+WHERE 
+  t2.is_identity = 1 
+  AND t1.name = 'trn_juchu' 
+  AND t2.name = 'jch_shiji_no' 
+ 
+; 
+
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-06-16 18:20:49.9703] [DEBUG] 
+ SELECT * FROM mst_meisho 
+ WHERE mei_kb = @mei_kb 
+   AND mei_hyoji_kb = 1 
+ ORDER BY mei_sort 
+
+@mei_kb = 'file_type'  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-06-16 18:20:55.5340] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 59  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-06-16 18:20:55.6448] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 59  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-06-16 20:02:20.1199] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+  AND jch_delete_datetime is null 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 16:52:01.3936] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+  AND jch_delete_datetime is null 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 16:52:09.8112] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 16:52:09.8112] [DEBUG] 
+SELECT 
+  SCHEMA_NAME(t1.schema_id) AS schemaName 
+ ,t1.name AS tableName 
+ ,t2.name AS columnName 
+ ,t2.is_identity 
+FROM 
+  sys.tables t1 
+INNER JOIN 
+  sys.columns t2 
+  ON t1.object_id = t2.object_id 
+WHERE 
+  t2.is_identity = 1 
+  AND t1.name = 'trn_juchu' 
+  AND t2.name = 'jch_shiji_no' 
+ 
+; 
+
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 16:52:09.8723] [DEBUG] 
+ SELECT * FROM mst_meisho 
+ WHERE mei_kb = @mei_kb 
+   AND mei_hyoji_kb = 1 
+ ORDER BY mei_sort 
+
+@mei_kb = 'file_type'  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 16:53:31.9687] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+  AND jch_delete_datetime is null 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 16:53:42.3309] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 16:53:42.3309] [DEBUG] 
+SELECT 
+  SCHEMA_NAME(t1.schema_id) AS schemaName 
+ ,t1.name AS tableName 
+ ,t2.name AS columnName 
+ ,t2.is_identity 
+FROM 
+  sys.tables t1 
+INNER JOIN 
+  sys.columns t2 
+  ON t1.object_id = t2.object_id 
+WHERE 
+  t2.is_identity = 1 
+  AND t1.name = 'trn_juchu' 
+  AND t2.name = 'jch_shiji_no' 
+ 
+; 
+
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 16:53:42.3530] [DEBUG] 
+ SELECT * FROM mst_meisho 
+ WHERE mei_kb = @mei_kb 
+   AND mei_hyoji_kb = 1 
+ ORDER BY mei_sort 
+
+@mei_kb = 'file_type'  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 16:53:53.3603] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 52  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 16:53:53.5332] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 52  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 16:53:54.9937] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+  AND jch_delete_datetime is null 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 16:57:26.4083] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+  AND jch_delete_datetime is null 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 17:07:27.2979] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+  AND jch_delete_datetime is null 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 17:08:22.2334] [DEBUG] 
+ SELECT 
+  * 
+ FROM 
+    v_juchu_list  
+WHERE 
+  jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 51  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 17:08:40.1328] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+  AND jch_delete_datetime is null 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 17:08:41.8915] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 1  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 17:08:42.0955] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 1  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 17:08:44.8667] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+  AND jch_delete_datetime is null 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 17:09:13.3376] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 1  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 17:09:13.3376] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 1  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 17:09:18.2568] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+  AND jch_delete_datetime is null 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 17:09:37.7536] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 17:09:37.7536] [DEBUG] 
+SELECT 
+  SCHEMA_NAME(t1.schema_id) AS schemaName 
+ ,t1.name AS tableName 
+ ,t2.name AS columnName 
+ ,t2.is_identity 
+FROM 
+  sys.tables t1 
+INNER JOIN 
+  sys.columns t2 
+  ON t1.object_id = t2.object_id 
+WHERE 
+  t2.is_identity = 1 
+  AND t1.name = 'trn_juchu' 
+  AND t2.name = 'jch_shiji_no' 
+ 
+; 
+
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 17:09:37.7774] [DEBUG] 
+ SELECT * FROM mst_meisho 
+ WHERE mei_kb = @mei_kb 
+   AND mei_hyoji_kb = 1 
+ ORDER BY mei_sort 
+
+@mei_kb = 'file_type'  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 17:10:08.6095] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 53  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 17:10:08.6095] [DEBUG] 
+SELECT 
+   imf_column_no    , imf_header_name    , imf_template_no    , tef_field_name ,tef_disp_name ,tef_column_width
+FROM 
+  mst_import_field  
+    INNER JOIN mst_template_field ON tef_template_no = imf_template_no  
+WHERE 
+  imf_shiji_no = @imf_shiji_no 
+ORDER BY 
+    imf_sort ,imf_column_no 
+
+@imf_shiji_no = 53  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 17:10:08.6559] [DEBUG] 
+SELECT 
+   imf_column_no    , imf_header_name    , imf_template_no    , tef_field_name ,tef_disp_name ,tef_column_width
+FROM 
+  mst_import_field  
+    INNER JOIN mst_template_field ON tef_template_no = imf_template_no  
+WHERE 
+  imf_shiji_no = @imf_shiji_no 
+ORDER BY 
+    imf_sort ,imf_column_no 
+
+@imf_shiji_no = 53  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 17:10:08.6559] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 53  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 17:10:08.6559] [DEBUG] 
+SELECT 
+kea_value01 , kea_value02 , kpn_read1_value , kpn_read1_display , kpn_read2_value , kpn_sort , kpn_read1_code_type , kpn_read2_code_type , kpn_kenpin_datetime , kpn_kenpin_tanto_code , kpn_renban
+  ,kpn_kenpin_datetime    , kpn_kenpin_tanto_code 
+FROM 
+  trn_kenpin  
+    LEFT JOIN trn_kenpin_add On kpn_shiji_no = kea_shiji_no and kpn_renban = kea_renban   
+WHERE 
+  kpn_shiji_no = @kpn_shiji_no 
+ AND kpn_delete_datetime is null 
+ AND kpn_kenpin_datetime is null 
+ORDER BY 
+    kpn_renban 
+
+@kpn_shiji_no = 53  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 17:10:24.5612] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+  AND jch_delete_datetime is null 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 17:10:30.2436] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 1  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 17:10:30.2436] [DEBUG] 
+SELECT 
+  SCHEMA_NAME(t1.schema_id) AS schemaName 
+ ,t1.name AS tableName 
+ ,t2.name AS columnName 
+ ,t2.is_identity 
+FROM 
+  sys.tables t1 
+INNER JOIN 
+  sys.columns t2 
+  ON t1.object_id = t2.object_id 
+WHERE 
+  t2.is_identity = 1 
+  AND t1.name = 'trn_juchu' 
+  AND t2.name = 'jch_shiji_no' 
+ 
+; 
+
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 17:10:30.2536] [DEBUG] 
+ SELECT * FROM mst_meisho 
+ WHERE mei_kb = @mei_kb 
+   AND mei_hyoji_kb = 1 
+ ORDER BY mei_sort 
+
+@mei_kb = 'file_type'  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 17:10:30.2536] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 1  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 17:10:40.4561] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+  AND jch_delete_datetime is null 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 17:15:52.8149] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+  AND jch_delete_datetime is null 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 17:18:56.1107] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+  AND jch_delete_datetime is null 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 17:18:58.2160] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+  AND jch_delete_datetime is null 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 17:19:00.1101] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+  AND jch_delete_datetime is null 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-12-02 17:19:03.0629] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+  AND jch_delete_datetime is null 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 

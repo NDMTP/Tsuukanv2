@@ -1,0 +1,2304 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>SmtLib</name>
+    </assembly>
+    <members>
+        <member name="T:SmtLib.DataBaseObjects.SqlCompactCE">
+            <summary>SQLCEデータベース</summary>
+            <remarks>HT用のSDFファイルで</remarks>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SqlCompactCE.#ctor">
+            <summary>初期設定</summary>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SqlCompactCE.Open(System.String)">
+            <summary>データベースをオーペン</summary>
+            <param name="connectionString">接続文字列</param>
+            <returns></returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SqlCompactCE.Close">
+            <summary>データベースに切断</summary>
+            <returns>Results</returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SqlCompactCE.BeginTransaction(System.Data.IsolationLevel)">
+            <summary>トランザクションの開始</summary>
+            <param name="iso_lationLevel">分離レベル</param>
+            <returns>Results</returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SqlCompactCE.Rollback">
+            <summary>ロールバック</summary>
+            <returns>Results</returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SqlCompactCE.Commit">
+            <summary>コミット</summary>
+            <returns>Results</returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SqlCompactCE.OpenForSQLServerCompact(System.String)">
+            <summary>
+            SQLServerCompact用接続情報
+            </summary>
+            <returns></returns>
+            <remarks></remarks>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SqlCompactCE.CreateCommand(System.String)">
+            <summary>クエリからコマンドを作成</summary>
+            <param name="_query">クエリ</param>
+            <returns></returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SqlCompactCE.CreateParameter(System.Data.SqlServerCe.SqlCeCommand,System.String,System.Object)">
+            <summary>パラメータを作成</summary>
+            <param name="_command"></param>
+            <param name="_name"></param>
+            <param name="_value"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SqlCompactCE.ExecuteNonQuery(System.Data.SqlServerCe.SqlCeCommand)">
+            <summary>ExecuteNonQueryで実行</summary>
+            <param name="_command">コマンド</param>
+            <returns></returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SqlCompactCE.ExecuteNonQuery(System.String)">
+            <summary>ExecuteNonQueryで実行</summary>
+            <param name="_query">クエリ</param>
+            <returns></returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SqlCompactCE.ExecuteNonQuery(System.String,SmtLib.DataBaseObjects.SqlParameter[])">
+            <summary>ExecuteNonQueryで実行</summary>
+            <param name="_query">クエリ</param>
+            <param name="_params">パラメータ</param>
+            <returns></returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SqlCompactCE.ExecuteNonQuery(System.Text.StringBuilder,System.Collections.Generic.List{SmtLib.DataBaseObjects.SqlParameter})">
+            <summary>ExecuteNonQueryで実行</summary>
+            <param name="_query">クエリ</param>
+            <param name="_paramList">パラメータ一覧</param>
+            <returns></returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SqlCompactCE.ExecuteReader(System.Data.SqlServerCe.SqlCeCommand)">
+            <summary>ExecuteReaderで実行</summary>
+            <param name="_command">コマンド</param>
+            <returns></returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SqlCompactCE.ExecuteReader(System.String)">
+            <summary>ExecuteReaderで実行</summary>
+            <param name="_query">クエリ</param>
+            <returns></returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SqlCompactCE.ExecuteReader(System.String,SmtLib.DataBaseObjects.SqlParameter[])">
+            <summary>ExecuteReaderで実行</summary>
+            <param name="_query">クエリ</param>
+            <param name="_params">パラメータ</param>
+            <returns></returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SqlCompactCE.ExecuteReader(System.Text.StringBuilder,System.Collections.Generic.List{SmtLib.DataBaseObjects.SqlParameter})">
+            <summary>ExecuteReaderで実行</summary>
+            <param name="_query">クエリ</param>
+            <param name="_paramList">パラメータ一覧</param>
+            <returns></returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SqlCompactCE.ExecuteScalar(System.Data.SqlServerCe.SqlCeCommand)">
+            <summary>ExecuteScalarで実行</summary>
+            <param name="_command">コマンド</param>
+            <returns></returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SqlCompactCE.ExecuteScalar(System.String)">
+            <summary>ExecuteScalarで実行</summary>
+            <param name="_query">クエリ</param>
+            <returns></returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SqlCompactCE.ExecuteScalar(System.String,SmtLib.DataBaseObjects.SqlParameter[])">
+            <summary>ExecuteScalarで実行</summary>
+            <param name="_query">クエリ</param>
+            <param name="_params">パラメータ</param>
+            <returns></returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SqlCompactCE.ExecuteScalar(System.Text.StringBuilder,System.Collections.Generic.List{SmtLib.DataBaseObjects.SqlParameter})">
+            <summary>ExecuteScalarで実行</summary>
+            <param name="_query">クエリ</param>
+            <param name="_paramList">パラメータ一覧</param>
+            <returns></returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SqlCompactCE.ExecuteTable(System.Data.SqlServerCe.SqlCeCommand)">
+            <summary>ExecuteTableで実行</summary>
+            <param name="_command">コマンド</param>
+            <returns>DataTable</returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SqlCompactCE.ExecuteTable(System.String)">
+            <summary>ExecuteTableで実行</summary>
+            <param name="_query">クエリ</param>
+            <returns>DataTable</returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SqlCompactCE.ExecuteTable(System.String,SmtLib.DataBaseObjects.SqlParameter[])">
+            <summary>ExecuteTableで実行</summary>
+            <param name="_query">クエリ</param>
+            <param name="_params">パラメータ</param>
+            <returns>DataTable</returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SqlCompactCE.ExecuteTable(System.Text.StringBuilder,System.Collections.Generic.List{SmtLib.DataBaseObjects.SqlParameter})">
+            <summary>ExecuteTableで実行</summary>
+            <param name="_query">クエリ</param>
+            <param name="_paramList">パラメータ一覧</param>
+            <returns>DataTable</returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SqlCompactCE.CommandToDebugString(System.Data.Common.DbCommand)">
+            <summary>DEBUGためにコマンドからテキストに変換</summary>
+            <param name="command">コマンド</param>
+            <returns>クエリのテキスト</returns>
+        </member>
+        <member name="T:SmtLib.DataBaseObjects.Base">
+            <summary>
+            データベースのベース
+            </summary>
+        </member>
+        <member name="P:SmtLib.DataBaseObjects.Base.LastErrorCode">
+            <summary> オブジェクトに設定された エラー コードを取得します。 </summary>
+        </member>
+        <member name="P:SmtLib.DataBaseObjects.Base.LastErrorMessage">
+            <summary> エラーコードに関連付けられている メッセージを取得します。 </summary>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.Base.#ctor">
+            <summary>初期設定</summary>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.Base.Dispose(System.Boolean)">
+            <summary>コントロールを廃棄</summary>
+            <param name="disposing"></param>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.Base.Dispose">
+            <summary>このコードは、破棄可能なパターンを正しく実装できるように Visual Basic によって追加されました。</summary>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.Base.ClearLastError">
+            <summary> オブジェクトに設定されている エラー情報をクリアします。 </summary>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.Base.SetLastError(System.Int32)">
+            <summary>エラー状態の最後にセット</summary>
+            <param name="_code">エラーコード</param>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.Base.SetLastError(System.Int32,System.Object[])">
+            <summary>エラー状態の最後にセット</summary>
+            <param name="_code">エラーコード</param>
+            <param name="_args">引数</param>
+        </member>
+        <member name="T:SmtLib.DataBaseObjects.Database">
+            <summary>
+            データベース
+            </summary>
+        </member>
+        <member name="F:SmtLib.DataBaseObjects.Database.m_connection">
+            <summary>データベース接続</summary>
+        </member>
+        <member name="F:SmtLib.DataBaseObjects.Database.m_connection_string">
+            <summary>接続文字列</summary>
+        </member>
+        <member name="F:SmtLib.DataBaseObjects.Database.m_connection_timeout">
+            <summary>接続タイムアウト</summary>
+        </member>
+        <member name="F:SmtLib.DataBaseObjects.Database.m_dataSourceType">
+            <summary>データベース種別</summary>
+        </member>
+        <member name="F:SmtLib.DataBaseObjects.Database.m_transaction">
+            <summary>トランザクション</summary>
+        </member>
+        <member name="F:SmtLib.DataBaseObjects.Database.m_command_timeout">
+            <summary>クエリ実行タイムアウト</summary>
+        </member>
+        <member name="T:SmtLib.DataBaseObjects.Database.DataSourceTypes">
+            <summary>データベース種別</summary>
+        </member>
+        <member name="F:SmtLib.DataBaseObjects.Database.DataSourceTypes.None">
+            <summary>未定義</summary>
+        </member>
+        <member name="F:SmtLib.DataBaseObjects.Database.DataSourceTypes.Access">
+            <summary>MS Access</summary>
+        </member>
+        <member name="F:SmtLib.DataBaseObjects.Database.DataSourceTypes.SQLServer">
+            <summary>MS SQLServer</summary>
+        </member>
+        <member name="F:SmtLib.DataBaseObjects.Database.DataSourceTypes.PostgreSQL">
+            <summary>PostgreSQL</summary>
+        </member>
+        <member name="F:SmtLib.DataBaseObjects.Database.DataSourceTypes.SQLServerCompact">
+            <summary>SQLServerCompact</summary>
+        </member>
+        <member name="F:SmtLib.DataBaseObjects.Database.DataSourceTypes.Unknown">
+            <summary>未定義</summary>
+        </member>
+        <member name="P:SmtLib.DataBaseObjects.Database.ConnectionString">
+            <summary>接続文字列</summary>
+        </member>
+        <member name="P:SmtLib.DataBaseObjects.Database.ConnectionTimeout">
+            <summary>接続タイムアウト</summary>
+        </member>
+        <member name="P:SmtLib.DataBaseObjects.Database.CommandTimeout">
+            <summary>クエリ実行タイムアウト</summary>
+        </member>
+        <member name="P:SmtLib.DataBaseObjects.Database.ExistsConnection">
+            <summary>接続状況</summary>
+            <remarks>True：接続中、False：未接続</remarks>
+        </member>
+        <member name="P:SmtLib.DataBaseObjects.Database.ExistsTransaction">
+            <summary>トランザクション状況</summary>
+            <remarks>True：トランザクション中、False：未トランザクション</remarks>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.Database.#ctor">
+            <summary>初期設定</summary>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.Database.Dispose(System.Boolean)">
+            <summary>取消</summary>
+            <param name="disposing"></param>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog(System.Data.Common.DbCommand)">
+            <summary>デバッグログを出力</summary>
+            <param name="pCommand">クエリ＋パラメータ</param>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.Database.OutPutErrorSQLLog(System.Data.Common.DbCommand)">
+            <summary>デバッグログを出力</summary>
+            <param name="pCommand">クエリ＋パラメータ</param>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.Database.CommandToDebugSQL(System.Data.Common.DbCommand)">
+            <summary>デバッグ用のクエリに変換</summary>
+            <param name="pCommand">クエリ＋パラメータ</param>
+            <returns>テキストクエリ</returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.Database.UpdateConnectionString(System.String)">
+            <summary>接続文字列の更新</summary>
+            <param name="connStr"></param>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.Database.Open(System.String)">
+            <summary>データベースをオーペン</summary>
+            <param name="connectionString">接続文字列</param>
+            <returns>Results</returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.Database.Open">
+            <summary>データベースをオーペン</summary>
+            <returns>Results</returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.Database.Close">
+            <summary>データベースをクローズ</summary>
+            <returns>Results</returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.Database.BeginTransaction">
+            <summary>トランザクションを開始</summary>
+            <returns>Results</returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.Database.BeginTransaction(System.Data.IsolationLevel)">
+            <summary>トランザクションを開始</summary>
+            <returns>Results</returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.Database.Commit">
+            <summary>コミットを開始</summary>
+            <returns>Results</returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.Database.Rollback">
+            <summary>ロールバックを開始</summary>
+            <returns>Results</returns>
+        </member>
+        <member name="T:SmtLib.DataBaseObjects.SQLServer">
+            <summary>
+            SQLServer用の共通機能
+            </summary>
+        </member>
+        <member name="P:SmtLib.DataBaseObjects.SQLServer.Instance">
+            <summary>Instance</summary>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SQLServer.Open(System.String)">
+            <summary>データベースをオーペン</summary>
+            <param name="connectionString">接続文字列</param>
+            <returns>Results</returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SQLServer.ExecuteNonQuery(System.String,SmtLib.DataBaseObjects.SqlParameter[])">
+            <summary>ExecuteNonQueryでクエリを実行</summary>
+            <param name="query">クエリ</param>
+            <param name="params">パラメータ</param>
+            <returns>成功した行数（マイナスの場合、失敗された。）</returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SQLServer.ExecuteNonQuery(System.Text.StringBuilder,System.Collections.Generic.List{SmtLib.DataBaseObjects.SqlParameter})">
+            <summary>ExecuteNonQueryでクエリを実行</summary>
+            <param name="query">クエリ</param>
+            <param name="params">パラメータ</param>
+            <returns>成功した行数（マイナスの場合、失敗された。）</returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SQLServer.ExecuteReader(System.String,SmtLib.DataBaseObjects.SqlParameter[])">
+            <summary>ExecuteReaderでクエリを実行</summary>
+            <param name="_query">クエリ</param>
+            <param name="_params">パラメータ</param>
+            <returns>SqlDataReader</returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SQLServer.ExecuteReader(System.Text.StringBuilder,System.Collections.Generic.List{SmtLib.DataBaseObjects.SqlParameter})">
+            <summary>ExecuteReaderでクエリを実行</summary>
+            <param name="query">クエリ</param>
+            <param name="paramList">パラメータ</param>
+            <returns>SqlDataReader</returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SQLServer.ExecuteScalar(System.String,SmtLib.DataBaseObjects.SqlParameter[])">
+            <summary>ExecuteScalarでクエリを実行</summary>
+            <param name="query">クエリ</param>
+            <param name="params">パラメータ</param>
+            <returns>Object</returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SQLServer.ExecuteScalar(System.Text.StringBuilder,System.Collections.Generic.List{SmtLib.DataBaseObjects.SqlParameter})">
+            <summary>ExecuteScalarでクエリを実行</summary>
+            <param name="query">クエリ</param>
+            <param name="paramList">パラメータ</param>
+            <returns>Object</returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SQLServer.ExecuteScalar(System.String,SmtLib.DataBaseObjects.SqlParameter[],System.String)">
+            <summary>ExecuteScalarでクエリを実行</summary>
+            <param name="query">クエリ</param>
+            <param name="params">パラメータ</param>
+            <param name="ReturnName">列名</param>
+            <returns>Object</returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SQLServer.ExecuteTable(System.String,SmtLib.DataBaseObjects.SqlParameter[])">
+            <summary>ExecuteTableで実行</summary>
+            <param name="_query"></param>
+            <param name="_params"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SQLServer.ExecuteTable(System.Text.StringBuilder,System.Collections.Generic.List{SmtLib.DataBaseObjects.SqlParameter})">
+            <summary>ExecuteTableで実行</summary>
+            <param name="_query">クエリ</param>
+            <param name="_paramList">パラメータ一覧</param>
+            <returns></returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SQLServer.BulkCopyUseTran(System.Data.DataTable)">
+            <summary> BulkCopyを実行 </summary>
+            <param name="dt"> 対象データ(DataTable) </param>
+            <remarks>
+            対象データ(DataTable)を一括挿入(BulkCopy)する。<br />
+            対象データ(DataTable)の項目が、挿入するDBテーブルと完全一致していることを前提とする。<br />
+            対象データ(DataTable)のテーブル名を、挿入するDBテーブル名とすること。<br />
+            呼出し元にて呼び出した(既に確立している接続)[Connection],[Transaction]を用いる。<br />
+            例外は[throw]される為、呼出し元でCatchすること
+            </remarks>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SQLServer.BulkCopy(System.Data.DataTable)">
+            <summary> BulkCopyを実行 </summary>
+            <param name="dt"> 対象データ(DataTable) </param>
+            <remarks>
+            対象データ(DataTable)を一括挿入(BulkCopy)する。<br />
+            対象データ(DataTable)の項目が、挿入するDBテーブルと完全一致していることを前提とする。<br />
+            対象データ(DataTable)のテーブル名を、挿入するDBテーブル名とすること。<br />
+            例外は[throw]される為、呼出し元でCatchすること
+            </remarks>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SQLServer.BulkCopySetDataReader(System.Data.Common.DbDataReader,System.String)">
+            <summary> BulkCopyを実行 </summary>
+            <param name="reader">対象データReader(DBテーブル) </param>
+            <param name="targetTableName"> 挿入先テーブル名 </param>
+            <remarks>
+            対象データ(DataReader)を一括挿入(BulkCopy)する。<br />
+            対象データ(DataReader)の項目が、挿入するDBテーブルと完全一致していることを前提とする。<br />
+            DataReadrの読込(Read)毎にデータを挿入する。<br />
+            例外は[throw]される為、呼出し元でCatchすること
+            </remarks>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SQLServer.GetSysDate">
+            <summary> システム日付取得 </summary>
+            <returns> 日付 </returns>
+            <remarks> DBのシステム日付を取得し、引数のSysDateにセットします。 </remarks>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SQLServer.ExecuteStructure(SmtLib.DataBaseObjects.Structure[])">
+            <summary>
+            SQLの実行を同一トランザクション内で行う
+            </summary>
+            <param name="sqlExecuteStructure">構造体</param>
+            <returns>
+            0:正常終了/1:他のユーザにより更新/2:データ未存在
+            8:パラメータ不備/9:システムエラー</returns>
+            <remarks>
+            排他チェックなし。
+            </remarks>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SQLServer.CheckSqlExecuteStructure(SmtLib.DataBaseObjects.Structure)">
+            <summary>
+            SqlExecuteStructureの内容をチェックする
+            </summary>
+            <param name="sqlExecuteStructure">チェックするSqlExecuteStructure</param>
+            <returns>True:OK/False:NG</returns>
+            <remarks></remarks>
+        </member>
+        <member name="T:SmtLib.DataBaseObjects.SqlParameter">
+            <summary> パラメータクエリのためのパラメータを定義します。 </summary>
+        </member>
+        <member name="P:SmtLib.DataBaseObjects.SqlParameter.ParameterName">
+            <summary> System.Data.Common.DbParameter の名前を取得または設定します。 </summary>
+            <returns> System.Data.Common.DbParameter の名前。既定値は空の文字列 ("") です。 </returns>
+        </member>
+        <member name="P:SmtLib.DataBaseObjects.SqlParameter.Value">
+            <summary> パラメータの値を取得または設定します。 </summary>
+            <returns> パラメータの値を示す System.Object。既定値は null です。 </returns>
+        </member>
+        <member name="P:SmtLib.DataBaseObjects.SqlParameter.Type">
+            <summary>  </summary>
+            <returns>  </returns>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SqlParameter.#ctor">
+            <summary>
+            初期設定
+            </summary>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SqlParameter.#ctor(System.String,System.Object,System.Data.SqlDbType)">
+            <summary>
+            初期設定
+            </summary>
+            <param name="pName"></param>
+            <param name="pValue"></param>
+            <param name="pType"></param>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SqlParameter.#ctor(System.String,System.Object)">
+            <summary>
+            初期設定
+            </summary>
+            <param name="pName"></param>
+            <param name="pValue"></param>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.SqlParameter.ToString">
+            <summary>
+            テキストに変換
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:SmtLib.DataBaseObjects.SqlExecuteCRUD">
+            <summary>
+            SqlExecuteStructureのexecuteCRUDに指定する値
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="F:SmtLib.DataBaseObjects.SqlExecuteCRUD.Create">
+            <summary> Create(Insert)文 </summary>
+        </member>
+        <member name="F:SmtLib.DataBaseObjects.SqlExecuteCRUD.Update">
+            <summary> Update文 </summary>
+            <remarks></remarks>
+        </member>
+        <member name="F:SmtLib.DataBaseObjects.SqlExecuteCRUD.Delete">
+            <summary> Delete文 </summary>
+            <remarks></remarks>
+        </member>
+        <member name="F:SmtLib.DataBaseObjects.SqlExecuteCRUD.InsUpdSelect">
+            <summary> InsSelect Or UpdSelect文 </summary>
+            <remarks></remarks>
+        </member>
+        <member name="F:SmtLib.DataBaseObjects.SqlExecuteCRUD.SelectOne">
+            <summary>
+            一覧に最初のアイテムを取得
+            </summary>
+        </member>
+        <member name="T:SmtLib.DataBaseObjects.Structure">
+            <summary>
+            データベースの構造
+            </summary>
+        </member>
+        <member name="F:SmtLib.DataBaseObjects.Structure.executeSql">
+            <summary>
+            実行SQL
+            </summary>
+        </member>
+        <member name="F:SmtLib.DataBaseObjects.Structure.executeParam">
+            <summary>
+            executeSqlのパラメータ
+            </summary>
+        </member>
+        <member name="F:SmtLib.DataBaseObjects.Structure.executeCRUD">
+            <summary>
+            executeSqlのCRUD
+            </summary>
+            <remarks>
+            "C"or"U"or"D"
+            </remarks>
+        </member>
+        <member name="P:SmtLib.DataBaseObjects.Structure.SQL">
+            <summary>
+            クエリ文
+            </summary>
+        </member>
+        <member name="P:SmtLib.DataBaseObjects.Structure.Parameter">
+            <summary>
+            パラメータ
+            </summary>
+        </member>
+        <member name="P:SmtLib.DataBaseObjects.Structure.CRUD">
+            <summary>
+            実行区分
+            C: Create(INSERT - 作成)
+            R: Read (SELECT - 取得)
+            U: Update (UPDATE - 更新)
+            D: Delete (DELETE - 削除)
+            </summary>
+        </member>
+        <member name="M:SmtLib.DataBaseObjects.Structure.#ctor(System.String,SmtLib.DataBaseObjects.SqlParameter[],SmtLib.DataBaseObjects.SqlExecuteCRUD)">
+            <summary>
+            初期設定
+            </summary>
+            <param name="_executeSql">SQL文</param>
+            <param name="_executeParam">パラメータ</param>
+            <param name="_executeCRUD">実行区分</param>
+            <remarks></remarks>
+        </member>
+        <member name="T:SmtLib.ClsCheck">
+            <summary>
+            チェック関数
+            </summary>
+            <history>
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            Create
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            </history>
+        </member>
+        <member name="M:SmtLib.ClsCheck.GetLengthAsByte(System.String)">
+            <summary> 文字数(バイト)を取得します。(Shift_JIS) </summary>
+            <param name="_value"> チェックしたい値 </param>
+            <returns> 文字数 </returns>
+        </member>
+        <member name="M:SmtLib.ClsCheck.IsEmailKey(System.Char)">
+            <summary> WindowsのKeyPress イベントで入力されたキーコードがEmail判断 </summary>
+            <param name="c"> 入力キーコード </param>
+            <returns> True:数値 False:数値以外 </returns>
+        </member>
+        <member name="M:SmtLib.ClsCheck.IsFileKey(System.Char)">
+            <summary> WindowsのKeyPress イベントで入力されたキーコードがFILE入力の判断 </summary>
+            <param name="c"> 入力キーコード </param>
+            <returns> True:FILE入力に適しているキー False:FILE入力に不適なキー </returns>
+        </member>
+        <member name="M:SmtLib.ClsCheck.IsKanaKey(System.Char)">
+            <summary> WindowsのKeyPress イベントで入力されたキーコードがカナの判断 </summary>
+            <param name="c"> 入力キーコード </param>
+            <returns> True:カナ False:カナ以外 </returns>
+        </member>
+        <member name="M:SmtLib.ClsCheck.IsNarrow(System.String,System.Boolean)">
+            <summary> 半角文字かチェックし、値をブール型(Boolean)の値で返します。 </summary>
+            <param name="_source"> チェックしたい値 </param>
+            <param name="_allow_empty"> Nullチェック </param>
+            <returns> True:OK False:NG </returns>
+        </member>
+        <member name="M:SmtLib.ClsCheck.IsNarrowAlpha(System.Object,System.Boolean)">
+            <summary> 半角英字かチェックし、値をブール型(Boolean)の値で返します。 </summary>
+            <param name="_source"> チェックしたい値 </param>
+            <param name="_allow_empty"> Nullチェック </param>
+            <returns> True:OK False:NG </returns>
+        </member>
+        <member name="M:SmtLib.ClsCheck.IsNull(System.String)">
+            <summary>Nullかをチェック</summary>
+            <param name="value">チェックしたい値</param>
+            <returns> True:OK False:NG </returns>
+        </member>
+        <member name="M:SmtLib.ClsCheck.IsNull(System.Object)">
+            <summary> Nothing又はNULL又は空白文字列かチェックし、値をブール型(Boolean)の値で返します。 </summary>
+            <param name="_value"> チェックしたい値 </param>
+            <returns> True:OK False:NG </returns>
+        </member>
+        <member name="M:SmtLib.ClsCheck.IsNumberKey(System.Char)">
+            <summary> WindowsのKeyPress イベントで入力されたキーコードが数字判断 </summary>
+            <param name="c"> 入力キーコード </param>
+            <returns> True:数値 False:数値以外 </returns>
+        </member>
+        <member name="M:SmtLib.ClsCheck.IsNumericAlpha(System.Object,System.Boolean)">
+            <summary> 半角英数字かチェックし、値をブール型(Boolean)の値で返します。 </summary>
+            <param name="_source"> チェックしたい値 </param>
+            <param name="_allow_empty"> Nullチェック </param>
+            <returns> True:OK False:NG </returns>
+        </member>
+        <member name="M:SmtLib.ClsCheck.IsNumericKey(System.Char)">
+            <summary> WindowsのKeyPress イベントで入力されたキーコードが数値判断 </summary>
+            <param name="c"> 入力キーコード </param>
+            <returns> True:数値 False:数値以外 </returns>
+        </member>
+        <member name="M:SmtLib.ClsCheck.IsProhibitionCharacter(System.String,System.String,System.Boolean,System.Boolean)">
+            <summary> 禁則文字列(","又は"'"又はTab)が含まれているかチェックし、値をブール型(Boolean)の値で返します。 </summary>
+            <param name="_source"> チェックしたい値 </param>
+            <param name="_check_value"> 指定文字列が入れる </param>
+            <param name="_allow_quotation"> クォーテーションが入れる </param>
+            <param name="_allow_VerticalBar"> バーティカルバーが入れる </param>
+            <returns> True:禁則文字あり False:禁則文字なし </returns>
+        </member>
+        <member name="M:SmtLib.ClsCheck.IsSignKey(System.Char)">
+            <summary> WindowsのKeyPress イベントで入力されたキーコードが入力可能記号の判断 </summary>
+            <param name="c"> 入力キーコード </param>
+            <returns> True:記号 False:以外 </returns>
+        </member>
+        <member name="M:SmtLib.ClsCheck.IsTellKey(System.Char)">
+            <summary> WindowsのKeyPress イベントで入力されたキーコードが数値判断 </summary>
+            <param name="c"> 入力キーコード </param>
+            <returns> True:数値 False:数値以外 </returns>
+        </member>
+        <member name="M:SmtLib.ClsCheck.IsTelNo(System.Object)">
+            <summary> 電話番号かチェックし、値をブール型(Boolean)の値で返します。 </summary>
+            <param name="_source"> チェックしたい値 </param>
+            <returns> True:OK False:NG </returns>
+        </member>
+        <member name="M:SmtLib.ClsCheck.IsZipKey(System.Char)">
+            <summary> WindowsのKeyPress イベントで入力されたキーコードが数値判断 </summary>
+            <param name="c"> 入力キーコード </param>
+            <returns> True:数値 False:数値以外 </returns>
+        </member>
+        <member name="M:SmtLib.ClsCheck.IsNumeric(System.String,System.Boolean)">
+            <summary> 半角数字かチェックし、値をブール型(Boolean)の値で返します。 </summary>
+            <param name="_source"> チェックしたい値 </param>
+            <param name="_allow_empty"> Nullチェック </param>
+            <returns> True:OK False:NG </returns>
+        </member>
+        <member name="M:SmtLib.ClsCheck.IsDecimal(System.String,System.Boolean)">
+            <summary> 半角数字とドット.かチェックし、値をブール型(Boolean)の値で返します。 </summary>
+            <param name="_source"> チェックしたい値 </param>
+            <param name="_allow_empty"> Nullチェック </param>
+            <returns> True:OK False:NG </returns>
+        </member>
+        <member name="M:SmtLib.ClsCheck.IsCheckSeido(System.String,System.String)">
+            <summary>
+            精度チェック
+            </summary>
+            <param name="teigi">4.1とか</param>
+            <param name="value">値</param>
+            <returns></returns>
+            <remarks></remarks>
+        </member>
+        <member name="M:SmtLib.ClsCheck.IsCheckSeido(System.Int32,System.Int32,System.String)">
+            <summary>
+            精度チェック
+            </summary>
+            <param name="_int">整数部の桁数</param>
+            <param name="_dec">小数部の桁数</param>
+            <param name="value">値</param>
+            <returns></returns>
+            <remarks></remarks>
+        </member>
+        <member name="T:SmtLib.clsCommon">
+            <summary>
+            共通
+            </summary>
+        </member>
+        <member name="M:SmtLib.clsCommon.ConnectionString">
+            <summary>
+            データベースの接続文字列
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:SmtLib.clsCommon.UploadImage(System.Drawing.Image,System.String,System.String)">
+            <summary>
+            指定フォルダーに画像をアップ
+            </summary>
+            <param name="img">画像</param>
+            <param name="folderPath">指定フォルダー</param>
+            <param name="filename">画像の名前</param>
+        </member>
+        <member name="M:SmtLib.clsCommon.CalcLeftTop(System.Windows.Forms.Form,System.Windows.Forms.Form)">
+            <summary>
+            
+            </summary>
+            <param name="owner"></param>
+            <param name="client"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SmtLib.clsCommon.JIS8ToString(System.UInt16)">
+            <summary>
+            JIS8コードからテキストに変換
+            </summary>
+            <param name="code"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SmtLib.clsCommon.JIS8ToString(System.UInt16[])">
+            <summary>
+            JIS8コードからテキストに変換
+            </summary>
+            <param name="code"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SmtLib.clsCommon.CharToJISHex(System.Char)">
+            <summary>
+            文字からJISHEXに変換
+            </summary>
+            <param name="c">文字</param>
+            <returns></returns>
+        </member>
+        <member name="M:SmtLib.clsCommon.CharToJISHex(System.Char[])">
+            <summary>
+            文字列からJISHEXに変換
+            </summary>
+            <param name="c">文字列</param>
+            <returns></returns>
+        </member>
+        <member name="M:SmtLib.clsCommon.HexToDecimal(System.String)">
+            <summary>
+            16進数から数字に変換
+            </summary>
+            <param name="hex">16進数</param>
+            <returns></returns>
+        </member>
+        <member name="M:SmtLib.clsCommon.NumberToCurrency(System.Object,System.String)">
+            <summary>
+            数字から通貨に変換
+            </summary>
+            <param name="number">数字</param>
+            <param name="unit">通貨単位（ex: 円、＄）</param>
+            <returns></returns>
+        </member>
+        <member name="M:SmtLib.clsCommon.isValidEmailAddress(System.String)">
+            <summary>
+            有効なメールアドレスかをチェック
+            </summary>
+            <param name="email">メールアドレス</param>
+            <returns>True: 有効。False: 無効</returns>
+        </member>
+        <member name="M:SmtLib.clsCommon.isInteger(System.String)">
+            <summary>
+            整数かをチェック
+            </summary>
+            <param name="text">チェックデータ</param>
+            <returns>True: 有効。False: 無効</returns>
+        </member>
+        <member name="M:SmtLib.clsCommon.isDecimal(System.String)">
+            <summary>
+            １０進数かをチェック
+            </summary>
+            <param name="text">チェックデータ</param>
+            <returns>True: 有効。False: 無効</returns>
+        </member>
+        <member name="M:SmtLib.clsCommon.DayOfWeek(System.String)">
+            <summary>
+            日付から曜日を取得（日本）
+            </summary>
+            <param name="date">日付</param>
+            <returns>曜日</returns>
+        </member>
+        <member name="M:SmtLib.clsCommon.DayOfWeek_En(System.DateTime)">
+            <summary>
+            日付から曜日を取得（US）
+            </summary>
+            <param name="dt">日付</param>
+            <returns>曜日</returns>
+        </member>
+        <member name="T:SmtLib.ClsConvert">
+            <summary>
+            変換関連
+            </summary>
+            <history>
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            Create
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            </history>
+        </member>
+        <member name="F:SmtLib.ClsConvert.ja_JP">
+            <summary>日本のフォーマット</summary>
+        </member>
+        <member name="M:SmtLib.ClsConvert.RightB(System.String,System.Int32)">
+            <summary>
+            文字列の右端から指定されたバイト数分の文字列を返します。
+            </summary>
+            <param name="sTarget">取り出す元になる文字列</param>
+            <param name="iByteSize">取り出すバイト数</param>
+            <returns>右端から指定されたバイト数分の文字列</returns>
+        </member>
+        <member name="M:SmtLib.ClsConvert.MidB(System.String,System.Int32,System.Int32@)">
+            <summary> Mid関数のバイト版。文字数と位置をバイト数で指定して文字列を切り抜く。 </summary>
+            <param name="_source"> 対象の文字列 </param>
+            <param name="_start"> 切り抜き開始位置。全角文字を分割するよう位置が指定された場合、戻り値の文字列の先頭は意味不明の半角文字となる。 </param>
+            <param name="_length"> 切り抜く文字列のバイト数 </param>
+            <returns> 切り抜かれた文字列 </returns>
+            <remarks> 最後の１バイトが全角文字の半分になる場合、その１バイトは無視される。 </remarks>
+        </member>
+        <member name="M:SmtLib.ClsConvert.ToDate(System.String,System.DateTime,System.Globalization.DateTimeStyles)">
+            <summary> 文字列を Date 型へ変換します。 </summary>
+            <param name="_source">文字列</param>
+            <param name="_default"> 既定値は Null ではなく、0 と等価の Date値(#12:00:00 AM#)を返します。 </param>
+            <param name="_style"> 既定値は 文字列の前後の空白を許容します。 </param>
+        </member>
+        <member name="M:SmtLib.ClsConvert.ToDateExact(System.String,System.String,System.DateTime)">
+            <summary> 文字列を指定した書式と完全に一致する Date 型の値へ変換します。 </summary>
+            <param name="_source">指定した文字列</param>
+            <param name="_format"> 必要な書式。 ex. "yyyy/MM/dd HH:mm:ss" </param>
+            <param name="_default"> 既定値は Null ではなく、0 と等価の Date値を返します。 </param>
+        </member>
+        <member name="M:SmtLib.ClsConvert.ToDecimal(System.String,System.Decimal,System.Globalization.NumberStyles)">
+            <summary> 文字列を Decimal 型へ変換します。 </summary>
+            <param name="_source"></param>
+            <param name="_default"></param>
+            <param name="_style"></param>
+        </member>
+        <member name="M:SmtLib.ClsConvert.ToDouble(System.String,System.Double,System.Globalization.NumberStyles)">
+            <summary> 文字列を Double 型へ変換します。 </summary>
+            <param name="_source"></param>
+            <param name="_default"></param>
+            <param name="_style"></param>
+        </member>
+        <member name="M:SmtLib.ClsConvert.ToInteger(System.String,System.Int32,System.Globalization.NumberStyles)">
+            <summary> 文字列を Integer 型へ変換します。 </summary>
+            <param name="_source"></param>
+            <param name="_default"></param>
+            <param name="_style"></param>
+        </member>
+        <member name="M:SmtLib.ClsConvert.DateTimeToString(System.Object,System.String,System.String)">
+            <summary>日付からテキストに変換</summary>
+            <param name="dt">日付</param>
+            <param name="format">フォーマット</param>
+            <param name="defaultValue">変換が失敗に返す値</param>
+            <returns>文字列</returns>
+        </member>
+        <member name="M:SmtLib.ClsConvert.ToNullableInteger(System.String)">
+            <summary>NULLできる整数に変換</summary>
+            <param name="_source">変換したい値</param>
+            <returns>NULLできる整数</returns>
+        </member>
+        <member name="M:SmtLib.ClsConvert.ToLong(System.String,System.Int64,System.Globalization.NumberStyles)">
+            <summary> 文字列を Long 型へ変換します。 </summary>
+            <param name="_source">変換したい値</param>
+            <param name="_default">変換できない時にdefault値を返す</param>
+            <param name="_style">数字種別</param>
+        </member>
+        <member name="M:SmtLib.ClsConvert.ToKanaWide(System.String)">
+            <summary> 全角変換 </summary>
+            <param name="_source"> 文字列 </param>
+            <returns> 整形された文字列 </returns>
+        </member>
+        <member name="M:SmtLib.ClsConvert.ToShort(System.String,System.Int16,System.Globalization.NumberStyles)">
+            <summary> 文字列を Short 型へ変換します。 </summary>
+            <param name="_source"> 変換する数値を格納する文字列。 </param>
+            <param name="_default"> 変換できない場合に返す値を指定します。 </param>
+            <param name="_style">
+            <para> 使用可能な書式を示す、System.Globalization.NumberStyles 値のビットごとの組み合わせ。通常指定する値は、System.Globalization.NumberStyles.Integer です。 </para>
+            <para> (規定値 'Number' は小数点とカンマ編集を許可します。) </para>
+            </param>
+            <remarks>
+            Short型に対応した変換関数がなかったので用意。
+            TryParse を使うことで CShort よりパフォーマンスが良く、例外も出しません。
+            CShort, CInt, CDbl, CDec との違いとして、指数表記、16進数表記を許可しない点があります。(style で指定可能です)
+            変換できるかどうかのみを取得したい時は、TryParse を使う。
+            さらに詳しい書式を調べるなら IsMatch を使う。
+            </remarks>
+        </member>
+        <member name="M:SmtLib.ClsConvert.ToBoolean(System.String,System.Boolean)">
+            <summary> 文字列を Boolean 型へ変換します。 </summary>
+            <param name="_source"></param>
+            <param name="_default"></param>
+        </member>
+        <member name="M:SmtLib.ClsConvert.StringConvWideAndUpper(System.Object)">
+            <summary>大文字と全角に変換</summary>
+            <param name="_value">変換したい値</param>
+            <returns>文字列</returns>
+        </member>
+        <member name="M:SmtLib.ClsConvert.StringConvWide(System.Object)">
+            <summary>全角に変換</summary>
+            <param name="_value">変換したい値</param>
+            <returns>文字列</returns>
+        </member>
+        <member name="T:SmtLib.ClsDialog">
+            <summary>
+            ダイアログ関係
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="M:SmtLib.ClsDialog.OpenFileDialog(System.String,System.String[])">
+            <summary>
+            ファイル選択ダイアログ
+            </summary>
+            <param name="_path">フルパス</param>
+            <param name="_Filter">フィルタ(渡さない場合は"すべてのファイル(*.*)|*.*"）</param>
+            <returns></returns>
+            <remarks></remarks>
+        </member>
+        <member name="M:SmtLib.ClsDialog.OpenFileDialog(System.String,System.String,System.String[])">
+            <summary>
+            ファイル選択ダイアログ
+            </summary>
+            <param name="_Folder">フォルダ</param>
+            <param name="_FileNm">ファイル名</param>
+            <param name="_Filter">フィルタ(渡さない場合は"すべてのファイル(*.*)|*.*"）</param>
+            <returns></returns>
+            <remarks></remarks>
+        </member>
+        <member name="M:SmtLib.ClsDialog.SaveFileDialog(System.String,System.String[])">
+            <summary>
+            ファイル保存ダイアログ
+            </summary>
+            <param name="_path">フルパス</param>
+            <param name="_Filter">フィルタ(渡さない場合は"すべてのファイル(*.*)|*.*"）</param>
+            <returns></returns>
+            <remarks></remarks>
+        </member>
+        <member name="M:SmtLib.ClsDialog.SaveFileDialog(System.String,System.String,System.String[])">
+            <summary>
+            ファイル保存ダイアログ
+            </summary>
+            <param name="_Folder">フォルダ</param>
+            <param name="_FileNm">ファイル名</param>
+            <param name="_Filter">フィルタ(渡さない場合は"すべてのファイル(*.*)|*.*"）</param>
+            <returns></returns>
+            <remarks></remarks>
+        </member>
+        <member name="M:SmtLib.ClsDialog.GetDefaultPath(System.String@,System.String@)">
+            <summary>
+            デフォルトのパスを取得
+            </summary>
+            <param name="_Folder">フォルダ</param>
+            <param name="_FileNm">ファイル名</param>
+            <remarks></remarks>
+        </member>
+        <member name="M:SmtLib.ClsDialog.FolderBrowserDialog(System.String,System.String,System.Boolean)">
+            <summary>
+            フォルダ選択ダイアログ
+            </summary>
+            <param name="_Folder">フォルダ</param>
+            <param name="XmlKbnNm">Path.xmlの区分</param>
+            <param name="_bolSaveFlg">保存フラグ（Path.xml区分ありで保存がTrueの場合選択したものを保存する）</param>
+            <returns></returns>
+            <remarks></remarks>
+        </member>
+        <member name="T:SmtLib.ClsDirectory">
+            <summary>ディレクトリの共通機能</summary>
+        </member>
+        <member name="M:SmtLib.ClsDirectory.ChangeDirectory(System.String)">
+            <summary> カレントディレクトリを変更し、結果をブール型(Boolean)の値で返します。(Try～Cacthの中に必ず記述して下さい。) </summary>
+            <param name="_target_directory"> 変更先ディレクトリ </param>
+            <returns> True:成功 False:失敗 </returns>
+        </member>
+        <member name="M:SmtLib.ClsDirectory.CreateDirectory(System.String)">
+            <summary> ディレクトリを作成し、結果をブール型(Boolean)の値で返します。(Try～Cacthの中に必ず記述して下さい。) </summary>
+            <param name="_target_directory"> 作成したいディレクトリのパス </param>
+            <returns> True:成功 False:失敗 </returns>
+        </member>
+        <member name="M:SmtLib.ClsDirectory.DeleteDirectroy(System.String,System.Boolean)">
+            <summary> ディレクトリを削除し、結果をブール型(Boolean)の値で返します。(Try～Cacthの中に必ず記述して下さい。) </summary>
+            <param name="_target_path"> 削除対象ディレクトリパス </param>
+            <param name="_recursive"> サブディレクトリも削除対象とする場合、True </param>
+            <returns> True:成功 False:失敗 </returns>
+        </member>
+        <member name="M:SmtLib.ClsDirectory.GetAllFileInfo(System.String,System.String)">
+            <summary> 指定パス内に存在する指定された拡張子のファイル情報の配列を取得します。ディレクトリ未存在時はNothingを返します。 </summary>
+            <param name="_target_directory"> 取得したいディレクトリのパス </param>
+            <param name="_pattern"> 取得するファイルパターン </param>
+            <returns> ファイル名の ArrayList </returns>
+        </member>
+        <member name="M:SmtLib.ClsDirectory.GetAllDirectoryInfo(System.String,System.String)">
+            <summary>指定パス内にすべてディレクトリ情報を取得</summary>
+            <param name="_target_directory">取得したいディレクトリのパス</param>
+            <param name="_pattern">取得するファイルパターン</param>
+            <returns></returns>
+        </member>
+        <member name="M:SmtLib.ClsDirectory.GetAllFileName(System.String,System.String,System.IO.SearchOption)">
+            <summary>
+            指定パス内に存在する指定された拡張子のファイル名のArrayListを取得します。ディレクトリ未存在時はNothingを返します。
+            </summary>
+            <param name="TargetDir">取得したいディレクトリのパス</param>
+            <param name="Extension">取得するファイルの拡張子</param>
+            <param name="_All">検索オプション</param>
+            <returns>ファイル名のArrayList</returns>
+        </member>
+        <member name="M:SmtLib.ClsDirectory.GetApplicationDirectory">
+            <summary> アプリケーションの起動ディレクトリを取得します。 </summary>
+            <returns> ディレクトリ名 </returns>
+        </member>
+        <member name="M:SmtLib.ClsDirectory.GetCurrentDirectory">
+            <summary> カレントディレクトリを取得します。(Try～Cacthの中に必ず記述して下さい。) </summary>
+            <returns> カレントディレクトリ名 </returns>
+        </member>
+        <member name="M:SmtLib.ClsDirectory.GetDirectoryInfo(System.String)">
+            <summary> フォルダ情報を取得します。 </summary>
+            <param name="_target_directory"> 情報を取得するディレクトリ </param>
+            <returns> フォルダ情報 </returns>
+        </member>
+        <member name="M:SmtLib.ClsDirectory.IsEmpty(System.String)">
+            <summary> フォルダが空かどうかをチェックし、、結果をブール型(Boolean)の値で返します。 </summary>
+            <param name="_target_directory"> チェックするディレクトリ </param>
+            <returns> True:フォルダが空 False:フォルダが空でない </returns>
+        </member>
+        <member name="M:SmtLib.ClsDirectory.MoveDirectory(System.String,System.String)">
+            <summary> ファイルまたはディレクトリ、およびその内容を新しい場所に移動します。既に存在しているフォルダに上書きはできません。   </summary>
+            <param name="_source_path"> コピー元パス </param>
+            <param name="_target_path"> コピー先パス </param>
+            <returns> True:成功 False:失敗 </returns>
+        </member>
+        <member name="M:SmtLib.ClsDirectory.CompressDirectory(System.String,System.String,System.IO.Compression.CompressionLevel)">
+            <summary>フォルダを圧縮</summary>
+            <param name="_source_path">圧縮したいフォルダのパス</param>
+            <param name="_target_path">圧縮したファイルの出力先</param>
+            <param name="level">圧縮レベル</param>
+        </member>
+        <member name="M:SmtLib.ClsDirectory.isExist(System.String)">
+            <summary>フォルダが存在しているかをチェック</summary>
+            <param name="_source_path">チェックしたいフォルダのパス</param>
+            <returns></returns>
+        </member>
+        <member name="T:SmtLib.clsExport">
+            <summary>
+            出力
+            </summary>
+        </member>
+        <member name="T:SmtLib.clsExport.TextType">
+            <summary>
+            拡張子
+            </summary>
+        </member>
+        <member name="F:SmtLib.clsExport.TextType.TXT">
+            <summary>
+            .txt
+            </summary>
+        </member>
+        <member name="F:SmtLib.clsExport.TextType.CSV">
+            <summary>
+            .csv
+            </summary>
+        </member>
+        <member name="P:SmtLib.clsExport.TextEncoding">
+            <summary>
+            テキスト操作時の文字エンコーディング
+            </summary>
+            <remarks>
+            テキスト操作を行う際の文字エンコーディングを設定・取得する。<br />
+            初期値：日本語 (シフトJIS)
+            </remarks>
+        </member>
+        <member name="M:SmtLib.clsExport.Text(System.String,SmtLib.clsExport.TextType,System.Data.DataTable,System.Boolean,System.Boolean,System.String,System.String,System.Boolean)">
+            <summary>
+            テキストファイルに出力
+            </summary>
+            <param name="filePath">出力先</param>
+            <param name="type">拡張子</param>
+            <param name="dt">出力データ</param>
+            <param name="exportHeader"> カラムヘッダーを出力するかの判定 (初期値:true)</param>
+            <param name="exportQuotation"> 文字を括るかの判定 (初期値:true) </param>
+            <param name="delimiter">区切り(初期値:カンマ)</param>
+            <param name="regexPattern">正規表現による特定の文字を除外する際の除外パターン (Emptyの場合、除外しない) </param>
+            <param name="IsRejectControlChar"> 制御文字を除外するかの判定 (初期値:false) </param>
+            <remarks>
+            [TextType]で指定した形式のファイルを、指定したPATH(ディレクトリ + ファイル名)に出力する。<br />
+            [exportHeader]が[真]の場合、DataTable.columnsの[column.Name]をヘッダ項目として１行目に出力する。<br />
+            [exportQuotation]が[真]の場合、出力時に全ての値を["]:ダブルクォーテーションで括る。<br />
+            [delimiter]で区切り文字を指定する。(初期値:カンマ)。<br />
+            [regexPattern]を指定した場合、指定したパターンを正規表現として、指定した文字を除外する。(Emptyの場合、除外しない)<br />
+            [IsRejectControlChar]が[真]の場合、制御文字を除外する。
+            </remarks>
+        </member>
+        <member name="T:SmtLib.clsExport.SheetFormat">
+            <summary>
+            シートフォーマット
+            </summary>
+        </member>
+        <member name="F:SmtLib.clsExport.SheetFormat.data">
+            <summary>
+            出力データ
+            </summary>
+        </member>
+        <member name="F:SmtLib.clsExport.SheetFormat.lstColumn">
+            <summary>
+            列フォーマット一覧
+            </summary>
+        </member>
+        <member name="F:SmtLib.clsExport.SheetFormat.lstMergeCell">
+            <summary>
+            セールマージ一覧
+            </summary>
+        </member>
+        <member name="M:SmtLib.clsExport.Excel(System.Collections.Generic.List{SmtLib.clsExport.SheetFormat},System.String,System.Boolean)">
+            <summary>
+            エクセルフォーマット
+            </summary>
+            <param name="lstSheets">シートフォーマット一覧</param>
+            <param name="filePath">出力先</param>
+            <param name="exportHeader">ヘッダーを出力するか</param>
+            <param name="stylesheet">スタイルテンプレート</param>
+        </member>
+        <member name="T:SmtLib.ClsFile">
+            <summary>
+            ファイル共通機能
+            </summary>
+        </member>
+        <member name="M:SmtLib.ClsFile.GetFileEncoding(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="filePath"></param>
+            <returns></returns>
+        </member>
+        <member name="T:SmtLib.ClsFile.typeFileTimeInfo">
+            <summary> ファイル情報格納用構造体 </summary>
+        </member>
+        <member name="F:SmtLib.ClsFile.typeFileTimeInfo.CreateTime">
+            <summary> 作成日時 </summary>
+        </member>
+        <member name="F:SmtLib.ClsFile.typeFileTimeInfo.UpdateTime">
+            <summary> 更新日時 </summary>
+        </member>
+        <member name="F:SmtLib.ClsFile.typeFileTimeInfo.AccessTime">
+            <summary> アクセス日時 </summary>
+        </member>
+        <member name="M:SmtLib.ClsFile.AppendAllText(System.String,System.String)">
+            <summary>
+            System.IO.File.AppendAllText 関数拡張。
+            上位に例外をスルーしません。
+            ディレクトリが存在しない場合に作成します。
+            Shift_JIS エンコーディング固定。
+            </summary>
+            <returns> 追記に失敗した時は False を返します。 </returns>
+            <remarks> ClsFile.Create 関数の代替え。主に ログ ファイル追記に使えそう。 </remarks>
+        </member>
+        <member name="M:SmtLib.ClsFile.Copy(System.String,System.String,System.Boolean,System.Int32)">
+            <summary> ファイルをCopyし、結果をブール型(boolean)の値で返します。(Try～Cacthの中に必ず記述して下さい。) </summary>
+            <param name="_source_filename"> コピー元ファイル </param>
+            <param name="_target_filename"> コピー先ファイル </param>
+            <param name="_overwrite"> True:上書き許可 False:上書き不可 </param>
+            <param name="_retry">失敗したら再試行の回数</param>
+            <returns> True：成功 False：失敗 </returns>
+        </member>
+        <member name="M:SmtLib.ClsFile.Create(System.String,System.Boolean)">
+            <summary> ファイルを作成し、結果をブール型(boolean)の値で返します。(Try～Cacthの中に必ず記述して下さい。) </summary>
+            <param name="_target_filename"> 作成したいファイルパス </param>
+            <param name="_create_directory"> True:ディレクトリが存在しなければ作成する False:作成しない </param>
+            <returns> True:成功 False:失敗 </returns>
+        </member>
+        <member name="M:SmtLib.ClsFile.Create(System.String,System.String)">
+            <summary> ファイルを作成し、結果をブール型(boolean)の値で返します。(Try～Cacthの中に必ず記述して下さい。) </summary>
+            <param name="_target_directory"> 作成したいファイルのディレクトリ </param>
+            <param name="_target_filename"> 作成したいファイル名 </param>
+            <returns> True:成功 False:失敗 </returns>
+        </member>
+        <member name="M:SmtLib.ClsFile.Delete(System.String,System.Int32)">
+            <summary> ファイルを削除し、結果をブール型(boolean)の値で返します。(Try～Cacthの中に必ず記述して下さい。) </summary>
+            <param name="_target_filename"> 削除したいファイル </param>
+            <param name="_retry">失敗したら再試行の回数</param>
+            <returns> True：成功 False:失敗 </returns>
+        </member>
+        <member name="M:SmtLib.ClsFile.GetDirectoryName(System.String)">
+            <summary> フルパスからフォルダ名を取得します。 </summary>
+            <param name="_target_filename"> フルパス </param>
+            <returns> フォルダ名 </returns>
+        </member>
+        <member name="M:SmtLib.ClsFile.GetExtensionName(System.String)">
+            <summary> 拡張子を取得します。(".XXX"形式) </summary>
+            <param name="_target_filename"> 拡張子を取得したいファイルパス </param>
+            <returns> 拡張子 </returns>
+        </member>
+        <member name="M:SmtLib.ClsFile.GetFileInfo(System.String,SmtLib.ClsFile.typeFileTimeInfo@)">
+            <summary> ファイル情報を取得し、結果をブール型(boolean)の値で返します。(Try～Cacthの中に必ず記述して下さい。) </summary>
+            <param name="_source_filename"> 情報を取得したいファイル </param>
+            <param name="_file_time_info">ファイル情報格納用構造体</param>
+            <returns> True：成功 False:失敗 </returns>
+        </member>
+        <member name="M:SmtLib.ClsFile.GetFileName(System.String)">
+            <summary> フルパスからファイル名を取得します。 </summary>
+            <param name="_target_filename"> フルパス </param>
+            <returns> ファイル名 </returns>
+        </member>
+        <member name="M:SmtLib.ClsFile.GetFileNameWithoutExtension(System.String)">
+            <summary> フルパスから拡張子を除いたファイル名を取得します。 </summary>
+            <param name="_target_filename"> フルパス </param>
+            <returns> ファイル名 </returns>
+        </member>
+        <member name="M:SmtLib.ClsFile.GetFileSize(System.String)">
+            <summary> ファイルサイズを取得します。取得に失敗した場合は-1を返します。(Try～Cacthの中に必ず記述して下さい。) </summary>
+            <param name="_source_filename"> 情報を取得するファイルパス </param>
+            <returns> ファイルサイズ 取得失敗時は -1 </returns>
+        </member>
+        <member name="M:SmtLib.ClsFile.GetLineCount(System.String,System.Boolean)">
+            <summary> ファイル行数取得 </summary>
+            <param name="_target_file"> 対象ファイル </param>
+            <param name="_has_header"> 先頭がヘッダかどうか </param>
+        </member>
+        <member name="M:SmtLib.ClsFile.GetTempFileName">
+            <summary> 一時ファイルを作成し、そのパス名を返します。(Try～Cacthの中に必ず記述して下さい。) </summary>
+            <returns> 一時ファイルパス名 </returns>
+        </member>
+        <member name="M:SmtLib.ClsFile.IsExist(System.String)">
+            <summary> ファイルの存在チェックを行い、結果をブール型(boolean)の値で返します。 </summary>
+            <param name="_target_filename"> ファイルパス </param>
+            <returns> True:存在 False:未存在 </returns>
+        </member>
+        <member name="M:SmtLib.ClsFile.IsExist(System.String,System.String)">
+            <summary> ファイルの存在チェックを行い、結果をブール型(boolean)の値で返します。 </summary>
+            <param name="_target_directory"> ファイルディレクトリ </param>
+            <param name="_target_filename"> ファイル名 </param>
+            <returns> True:存在 False:未存在 </returns>
+        </member>
+        <member name="M:SmtLib.ClsFile.IsFloppy">
+            <summary> 一番初めのリムーバブルメディアドライブを取得する。 </summary>
+            <returns> ドライブ文字。例："A:\"。該当がない場合には空文字。 </returns>
+            <remarks> たいていの場合戻り値のドライブはフロッピーディスクドライブです。 </remarks>
+        </member>
+        <member name="M:SmtLib.ClsFile.Move(System.String,System.String,System.Boolean,System.Int32)">
+            <summary> ファイルの移動を行い、結果をブール型(boolean)の値で返します。(Try～Cacthの中に必ず記述して下さい。) </summary>
+            <param name="_source_path"> 移動元ファイル </param>
+            <param name="_target_path"> 移動先ファイル </param>
+            <param name="_overwrite">上書き</param>
+            <param name="_retry">失敗したら再試行の回数</param>
+            <returns> True:成功 False:失敗 </returns>
+        </member>
+        <member name="M:SmtLib.ClsFile.Read(System.String)">
+            <summary> ファイルの読み込みを行い、結果をブール型(boolean)の値で返します。(Try～Cacthの中に必ず記述して下さい。) </summary>
+            <param name="_source_filename"> 読み込み対象ファイル </param>
+            <returns> True:成功 False:失敗 </returns>
+        </member>
+        <member name="M:SmtLib.ClsFile.ReplaceProhibitionCharacter(System.String)">
+            <summary> ファイル名に使用できない文字を削除する </summary>
+            <param name="_target_filename"> 対象ファイル名 </param>
+        </member>
+        <member name="M:SmtLib.ClsFile.SetReadOnly(System.String,System.Boolean)">
+            <summary> ファイルの読み取り専用を設定し、結果をブール型(boolean)の値で返します。(Try～Cacthの中に必ず記述して下さい。) </summary>
+            <param name="_target_filename"> ファイル名 </param>
+            <param name="_readonly"> True:読取専用 False:読取専用解除 </param>
+            <returns> True:成功 False:失敗 </returns>
+        </member>
+        <member name="M:SmtLib.ClsFile.Write(System.String,System.String,System.Text.Encoding)">
+            <summary> ファイルへの書き込みを行い、結果をブール型(boolean)の値で返します。(Try～Cacthの中に必ず記述して下さい。) </summary>
+            <param name="_target_filename"> 書き込みを行うファイル </param>
+            <param name="_source_string"> 書き込む内容 </param>
+            <param name="_encoding">引数なし=Shift-JIS</param>
+            <returns> True:成功 False:失敗 </returns>
+        </member>
+        <member name="M:SmtLib.ClsFile.Write(System.String,System.String[],System.Int32,System.Int32)">
+            <summary> ファイルへの書き込みを行い、結果をブール型(boolean)の値で返します。(Try～Cacthの中に必ず記述して下さい。) </summary>
+            <param name="_target_filename"> 書き込みを行うファイル </param>
+            <param name="_source_strings"> 書き込む内容の配列 </param>
+            <param name="_start_position"> 書き込み開始 Index </param>
+            <param name="_end_position"> 書き込み終了 Index </param>
+        </member>
+        <member name="M:SmtLib.ClsFile.XCopy(System.String,System.String,System.Collections.Generic.List{System.String}@,System.Boolean)">
+            <summary> 一括コピー </summary>
+            <param name="_source_directory"> コピー元ディレクトリ </param>
+            <param name="_target_directory"> コピー先ディレクトリ </param>
+            <param name="_recursive"> サブディレクトリを対象とする場合、True </param>
+            <param name="_file_list"> 処理対象ファイルリスト </param>
+        </member>
+        <member name="M:SmtLib.ClsFile.XDelete(System.String,System.Collections.Generic.List{System.String}@,System.Boolean)">
+            <summary> 一括削除 </summary>
+            <param name="_target_directory"> 対象ディレクトリ </param>
+            <param name="_recursive"> サブディレクトリを対象とする場合、True </param>
+            <param name="_file_list"> 処理対象ファイルリスト </param>
+        </member>
+        <member name="M:SmtLib.ClsFile.XMove(System.String,System.String,System.Collections.Generic.List{System.String}@,System.Boolean)">
+            <summary> 一括移動 </summary>
+            <param name="_source_directory"> 移動元ディレクトリ </param>
+            <param name="_target_directory"> 移動先ディレクトリ </param>
+            <param name="_recursive"> サブディレクトリを対象とする場合、True </param>
+            <param name="_file_list"> 処理対象ファイルリスト </param>
+        </member>
+        <member name="M:SmtLib.ClsFile.BackUpTimeStampRenamed(System.String,System.String,System.Int32)">
+            <summary>
+            ファイル退避(複製)処理
+            </summary>
+            <param name="source_FileFullPath"> 対象ファイル(フルPATH) </param>
+            <param name="backUpFolder"> 格納先ディレクトリ </param>
+            <param name="aliveFilesCount"> 格納先ディレクトリに保持するファイル数 </param>
+            <returns> 実行結果判定(済 / 未) </returns>
+            <remarks>
+            ファイルのバックアップファイル格納を行う。<br />
+            ファイル処理は、下記の流れで処理する。<br />
+            ① 格納先にバックアップファイルが保持するファイル数 [aliveFilesCount]を超過して存在する場合、
+               保持するファイル数[aliveFilesCount - 1]以降のファイルを削除する。<br />
+                ⇒ ファイル[更新日時]の新しい順に保持するファイル数[aliveFilesCount]まで保持。<br />
+                ⇒ 対象とするファイルの["ファイル名"_yyyyMMddHHmmssfff_old."取込ファイル拡張子"]を対象とする。<br />
+            ② ファイルをリネームして、設定ファイルにて指定した格納先へ移動する。<br />
+                ⇒ ファイル[更新日時]を現在時刻に更新する。<br />
+            保持するファイル数 [aliveFilesCount]が[1]未満の場合 、処理を終了する。<br />
+            (何もしない/ 実行結果判定[未]として返す。)<br />
+            ※ ファイル移動(ClsFile.Move)処理が失敗した場合は、実行結果判定[未]として返す。<br />
+                以外は例外(Exception)が発生するので呼出し元にてCatchすること。
+            </remarks>
+        </member>
+        <member name="T:SmtLib.ClsFileInfo">
+            <summary>
+            ファイル情報
+            </summary>
+        </member>
+        <member name="T:SmtLib.ClsFileInfo.ReturnFileVersions">
+            <summary>ファイルバージョンを取得</summary>
+        </member>
+        <member name="F:SmtLib.ClsFileInfo.ReturnFileVersions.FileVersion">
+            <summary>ファイルバージョン</summary>
+        </member>
+        <member name="F:SmtLib.ClsFileInfo.ReturnFileVersions.FileMajorPert">
+            <summary>ファイルメジャーNo</summary>
+        </member>
+        <member name="F:SmtLib.ClsFileInfo.ReturnFileVersions.FileMinorPert">
+            <summary>ファイルマイナーNo</summary>
+        </member>
+        <member name="F:SmtLib.ClsFileInfo.ReturnFileVersions.FilePrivatePert">
+            <summary>ファイルプライベートNo</summary>
+        </member>
+        <member name="F:SmtLib.ClsFileInfo.ReturnFileVersions.FileBuildPert">
+            <summary>ビルドNo</summary>
+        </member>
+        <member name="F:SmtLib.ClsFileInfo.ReturnFileVersions.ProductFileVersion">
+            <summary>製品ファイルバージョン</summary>
+        </member>
+        <member name="F:SmtLib.ClsFileInfo.ReturnFileVersions.ProductMajorPert">
+            <summary>製品メジャーNo</summary>
+        </member>
+        <member name="F:SmtLib.ClsFileInfo.ReturnFileVersions.ProductMinorPert">
+            <summary>製品マイナーNo</summary>
+        </member>
+        <member name="F:SmtLib.ClsFileInfo.ReturnFileVersions.ProductPrivatePert">
+            <summary>製品プライベートNo</summary>
+        </member>
+        <member name="F:SmtLib.ClsFileInfo.ReturnFileVersions.ProductBuildPert">
+            <summary>製品ビルドNo</summary>
+        </member>
+        <member name="M:SmtLib.ClsFileInfo.#ctor(System.String)">
+            <summary>初期設定</summary>
+            <param name="_source_file">ファイルパス</param>
+        </member>
+        <member name="M:SmtLib.ClsFileInfo.GetVersion(SmtLib.ClsFileInfo.ReturnFileVersions)">
+            <summary>ファイルバージョンを取得</summary>
+            <param name="return_file_verion">ReturnFileVersions</param>
+            <returns>バージョン</returns>
+        </member>
+        <member name="T:SmtLib.ClsPath">
+            <summary>
+            パス共通機能
+            </summary>
+        </member>
+        <member name="M:SmtLib.ClsPath.CombinePath(System.String,System.String)">
+            <summary> 複数のパス文字列を結合します。 </summary>
+            <param name="_path1"></param>
+            <param name="_path2"></param>
+            <returns>パス</returns>
+        </member>
+        <member name="M:SmtLib.ClsPath.CombinePath(System.String[])">
+            <summary> 複数のパス文字列を結合します。 </summary>
+            <returns>パス</returns>
+        </member>
+        <member name="M:SmtLib.ClsPath.GetFullPath(System.String)">
+            <summary> ファイルの完全パスを取得します。 </summary>
+            <param name="_source"></param>
+            <returns>パス</returns>
+        </member>
+        <member name="T:SmtLib.ClsUtil">
+            <summary>
+            Utilクラス
+            </summary>
+            <remarks></remarks>
+            <history>
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            Create
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            </history>
+        </member>
+        <member name="M:SmtLib.ClsUtil.ExecuteProgram(System.String,System.Collections.ArrayList,System.Boolean)">
+            <summary> Exeの実行 </summary>
+            <param name="_target"> 起動するExe名 </param>
+            <param name="_argument_list"> 起動引数 </param>
+            <param name="isWaitForExit">プロセスの完了までに待ちる</param>
+        </member>
+        <member name="M:SmtLib.ClsUtil.ToRoundDown(System.Decimal,System.Decimal)">
+            <summary> 端数処理(切り捨て) </summary>
+            <param name="_value"> 処理対象数値 </param>
+            <param name="_digit"> 小数点有効桁数 </param>
+            <returns> 切り捨てされた値 </returns>
+        </member>
+        <member name="M:SmtLib.ClsUtil.ToRoundUp(System.Double,System.Int32)">
+            <summary> 端数処理(切り上げ) </summary>
+            <param name="_value"> 処理対象数値 </param>
+            <param name="_digit"> 小数点有効桁数 </param>
+            <returns> 切り上げされた値 </returns>
+        </member>
+        <member name="M:SmtLib.ClsUtil.ToHalfAjust(System.Decimal,System.Double)">
+            <summary>
+            端数処理（四捨五入）
+            </summary>
+            <param name="value">処理対象数値</param>
+            <param name="digits">小数点有効桁数</param>
+            <returns>四捨五入された値</returns>
+            <remarks></remarks>
+        </member>
+        <member name="F:SmtLib.ClsXml.XML_PATH_NODE_NAME">
+            <summary> PATH.XML PATH用ノード名 </summary>
+        </member>
+        <member name="F:SmtLib.ClsXml.XML_PATH_MEMBER_ID">
+            <summary> PATH.XML LOG用メンバー名(ID) </summary>
+        </member>
+        <member name="F:SmtLib.ClsXml.XML_PATH_MEMBER_DIR">
+            <summary> PATH.XML LOG用メンバー名(DIR) </summary>
+        </member>
+        <member name="F:SmtLib.ClsXml.XML_IMG_SETTINGS_NODE_NAME">
+            <summary> ImgSettings.XML TEMP用ノード名 </summary>
+        </member>
+        <member name="F:SmtLib.ClsXml.XML_IMG_SETTINGS_MEMBER_ID">
+            <summary> PATH.XML LOG用メンバー名(ID) </summary>
+        </member>
+        <member name="F:SmtLib.ClsXml.XML_IMG_SETTINGS_MEMBER_FILENM">
+            <summary> PATH.XML LOG用メンバー名(DIR) </summary>
+        </member>
+        <member name="F:SmtLib.ClsXml.XML_PRINTER_NODE_NAME">
+            <summary> PRINTER.XML PRINTER用ノード名 </summary>
+        </member>
+        <member name="F:SmtLib.ClsXml.XML_PRINTER_MEMBER_VALUE">
+            <summary> PRINTER.XML PRINTER用メンバー名(VALUE) </summary>
+        </member>
+        <member name="M:SmtLib.ClsXml.#ctor(System.String)">
+            <summary> コンストラクタ </summary>
+            <param name="_target_filename"> XMLファイル名 </param>
+        </member>
+        <member name="M:SmtLib.ClsXml.AddRow(System.String,System.String,System.String,System.String[],System.String[])">
+            <summary> 新規データの追加 </summary>
+            <param name="_node_name"> ノード名 </param>
+            <param name="_member_name"> キーメンバ名 </param>
+            <param name="_member_code"> キーメンバコード </param>
+            <param name="_pass_member_name"> パスメンバ名 </param>
+            <param name="_default_pass"> デフォルトパス </param>
+            <returns> True:成功 False:失敗 </returns>
+        </member>
+        <member name="M:SmtLib.ClsXml.AddTable(System.String,System.String,System.String[])">
+            <summary> テーブルの追加 </summary>
+            <param name="_node_name"> ノード名 </param>
+            <param name="_member_name"> キーメンバ名 </param>
+            <param name="_pass_member_name"> パスメンバ名 </param>
+        </member>
+        <member name="M:SmtLib.ClsXml.CanSavePathXml(System.String,System.String,System.String,System.String,System.String)">
+            <summary> xmlファイルの保存 </summary>
+            <param name="_node_name"> ノード名 </param>
+            <param name="_member_name"> キーメンバ名 </param>
+            <param name="_member_code"> キーメンバコード </param>
+            <param name="_pass_member_name"> パスメンバ名 </param>
+            <param name="_default_pass"> デフォルトパス </param>
+            <returns> True:保存成功 False:保存失敗 </returns>
+        </member>
+        <member name="M:SmtLib.ClsXml.CanSavePathXml(System.String,System.String,System.String,System.String[],System.String[],System.Boolean)">
+            <summary> xmlファイルの保存 </summary>
+            <param name="_node_name"> ノード名 </param>
+            <param name="_member_name"> キーメンバ名 </param>
+            <param name="_member_code"> キーメンバコード </param>
+            <param name="_pass_member_name"> パスメンバ名 </param>
+            <param name="_default_pass"> デフォルトパス </param>
+            <param name="single"> ノードが一つしかない場合（キーメンバ、キーコードを無視） </param>
+            <returns> True:保存成功 False:保存失敗 </returns>
+        </member>
+        <member name="M:SmtLib.ClsXml.ChangeRow(System.String,System.String,System.String,System.String[],System.String[],System.Boolean)">
+            <summary> 既存データの変更 </summary>
+            <param name="_node_name"> ノード名 </param>
+            <param name="_member_name"> キーメンバ名 </param>
+            <param name="_member_code"> キーメンバコード </param>
+            <param name="_pass_member_name"> パスメンバ名 </param>
+            <param name="_default_pass"> デフォルトパス </param>
+            <param name="single"> ノードが一つしかない場合（キーメンバ、キーコードを無視） </param>
+            <returns> True:成功 False:失敗 </returns>
+        </member>
+        <member name="M:SmtLib.ClsXml.GetValue(System.String,System.String,System.String)">
+            <summary> データの取得 </summary>
+            <param name="_node_name"> ノード名 </param>
+            <param name="_member_name"> 取得するメンバ名 </param>
+            <param name="_conditions"> 複数ある場合の条件 </param>
+        </member>
+        <member name="M:SmtLib.ClsXml.SetValueSingle(System.String,System.Collections.Generic.Dictionary{System.String,System.String})">
+            <summary>
+            指定したデータの更新(ノードが一つしかないことが前提) 
+            </summary>
+            <param name="_node_name"> ノード名 </param>
+            <param name="_keyValue"> メンバ名 / 設定値 </param>
+        </member>
+        <member name="M:SmtLib.ClsXml.GetValues(System.String)">
+            <summary> データの取得 </summary>
+            <param name="_node_name"> ノード名 </param>
+        </member>
+        <member name="M:SmtLib.ClsXml.NodeGetCount(System.String,System.String)">
+            <summary> 件数取得 </summary>
+            <param name="_node_name"></param>
+            <param name="_conditions"></param>
+        </member>
+        <member name="M:SmtLib.ClsXml.Refresh">
+            <summary> Xmlファイルを再読込みしDataSetにセット </summary>
+        </member>
+        <member name="M:SmtLib.ClsXml.SaveXml">
+            <summary> Xmlファイルの保存 </summary>
+        </member>
+        <member name="M:SmtLib.ClsXml.GetCurrentDataSet">
+            <summary>
+            現在のDataSetを取得
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:SmtLib.xmlPath">
+            <summary>パス共通</summary>
+        </member>
+        <member name="M:SmtLib.xmlPath.GetPath(System.String)">
+            <summary>
+            パスファイルから値を取得
+            </summary>
+            <param name="pkey">項目</param>
+            <returns></returns>
+        </member>
+        <member name="M:SmtLib.xmlPath.SetPath(System.String,System.String)">
+            <summary>
+            パスファイルに保存
+            </summary>
+            <param name="pkey">項目</param>
+            <param name="pval">値</param>
+        </member>
+        <member name="F:SmtLib.xmlSystem.XML_SQLSERVER_NODE">
+            <summary> XML DataBase ノード名 </summary>
+        </member>
+        <member name="F:SmtLib.xmlSystem.XML_TCPIP_NODE">
+            <summary> XML DataBase ノード名 </summary>
+        </member>
+        <member name="T:SmtLib.Logs">
+            <summary>GlobalContextの共通機能</summary>
+        </member>
+        <member name="P:SmtLib.Logs.Set">
+            <summary>
+            規定の Logger を使用して ログ出力を行います。
+            </summary>
+        </member>
+        <member name="M:SmtLib.Logs.Init(NLog.ILogger)">
+            <summary>ログを設置</summary>
+            <param name="log"></param>
+        </member>
+        <member name="T:SmtLib.SQLLogs">
+            <summary>GlobalContextの共通機能</summary>
+        </member>
+        <member name="P:SmtLib.SQLLogs.Set">
+            <summary>
+            規定の Logger を使用して ログ出力を行います。
+            </summary>
+        </member>
+        <member name="M:SmtLib.SQLLogs.Init(NLog.ILogger)">
+            <summary>ログを設置</summary>
+            <param name="log"></param>
+        </member>
+        <member name="M:SmtLib.kernel32.IniReadKeyInteger(System.String,System.String,System.Int32)">
+            <summary>
+            .ini ファイルより、指定されたセクション、キーに関連付いた値を取得します。
+            </summary>
+        </member>
+        <member name="M:SmtLib.kernel32.IniReadKeyString(System.String,System.String,System.String)">
+            <summary>
+            .ini ファイルより、指定されたセクション、キーに関連付いた値を取得します。
+            </summary>
+        </member>
+        <member name="M:SmtLib.kernel32.IniWriteKeyString(System.String,System.String,System.String)">
+            <summary>
+            .ini ファイルへ、指定されたセクション、キーに関連付いた値を設定します。
+            </summary>
+        </member>
+        <member name="T:SmtLib.Const_Encoding">
+            <summary>エンコーディング</summary>
+        </member>
+        <member name="F:SmtLib.Const_Encoding.ShiftJIS">
+            <summary> エンコード(Shift-JIS) </summary>
+        </member>
+        <member name="F:SmtLib.Const_Encoding.UTF8">
+            <summary> エンコード(UTF-8) </summary>
+        </member>
+        <member name="F:SmtLib.Const_Encoding.UTF8B">
+            <summary> エンコード(UTF-8 BOMあり) </summary>
+        </member>
+        <member name="T:SmtLib.Const_XML">
+            <summary>
+            XMLファイル
+            </summary>
+        </member>
+        <member name="F:SmtLib.Const_XML.FILE_SYSTEM">
+            <summary> システム設定 XML </summary>
+        </member>
+        <member name="F:SmtLib.Const_XML.FILE_COLOR">
+            <summary> 色設定 XML </summary>
+        </member>
+        <member name="F:SmtLib.Const_XML.FILE_MESSAGE">
+            <summary> 色設定 XML </summary>
+        </member>
+        <member name="F:SmtLib.Const_XML.FILE_Path">
+            <summary> 保存先デフォルト設定XMLファイル名 </summary>
+        </member>
+        <member name="F:SmtLib.Const_XML.FILE_PRINTER">
+            <summary> プリンター情報設定XMLファイル名 </summary>
+        </member>
+        <member name="T:SmtLib.ConstLib">
+            <summary>
+            不変共通
+            </summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.EXTENSION_EXE">
+            <summary> 拡張子(exe) </summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.EXTENSION_CSV">
+            <summary> 拡張子(Csv) </summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.EXTENSION_XML">
+            <summary> 拡張子(xml) </summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.EXTENSION_LOG">
+            <summary> 拡張子(log) </summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.EXTENSION_INI">
+            <summary> 拡張子(Ini) </summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.EXTENSION_PDF">
+            <summary> 拡張子(pdf) </summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.EXTENSION_OFFICE_WORD">
+            <summary> 拡張子(Word(～2003)) </summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.EXTENSION_OFFICE_EXCEL">
+            <summary> 拡張子(Excel(～2003)) </summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.EXTENSION_OFFICE_ACCESS">
+            <summary> 拡張子(Access(～2003)) </summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.EXTENSION_OFFICE_WORD_NEW">
+            <summary> 拡張子(Word(2007～)) </summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.EXTENSION_OFFICE_EXCEL_NEW">
+            <summary> 拡張子(Excel(2007～)) </summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.EXTENSION_OFFICE_ACCESS_NEW">
+            <summary> 拡張子(Access(2007～)) </summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.EXTENSION_WONDERFUL_REPORT_2000">
+            <summary> 拡張子(WonderFulReport) </summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.EXTENSION_WONDERFUL_REPORT_2005">
+            <summary> 拡張子(WonderFulReport2005) </summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.STR_HYPHEN">
+            <summary> ハイフン「-」 </summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.STR_NULL">
+            <summary> NULL文字「NULL」 </summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.STR_SINGLECORTATION">
+            <summary> シングルコーテーション「'」 </summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.STR_DOUBLECORTATION">
+            <summary> ダブルコーテーション「"」 </summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.STR_COMMA">
+            <summary> カンマ「,」 </summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.STR_HALFSPACE">
+            <summary> 半角スペース「 」 </summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.STR_HALFASTERISK">
+            <summary> 半角アスタリスク「*」 </summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.STR_WIDEASTERISK">
+            <summary> 全角アスタリスク「＊」 </summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.STR_SLASH">
+            <summary> スラッシュ「/」 </summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.STR_COLON">
+            <summary> コロン「:」 </summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.STR_BACKSLASH">
+            <summary> バックスラッシュ「\」 </summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.STR_DOT">
+            <summary> ドット「.」 </summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.STR_PERCENT">
+            <summary> パーセント「%」 </summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.STR_VERTICALBAR">
+            <summary> バーティカルバー「|」 </summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.MESSAGE_CATEGORY_INFORMATION">
+            <summary> 情報 </summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.MESSAGE_CATEGORY_EXCLAMATION">
+            <summary> 注意 </summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.MESSAGE_CATEGORY_QUESTION">
+            <summary> 問い合わせ </summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.MESSAGE_CATEGORY_CRITICAL">
+            <summary> 警告 </summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.VALIDATION_ERROR_TITLE">
+            <summary>入力エラーの検証</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.VALIDATION_ERROR_EMPTY">
+            <summary>未入力エラーの検証</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.VALIDATION_ERROR_NO_SELECTED">
+            <summary>未選択エラーの検証</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.VALIDATION_ERROR_UNJUST_VALUE">
+            <summary>無効なデータエラーの検証</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.VALIDATION_ERROR_OVERFLOW">
+            <summary>オーバフロー入力エラーの検証</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.VALIDATION_ERROR_INVALID_CHARACTER">
+            <summary>無効なテクストエラーの検証</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.VALIDATION_ERROR_INVALID_CAST">
+            <summary>無効な値エラーの検証</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.VALIDATION_ERROR_INPUT_NEGATIVEVALUE">
+            <summary>マイナス値エラーの検証</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.VALIDATION_ERROR_INPUT_ZERO_VALUE">
+            <summary>0入力エラーの検証</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.VALIDATION_ERROR_INPUT_DECIMAL_VALUE">
+            <summary>小数入力エラーの検証</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.CST_BTNNM">
+            <summary></summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.CST_BTNNM_NEW">
+            <summary>新規作成</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.CST_BTNNM_ENT">
+            <summary>登録</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.CST_BTNNM_UPD">
+            <summary>更新</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.CST_BTNNM_DEL">
+            <summary>削除</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.CST_BTNNM_SEL">
+            <summary>選択</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.CST_BTNNM_SER">
+            <summary>検索</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.CST_BTNNM_REF">
+            <summary>参照</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.CST_BTNNM_PRN">
+            <summary>印刷</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.CST_BTNNM_XLS">
+            <summary>Excel出力</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.CST_BTNNM_OUT">
+            <summary>作成</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.CST_BTNNM_RST">
+            <summary>リセット</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.CST_BTNNM_CLS">
+            <summary>閉じる</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.CST_BTNNM_CLR">
+            <summary>クリア</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.CST_BTNNM_ADD">
+            <summary>追加</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.CST_BTNNM_EXC">
+            <summary>実行</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.CST_BTNNM_CSV">
+            <summary>CSV出力</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.CST_BTNNM_IMPADD">
+            <summary>追加取込</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.CST_BTNNM_IMPALL">
+            <summary>全件取込</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.CST_BTNNM_IMP">
+            <summary>取込</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.CST_CHECKED">
+            <summary> チェック True </summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.CST_UNCHECKED">
+            <summary> チェック False </summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.ERROR_DISK_SPACE">
+            <summary>ディスク容量が不足</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.ERROR_READ_ONLY">
+            <summary>読取のみエラー</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.ERROR_USER_SKIP">
+            <summary>ユーザが読み飛ばし</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.ERROR_UNKNOWN_TYPE">
+            <summary>未定義</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.ERROR_METHOD">
+            <summary>メソッドエラー</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.ERROR_PASSWORD_FILE">
+            <summary>パスワードエラー</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.ERROR_VERSION">
+            <summary>バージョンエラー</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.ERROR_FILE_OPEN">
+            <summary>ファイルを開きにエラー</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.ERROR_NOT_EXIST">
+            <summary>存在しないエラー</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.ERROR_ALREADY_EXIST">
+            <summary>存在しているエラー</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.ERROR_TOO_MANY_FILES">
+            <summary>ファイルが多すぎエラー</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.ERROR_MAKEDIRECTORY">
+            <summary>フォルダの作成にエラー</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.ERROR_CANNOT_WRITE">
+            <summary>書き込みエラー</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.ERROR_CANNOT_READ">
+            <summary>読み取りエラー</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.ERROR_ENOUGH_MEMORY">
+            <summary>メモリ不足</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.ERROR_ALREADY_RUNNING">
+            <summary>既に実行している</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.ERROR_USER_CANCEL">
+            <summary>キャンセルされた</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.ERROR_NOT_SUPPORT">
+            <summary>対応なしエラー</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.ERROR_LONG_FILE_NAME">
+            <summary>ファイル名が長すぎエラー</summary>
+        </member>
+        <member name="F:SmtLib.ConstLib.ERROR_SAME_NAME_FILE">
+            <summary>同じファイル名エラー</summary>
+        </member>
+        <member name="T:SmtLib.Enums">
+            <summary>列挙共通</summary>
+        </member>
+        <member name="T:SmtLib.Enums.OperatingModes">
+            <summary>
+            フォームの動作モードを定義します。
+            </summary>
+        </member>
+        <member name="F:SmtLib.Enums.OperatingModes.NonSelected">
+            <summary> デフォルトモード </summary>
+        </member>
+        <member name="F:SmtLib.Enums.OperatingModes.Searching">
+            <summary> 検索モード </summary>
+        </member>
+        <member name="F:SmtLib.Enums.OperatingModes.Adding">
+            <summary> 新規登録モード </summary>
+        </member>
+        <member name="F:SmtLib.Enums.OperatingModes.Editing">
+            <summary> 修正モード </summary>
+        </member>
+        <member name="F:SmtLib.Enums.OperatingModes.Deleteing">
+            <summary> 削除モード </summary>
+        </member>
+        <member name="F:SmtLib.Enums.OperatingModes.CopyAdding">
+            <summary> 複写追加モード </summary>
+        </member>
+        <member name="F:SmtLib.Enums.OperatingModes.Showing">
+            <summary> 表示モード </summary>
+        </member>
+        <member name="F:SmtLib.Enums.OperatingModes.Error">
+            <summary> エラー </summary>
+        </member>
+        <member name="T:SmtLib.Enums.FormResults">
+            <summary>
+            フォームの戻り値を定義します。
+            </summary>
+        </member>
+        <member name="F:SmtLib.Enums.FormResults.Canceled">
+            <summary> キャンセル・閉じる </summary>
+        </member>
+        <member name="F:SmtLib.Enums.FormResults.Selected">
+            <summary> 選択(検索モード時) </summary>
+        </member>
+        <member name="F:SmtLib.Enums.FormResults.Inserted">
+            <summary> 新規登録 </summary>
+        </member>
+        <member name="F:SmtLib.Enums.FormResults.Updated">
+            <summary> 修正 </summary>
+        </member>
+        <member name="F:SmtLib.Enums.FormResults.Deleted">
+            <summary> 削除 </summary>
+        </member>
+        <member name="F:SmtLib.Enums.FormResults.Decide">
+            <summary> 確定 </summary>
+        </member>
+        <member name="F:SmtLib.UNLHA32.ERROR_DISK_SPACE">
+            <summary>ディスク容量が不足</summary>
+        </member>
+        <member name="F:SmtLib.UNLHA32.ERROR_READ_ONLY">
+            <summary>読取のみエラー</summary>
+        </member>
+        <member name="F:SmtLib.UNLHA32.ERROR_USER_SKIP">
+            <summary>ユーザが読み飛ばし</summary>
+        </member>
+        <member name="F:SmtLib.UNLHA32.ERROR_UNKNOWN_TYPE">
+            <summary>未定義</summary>
+        </member>
+        <member name="F:SmtLib.UNLHA32.ERROR_METHOD">
+            <summary>メソッドエラー</summary>
+        </member>
+        <member name="F:SmtLib.UNLHA32.ERROR_PASSWORD_FILE">
+            <summary>パスワードエラー</summary>
+        </member>
+        <member name="F:SmtLib.UNLHA32.ERROR_VERSION">
+            <summary>バージョンエラー</summary>
+        </member>
+        <member name="F:SmtLib.UNLHA32.ERROR_FILE_OPEN">
+            <summary>ファイルを開きにエラー</summary>
+        </member>
+        <member name="F:SmtLib.UNLHA32.ERROR_NOT_EXIST">
+            <summary>存在しないエラー</summary>
+        </member>
+        <member name="F:SmtLib.UNLHA32.ERROR_ALREADY_EXIST">
+            <summary>存在しているエラー</summary>
+        </member>
+        <member name="F:SmtLib.UNLHA32.ERROR_TOO_MANY_FILES">
+            <summary>ファイルが多すぎエラー</summary>
+        </member>
+        <member name="F:SmtLib.UNLHA32.ERROR_MAKEDIRECTORY">
+            <summary>フォルダの作成にエラー</summary>
+        </member>
+        <member name="F:SmtLib.UNLHA32.ERROR_CANNOT_WRITE">
+            <summary>書き込みエラー</summary>
+        </member>
+        <member name="F:SmtLib.UNLHA32.ERROR_CANNOT_READ">
+            <summary>読み取りエラー</summary>
+        </member>
+        <member name="F:SmtLib.UNLHA32.ERROR_ENOUGH_MEMORY">
+            <summary>メモリ不足</summary>
+        </member>
+        <member name="F:SmtLib.UNLHA32.ERROR_ALREADY_RUNNING">
+            <summary>既に実行している</summary>
+        </member>
+        <member name="F:SmtLib.UNLHA32.ERROR_USER_CANCEL">
+            <summary>キャンセルされた</summary>
+        </member>
+        <member name="F:SmtLib.UNLHA32.ERROR_NOT_SUPPORT">
+            <summary>対応なしエラー</summary>
+        </member>
+        <member name="F:SmtLib.UNLHA32.ERROR_LONG_FILE_NAME">
+            <summary>ファイル名が長すぎエラー</summary>
+        </member>
+        <member name="F:SmtLib.UNLHA32.ERROR_SAME_NAME_FILE">
+            <summary>同じファイル名エラー</summary>
+        </member>
+        <member name="M:SmtLib.UNLHA32.Compressing(System.String[],System.String)">
+            <summary>
+            圧縮
+            </summary>
+            <param name="source">圧縮対象ファイルリスト</param>
+            <param name="output_path">圧縮ファイル名</param>
+            <remarks></remarks>
+        </member>
+        <member name="T:SmtLib.XmlColorLib">
+            <summary>
+            カラー管理クラス
+            </summary>
+            <remarks></remarks>
+            <history>
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            </history>
+            <memo>
+            色の追加方法
+            CST_MAX_COLORINDEX の変更
+            EnumColor     に項目追加
+              CommonColorInit     にて初期値を設定
+            </memo>
+        </member>
+        <member name="T:SmtLib.XmlColorLib.ColorList">
+            <summary>
+            色データ構造体
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="T:SmtLib.XmlColorLib.Colors">
+            <summary>
+            色設定(COLOR.XML内のCONTROLと同一)
+            </summary>
+            <remarks></remarks>
+        </member>
+        <member name="F:SmtLib.XmlColorLib.Colors.GotFocusColor">
+            <summary> 入力コントロールのフォーカス背景色 </summary>
+        </member>
+        <member name="F:SmtLib.XmlColorLib.Colors.LostFocusColor">
+            <summary> 入力コントロールの通常背景色 </summary>
+        </member>
+        <member name="F:SmtLib.XmlColorLib.Colors.ReadOnlyColor">
+            <summary> 入力コントロールのReadOnly背景色 </summary>
+        </member>
+        <member name="F:SmtLib.XmlColorLib.Colors.EnableFalseColor">
+            <summary> 入力コントロールの非活性(Enabled=false)背景色 </summary>
+        </member>
+        <member name="F:SmtLib.XmlColorLib.Colors.LabelColor">
+            <summary> ラベルの背景色 </summary>
+        </member>
+        <member name="F:SmtLib.XmlColorLib.Colors.SpdHeadColor">
+            <summary> SPREAD の表のタイトル色 </summary>
+        </member>
+        <member name="F:SmtLib.XmlColorLib.Colors.SpdSelectColor">
+            <summary> 行選択時の色 </summary>
+        </member>
+        <member name="F:SmtLib.XmlColorLib.Colors.SpdDefaultColor">
+            <summary> 一覧デフォルト色(White) </summary>
+        </member>
+        <member name="F:SmtLib.XmlColorLib.Colors.SpdDispColor">
+            <summary> スプレッド表示セル背景色(デフォルト-黄色) </summary>
+        </member>
+        <member name="F:SmtLib.XmlColorLib.Colors.HissuColor">
+            <summary> 必須カラー </summary>
+        </member>
+        <member name="F:SmtLib.XmlColorLib.Colors.FormBackColor">
+            <summary> フォームの背景色 </summary>
+        </member>
+        <member name="F:SmtLib.XmlColorLib.Colors.FooterPanel">
+            <summary> パネルのフッター </summary>
+        </member>
+        <member name="F:SmtLib.XmlColorLib.Colors.HeaderPanel">
+            <summary> パネルのヘッダー </summary>
+        </member>
+        <member name="M:SmtLib.XmlColorLib.GetColor(SmtLib.XmlColorLib.Colors)">
+            <summary>
+            色のデータを取得
+            </summary>
+            <param name="colorNumber"></param>
+            <returns></returns>
+            <remarks></remarks>
+        </member>
+        <member name="M:SmtLib.XmlColorLib.ReadXml(System.String)">
+            <summary>共通の色をXMLより呼び出す</summary>
+            <param name="_kbnName"></param>
+            <returns></returns>
+        </member>
+        <member name="T:SmtLib.XmlMessageLib">
+            <summary>
+            Message管理クラス
+            </summary>
+            <remarks></remarks>
+            <history>
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            Create  1.00
+            Action  Ver-  Date------  Name------  Comment-------------------------------------------
+            </history>
+        </member>
+        <member name="F:SmtLib.XmlMessageLib.XML_MESSAGE_NODE">
+            <summary> XML MESSAGE ノード名 </summary>
+        </member>
+        <member name="F:SmtLib.XmlMessageLib.XML_MESSAGE_MEMBER_CATEGORY">
+            <summary> XML MESSAGE メンバ カテゴリ </summary>
+        </member>
+        <member name="F:SmtLib.XmlMessageLib.XML_MESSAGE_MEMBER_CD">
+            <summary> XML MESSAGE メンバ コード </summary>
+        </member>
+        <member name="F:SmtLib.XmlMessageLib.XML_MESSAGE_MEMBER_DESCRIPTION">
+            <summary> XML MESSAGE メンバ メッセージ内容 </summary>
+        </member>
+        <member name="M:SmtLib.XmlMessageLib.GetMessage(System.String,System.Int32)">
+            <summary>メッセージコードよりメッセージを返す</summary>
+            <param name="_category">メッセージカテゴリ</param>
+            <param name="_cd">メッセージコード</param>
+            <returns>メッセージ/取得できなかったら空白</returns>
+            <remarks></remarks>
+        </member>
+        <member name="M:SmtLib.XmlMessageLib.SetXmlMessage">
+            <summary>
+            XMLよりメッセージを取得して保管
+            </summary>
+            <returns></returns>
+            <remarks></remarks>
+        </member>
+        <member name="T:SmtLib.Comparer">
+            <summary>比較共通機能</summary>
+        </member>
+        <member name="M:SmtLib.Comparer.String(System.Object,System.Object)">
+            <summary>文字列を比較</summary>
+            <param name="x">比較値１</param>
+            <param name="y">比較値２</param>
+            <returns></returns>
+        </member>
+        <member name="M:SmtLib.Comparer.Number(System.Object,System.Object)">
+            <summary>数字を比較</summary>
+            <param name="x">比較値１</param>
+            <param name="y">比較値２</param>
+            <returns></returns>
+        </member>
+        <member name="M:SmtLib.Comparer.Date(System.Object,System.Object)">
+            <summary>
+            日付を比較
+            </summary>
+            <param name="x">比較値１</param>
+            <param name="y">比較値２</param>
+            <returns></returns>
+        </member>
+        <member name="T:SmtLib.ExceptionDataBase">
+            <summary>エラー処理拡張クラス</summary>
+        </member>
+        <member name="P:SmtLib.ExceptionDataBase.LastErrorCode">
+            <summary> オブジェクトに設定された エラー コードを取得します。 </summary>
+        </member>
+        <member name="P:SmtLib.ExceptionDataBase.LastErrorMessage">
+            <summary> エラーコードに関連付けられている メッセージを取得します。 </summary>
+        </member>
+        <member name="M:SmtLib.ExceptionDataBase.#ctor(System.Exception)">
+            <summary>初期設定</summary>
+            <param name="ex"></param>
+        </member>
+        <member name="M:SmtLib.ExceptionDataBase.#ctor(System.Exception,System.Int32,System.Object[])">
+            <summary>初期設定</summary>
+            <param name="ex"></param>
+            <param name="pErrorCode"></param>
+            <param name="pArgs"></param>
+        </member>
+        <member name="T:SmtLib.FormatMessage">
+            <summary>エラーメッセージフォーマット</summary>
+        </member>
+        <member name="T:SmtLib.FormatMessage.Results">
+            <summary>結果</summary>
+        </member>
+        <member name="F:SmtLib.FormatMessage.Results.S_OK">
+            <summary>成功</summary>
+        </member>
+        <member name="F:SmtLib.FormatMessage.Results.S_FALSE">
+            <summary>失敗</summary>
+        </member>
+        <member name="F:SmtLib.FormatMessage.Results.E_FALSE">
+            <summary>失敗</summary>
+        </member>
+        <member name="F:SmtLib.FormatMessage.Results.E_NotImplemented">
+            <summary>実行していません。</summary>
+        </member>
+        <member name="F:SmtLib.FormatMessage.Results.E_ActiveConnections">
+            <summary>接続の有効化に失敗しました。</summary>
+        </member>
+        <member name="F:SmtLib.FormatMessage.Results.E_UnknownConnectionState">
+            <summary>返した接続状況は無定義です。</summary>
+        </member>
+        <member name="F:SmtLib.FormatMessage.Results.E_OpenFailed">
+            <summary>データベースのオーペンに失敗</summary>
+        </member>
+        <member name="F:SmtLib.FormatMessage.Results.E_ConnectionNotOpen">
+            <summary>オーペンされていません。</summary>
+        </member>
+        <member name="F:SmtLib.FormatMessage.Results.E_ActiveTransactions">
+            <summary>トランザクションを有効化</summary>
+        </member>
+        <member name="F:SmtLib.FormatMessage.Results.E_BeginTransactionFailed">
+            <summary>トランザクションの開始に失敗</summary>
+        </member>
+        <member name="F:SmtLib.FormatMessage.Results.E_NoTransactionHasBeenStarted">
+            <summary>トランザクションは開始していません</summary>
+        </member>
+        <member name="F:SmtLib.FormatMessage.Results.E_RollbackFailed">
+            <summary>ロールバックに失敗しました。</summary>
+        </member>
+        <member name="F:SmtLib.FormatMessage.Results.E_CommitFailed">
+            <summary>コミットに失敗しました。</summary>
+        </member>
+        <member name="F:SmtLib.FormatMessage.Results.E_ArgumentNull">
+            <summary>パラメータを入力していません。</summary>
+        </member>
+        <member name="F:SmtLib.FormatMessage.Results.E_ExecuteNonQueryFailed">
+            <summary>ExecuteNonQueryの実行に失敗しました</summary>
+        </member>
+        <member name="F:SmtLib.FormatMessage.Results.E_ExecuteReaderFailed">
+            <summary>ExecuteReaderの実行に失敗しました</summary>
+        </member>
+        <member name="F:SmtLib.FormatMessage.Results.E_ExecuteScalarFailed">
+            <summary>ExecuteScalarの実行に失敗しました</summary>
+        </member>
+        <member name="F:SmtLib.FormatMessage.Results.E_FillFailed">
+            <summary>データのフィールに失敗しました</summary>
+        </member>
+        <member name="M:SmtLib.FormatMessage.Create(System.Int32,System.Object[])">
+            <summary>
+            コードからエラーメッセージを返す
+            </summary>
+            <param name="code"></param>
+            <param name="args"></param>
+            <returns></returns>
+        </member>
+        <member name="T:SmtLib.My.Resources.Resources">
+            <summary>
+              ローカライズされた文字列などを検索するための、厳密に型指定されたリソース クラスです。
+            </summary>
+        </member>
+        <member name="P:SmtLib.My.Resources.Resources.ResourceManager">
+            <summary>
+              このクラスで使用されているキャッシュされた ResourceManager インスタンスを返します。
+            </summary>
+        </member>
+        <member name="P:SmtLib.My.Resources.Resources.Culture">
+            <summary>
+              すべてについて、現在のスレッドの CurrentUICulture プロパティをオーバーライドします
+              現在のスレッドの CurrentUICulture プロパティをオーバーライドします。
+            </summary>
+        </member>
+        <member name="T:ClsIni">
+            <summary>
+            iniファイルを読み書き
+            </summary>
+        </member>
+        <member name="M:ClsIni.#ctor(System.String)">
+            <summary>
+            初期設定
+            </summary>
+            <param name="fileName">iniファイル先</param>
+        </member>
+        <member name="M:ClsIni.GetString(System.String,System.String)">
+            <summary>
+            テキストを取得
+            </summary>
+            <param name="section">セクション</param>
+            <param name="key">キー</param>
+            <returns>テキスト（存在しない場合、NULLを返す）</returns>
+        </member>
+        <member name="M:ClsIni.GetString(System.String,System.String,System.String)">
+            <summary>
+            テキストを取得
+            </summary>
+            <param name="section">セクション</param>
+            <param name="key">キー</param>
+            <param name="defaultValue">存在しない場合、この値を返す</param>
+            <returns>テキスト</returns>
+        </member>
+        <member name="M:ClsIni.GetInteger(System.String,System.String)">
+            <summary>
+            数字を取得
+            </summary>
+            <param name="section">セクション</param>
+            <param name="key">キー</param>
+            <returns>数字（存在しない場合、０を返す）</returns>
+        </member>
+        <member name="M:ClsIni.GetInteger(System.String,System.String,System.Int32)">
+            <summary>
+            数字を取得
+            </summary>
+            <param name="section">セクション</param>
+            <param name="key">キー</param>
+            <param name="defaultValue">存在しない場合、この値を返す</param>
+            <returns>数字</returns>
+        </member>
+        <member name="M:ClsIni.GetFloat(System.String,System.String)">
+            <summary>
+            実数を取得
+            </summary>
+            <param name="section">セクション</param>
+            <param name="key">キー</param>
+            <returns>実数（存在しない場合、０を返す）</returns>
+        </member>
+        <member name="M:ClsIni.GetFloat(System.String,System.String,System.Single)">
+            <summary>
+            実数を取得
+            </summary>
+            <param name="section">セクション</param>
+            <param name="key">キー</param>
+            <param name="defaultValue">存在しない場合、この値を返す</param>
+            <returns>実数</returns>
+        </member>
+        <member name="M:ClsIni.GetBoolean(System.String,System.String)">
+            <summary>
+            ブール値を取得
+            </summary>
+            <param name="section">セクション</param>
+            <param name="key">キー</param>
+            <returns>True / False</returns>
+        </member>
+        <member name="M:ClsIni.SetString(System.String,System.String,System.String)">
+            <summary>
+            テキストを書き込み
+            </summary>
+            <param name="section">セクション</param>
+            <param name="key">キー</param>
+            <param name="value">書き込みデータ</param>
+            <returns>True: 成功、False：失敗</returns>
+        </member>
+    </members>
+</doc>

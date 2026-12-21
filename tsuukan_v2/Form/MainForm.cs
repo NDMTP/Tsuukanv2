@@ -15,7 +15,7 @@ namespace tsuukan_v2.Forms
 {
     public partial class MainForm : CtrlLib.MainForm
     {
-        private const int MAX_TSUUKAN = 5;
+        private const int MAX_TSUUKAN = 4;
 
         // 担当社員
         private string tanto1;
@@ -42,7 +42,7 @@ namespace tsuukan_v2.Forms
         private DateTime nowDt;
 
         // その他
-        private int contColor = 0;
+        
         private string mp3Name;
         private System.Windows.Forms.Timer clockTimer;
         private System.Windows.Forms.Timer blinkTimer;
@@ -54,6 +54,7 @@ namespace tsuukan_v2.Forms
 
         private const string INI_SECTION_SETTING = "SETTING";
         private bool isRefreshing = false;
+        private DateTime lastProcessedDate;
 
         private static readonly string INI_FILE_PATH =
             Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "config.ini");
@@ -115,6 +116,8 @@ namespace tsuukan_v2.Forms
             };
 
             UpdateDateTime();
+            MSSQL.MST.mst_calender.makeTodayCalendar(nowDt);
+            MSSQL.MST.mst_calender.makeNextMonthCalendar(nowDt);
             clockTimer.Start();
         }
 
@@ -166,8 +169,6 @@ namespace tsuukan_v2.Forms
                 {
                     hasShownNoCalendarAlert = true;
                     Debug.WriteLine("mst_calendarデータが見つかりません: " + today);
-                    // Nếu muốn hiện cảnh báo 1 lần duy nhất khi mở form thì bật dòng dưới:
-                    // MessageBox.Show("本日のカレンダーデータが見つかりません。");
                 }
                 return;
             }
@@ -301,7 +302,6 @@ namespace tsuukan_v2.Forms
                 return;
             }
 
-            lbl_jissekiLog_click.Visible = false;
 
             // 担当者を表示
             lbl_tanto.Text = tantoName1 ?? "";

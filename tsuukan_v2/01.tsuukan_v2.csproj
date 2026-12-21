@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
   <PropertyGroup>
@@ -61,6 +61,24 @@
     <Compile Include="Controls\RoundedLabel.cs">
       <SubType>Component</SubType>
     </Compile>
+    <Compile Include="Form\frmBase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmBase.Designer.cs">
+      <DependentUpon>frmBase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmdairinin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmdairinin.Designer.cs">
+      <DependentUpon>frmdairinin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmtanto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmtanto.Designer.cs">
+      <DependentUpon>frmtanto.cs</DependentUpon>
+    </Compile>
     <Compile Include="Form\MainForm.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -78,6 +96,18 @@
     <Compile Include="MSSQL\MST\mst_timePattern.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Content Include="ini\holiday.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <EmbeddedResource Include="Form\frmBase.resx">
+      <DependentUpon>frmBase.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmdairinin.resx">
+      <DependentUpon>frmdairinin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmtanto.resx">
+      <DependentUpon>frmtanto.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Form\MainForm.resx">
       <DependentUpon>MainForm.cs</DependentUpon>
     </EmbeddedResource>
@@ -86,7 +116,7 @@
       <SubType>Designer</SubType>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
     </EmbeddedResource>
-    <Content Include="config.ini">
+    <Content Include="ini\config.ini">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <None Include="Properties\Settings.settings">
@@ -139,6 +169,9 @@
   </ItemGroup>
   <ItemGroup>
     <Folder Include="MSSQL\Views\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

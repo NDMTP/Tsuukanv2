@@ -1,0 +1,5 @@
+[2026-04-14 17:31:53.5507] [ INFO] 「 F10戻る 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-14 17:31:53.6612] [ INFO] フォーム開く： - 検品状況照会 - CtrlLib.MyForms.BaseForm.Form_FormClosed() 
+[2026-04-14 17:31:54.4182] [ INFO] 「 F10戻る 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-14 17:31:54.4182] [ INFO] フォーム開く： - 受注一覧 - CtrlLib.MyForms.BaseForm.Form_FormClosed() 
+[2026-04-14 17:31:54.4760] [ INFO] end windows application. - HanyoKenpinSystem.Program.Main() 

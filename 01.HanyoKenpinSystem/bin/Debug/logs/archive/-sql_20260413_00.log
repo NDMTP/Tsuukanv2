@@ -1,0 +1,2702 @@
+[2026-04-13 09:41:18.3162] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 09:41:41.1667] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 09:41:44.9019] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 1  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 09:41:44.9367] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 1  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 09:41:50.4386] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 09:42:05.3333] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 1  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 09:42:05.3658] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 1  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 09:42:14.4229] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 09:42:17.7101] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 09:42:17.7101] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 09:44:00.1731] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 09:55:48.9339] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 1  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 09:55:48.9712] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 1  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 09:55:56.2073] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 09:55:56.2133] [DEBUG] 
+ SELECT 
+   kpn_renban,kpn_read1_value ,kpn_read1_display  
+   ,kpn_read2_value ,kpn_read2_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka2   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka2_h  
+   ,kpn_read3_value ,kpn_read3_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka3   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka3_h  
+   ,kpn_kenpin_datetime 
+ FROM 
+    trn_kenpin  
+WHERE 
+  1 = 1 
+ AND    kpn_shiji_no= @kpn_shiji_no  AND    kpn_read1_value= @kpn_read1_value 
+ORDER BY 
+   case when kpn_kenpin_datetime is null then 0 else 1 end, kpn_renban 
+
+@kpn_shiji_no = 1  AnsiString
+@kpn_read1_value = '00001'  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 09:55:56.2133] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 1  AnsiString
+@kpr_value1 = '00001'  AnsiString
+@kpr_value2 IS NULL  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '00001'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 1  AnsiString
+@kpr_message IS NULL  AnsiString
+@kpr_kenpin_date = '2026/4/13 9:55:56'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 9:55:56'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 9:55:56'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 09:56:08.4008] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 09:59:05.0126] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 09:59:12.1568] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 09:59:12.1568] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:00:05.8340] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:00:05.8340] [DEBUG] 
+ SELECT 
+   kpn_renban,kpn_read1_value ,kpn_read1_display  
+   ,kpn_read2_value ,kpn_read2_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka2   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka2_h  
+   ,kpn_read3_value ,kpn_read3_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka3   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka3_h  
+   ,kpn_kenpin_datetime 
+ FROM 
+    trn_kenpin  
+WHERE 
+  1 = 1 
+ AND    kpn_shiji_no= @kpn_shiji_no  AND    kpn_read1_value= @kpn_read1_value 
+ORDER BY 
+   case when kpn_kenpin_datetime is null then 0 else 1 end, kpn_renban 
+
+@kpn_shiji_no = 4  AnsiString
+@kpn_read1_value = '366076928162'  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:00:05.8410] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 = '366076928162'  AnsiString
+@kpr_value2 IS NULL  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '366076928162'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 1  AnsiString
+@kpr_message IS NULL  AnsiString
+@kpr_kenpin_date = '2026/4/13 10:00:05'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 10:00:05'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 10:00:05'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:00:19.2795] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:00:19.2795] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 = '366076928162'  AnsiString
+@kpr_value2 = '00402'  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '00402'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 9  AnsiString
+@kpr_message = '検品済みです。'  AnsiString
+@kpr_kenpin_date = '2026/4/13 10:00:19'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 10:00:19'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 10:00:19'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:00:27.4720] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:00:40.5656] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:11:55.4482] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 14  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:11:55.4482] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 14  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:11:58.5860] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:12:02.7802] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 14  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:12:02.7802] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 14  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:12:07.1947] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:12:11.1866] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 15  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:12:11.1866] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 15  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:12:12.7865] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:28:58.3424] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:28:58.3424] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:29:10.4328] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:29:10.4348] [DEBUG] 
+ SELECT 
+   kpn_renban,kpn_read1_value ,kpn_read1_display  
+   ,kpn_read2_value ,kpn_read2_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka2   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka2_h  
+   ,kpn_read3_value ,kpn_read3_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka3   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka3_h  
+   ,kpn_kenpin_datetime 
+ FROM 
+    trn_kenpin  
+WHERE 
+  1 = 1 
+ AND    kpn_shiji_no= @kpn_shiji_no  AND    kpn_read1_value= @kpn_read1_value 
+ORDER BY 
+   case when kpn_kenpin_datetime is null then 0 else 1 end, kpn_renban 
+
+@kpn_shiji_no = 4  AnsiString
+@kpn_read1_value = '366076928162'  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:29:10.4348] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 = '366076928162'  AnsiString
+@kpr_value2 IS NULL  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '366076928162'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 1  AnsiString
+@kpr_message IS NULL  AnsiString
+@kpr_kenpin_date = '2026/4/13 10:29:10'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 10:29:10'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 10:29:10'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:29:19.2042] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:29:19.2042] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 = '366076928162'  AnsiString
+@kpr_value2 = '00402'  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '00402'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 9  AnsiString
+@kpr_message = '検品済みです。'  AnsiString
+@kpr_kenpin_date = '2026/4/13 10:29:19'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 10:29:19'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 10:29:19'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:31:41.3279] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:31:45.2356] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:31:48.3640] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:31:48.3640] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:31:52.1132] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:31:52.1132] [DEBUG] 
+ SELECT 
+   kpn_renban,kpn_read1_value ,kpn_read1_display  
+   ,kpn_read2_value ,kpn_read2_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka2   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka2_h  
+   ,kpn_read3_value ,kpn_read3_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka3   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka3_h  
+   ,kpn_kenpin_datetime 
+ FROM 
+    trn_kenpin  
+WHERE 
+  1 = 1 
+ AND    kpn_shiji_no= @kpn_shiji_no  AND    kpn_read1_value= @kpn_read1_value 
+ORDER BY 
+   case when kpn_kenpin_datetime is null then 0 else 1 end, kpn_renban 
+
+@kpn_shiji_no = 4  AnsiString
+@kpn_read1_value = '366076928162'  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:31:52.1132] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 = '366076928162'  AnsiString
+@kpr_value2 IS NULL  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '366076928162'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 1  AnsiString
+@kpr_message IS NULL  AnsiString
+@kpr_kenpin_date = '2026/4/13 10:31:52'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 10:31:52'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 10:31:52'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:31:58.8976] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:32:07.4397] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:32:49.3946] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:32:49.3946] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:32:56.3201] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:32:56.3201] [DEBUG] 
+ SELECT 
+   kpn_renban,kpn_read1_value ,kpn_read1_display  
+   ,kpn_read2_value ,kpn_read2_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka2   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka2_h  
+   ,kpn_read3_value ,kpn_read3_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka3   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka3_h  
+   ,kpn_kenpin_datetime 
+ FROM 
+    trn_kenpin  
+WHERE 
+  1 = 1 
+ AND    kpn_shiji_no= @kpn_shiji_no  AND    kpn_read1_value= @kpn_read1_value 
+ORDER BY 
+   case when kpn_kenpin_datetime is null then 0 else 1 end, kpn_renban 
+
+@kpn_shiji_no = 4  AnsiString
+@kpn_read1_value = '366076928162'  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:32:56.3201] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 = '366076928162'  AnsiString
+@kpr_value2 IS NULL  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '366076928162'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 1  AnsiString
+@kpr_message IS NULL  AnsiString
+@kpr_kenpin_date = '2026/4/13 10:32:56'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 10:32:56'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 10:32:56'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:33:02.3868] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:33:02.3888] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 = '366076928162'  AnsiString
+@kpr_value2 = '00402'  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '00402'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 9  AnsiString
+@kpr_message = '検品済みです。'  AnsiString
+@kpr_kenpin_date = '2026/4/13 10:33:02'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 10:33:02'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 10:33:02'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:33:07.4576] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:35:33.7591] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:36:40.4874] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:44:25.1610] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:44:25.1720] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:48:29.2530] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:48:29.2671] [DEBUG] 
+ SELECT 
+   kpn_renban,kpn_read1_value ,kpn_read1_display  
+   ,kpn_read2_value ,kpn_read2_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka2   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka2_h  
+   ,kpn_read3_value ,kpn_read3_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka3   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka3_h  
+   ,kpn_kenpin_datetime 
+ FROM 
+    trn_kenpin  
+WHERE 
+  1 = 1 
+ AND    kpn_shiji_no= @kpn_shiji_no  AND    kpn_read1_value= @kpn_read1_value 
+ORDER BY 
+   case when kpn_kenpin_datetime is null then 0 else 1 end, kpn_renban 
+
+@kpn_shiji_no = 4  AnsiString
+@kpn_read1_value = '366076928162'  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:48:29.2671] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 = '366076928162'  AnsiString
+@kpr_value2 IS NULL  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '366076928162'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 1  AnsiString
+@kpr_message IS NULL  AnsiString
+@kpr_kenpin_date = '2026/4/13 10:48:29'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 10:48:29'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 10:48:29'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:48:34.7728] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:48:34.7728] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 = '366076928162'  AnsiString
+@kpr_value2 = '00402'  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '00402'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 9  AnsiString
+@kpr_message = '検品済みです。'  AnsiString
+@kpr_kenpin_date = '2026/4/13 10:48:34'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 10:48:34'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 10:48:34'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:48:38.2743] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:48:38.2743] [DEBUG] 
+ UPDATE trn_kenpin 
+ SET 
+ ,upd_datetime  = @upd_datetime  ,upd_prog_id = @upd_prog_id  ,upd_user_id = @upd_user_id 
+ WHERE 
+  1 = 1 
+  AND kpn_shiji_no = @kpn_shiji_no 
+  AND kpn_renban = @kpn_renban 
+
+@upd_datetime = '2026/4/13 10:48:38'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@upd_user_id IS NULL  AnsiString
+@kpn_shiji_no = 4  AnsiString
+@kpn_renban = 2  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:48:38.3673] [ERROR] 
+ UPDATE trn_kenpin 
+ SET 
+ ,upd_datetime  = @upd_datetime  ,upd_prog_id = @upd_prog_id  ,upd_user_id = @upd_user_id 
+ WHERE 
+  1 = 1 
+  AND kpn_shiji_no = @kpn_shiji_no 
+  AND kpn_renban = @kpn_renban 
+
+@upd_datetime = '2026/4/13 10:48:38'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@upd_user_id IS NULL  AnsiString
+@kpn_shiji_no = 4  AnsiString
+@kpn_renban = 2  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutErrorSQLLog() 
+[2026-04-13 10:48:51.8710] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:49:03.6624] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:49:03.6624] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:49:09.6965] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:49:09.6965] [DEBUG] 
+ SELECT 
+   kpn_renban,kpn_read1_value ,kpn_read1_display  
+   ,kpn_read2_value ,kpn_read2_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka2   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka2_h  
+   ,kpn_read3_value ,kpn_read3_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka3   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka3_h  
+   ,kpn_kenpin_datetime 
+ FROM 
+    trn_kenpin  
+WHERE 
+  1 = 1 
+ AND    kpn_shiji_no= @kpn_shiji_no  AND    kpn_read1_value= @kpn_read1_value 
+ORDER BY 
+   case when kpn_kenpin_datetime is null then 0 else 1 end, kpn_renban 
+
+@kpn_shiji_no = 4  AnsiString
+@kpn_read1_value = '366076928162'  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:49:09.6965] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 = '366076928162'  AnsiString
+@kpr_value2 IS NULL  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '366076928162'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 1  AnsiString
+@kpr_message IS NULL  AnsiString
+@kpr_kenpin_date = '2026/4/13 10:49:09'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 10:49:09'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 10:49:09'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:49:15.5707] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:49:15.5707] [DEBUG] 
+ UPDATE trn_kenpin 
+ SET 
+ ,upd_datetime  = @upd_datetime  ,upd_prog_id = @upd_prog_id  ,upd_user_id = @upd_user_id 
+ WHERE 
+  1 = 1 
+  AND kpn_shiji_no = @kpn_shiji_no 
+  AND kpn_renban = @kpn_renban 
+
+@upd_datetime = '2026/4/13 10:49:15'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@upd_user_id IS NULL  AnsiString
+@kpn_shiji_no = 4  AnsiString
+@kpn_renban = 2  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 10:49:15.6159] [ERROR] 
+ UPDATE trn_kenpin 
+ SET 
+ ,upd_datetime  = @upd_datetime  ,upd_prog_id = @upd_prog_id  ,upd_user_id = @upd_user_id 
+ WHERE 
+  1 = 1 
+  AND kpn_shiji_no = @kpn_shiji_no 
+  AND kpn_renban = @kpn_renban 
+
+@upd_datetime = '2026/4/13 10:49:15'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@upd_user_id IS NULL  AnsiString
+@kpn_shiji_no = 4  AnsiString
+@kpn_renban = 2  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutErrorSQLLog() 
+[2026-04-13 10:50:41.7536] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:20:28.2477] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:20:31.3288] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:20:31.3358] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:20:40.5024] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:20:40.5167] [DEBUG] 
+ SELECT 
+   kpn_renban,kpn_read1_value ,kpn_read1_display  
+   ,kpn_read2_value ,kpn_read2_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka2   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka2_h  
+   ,kpn_read3_value ,kpn_read3_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka3   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka3_h  
+   ,kpn_kenpin_datetime 
+ FROM 
+    trn_kenpin  
+WHERE 
+  1 = 1 
+ AND    kpn_shiji_no= @kpn_shiji_no  AND    kpn_read1_value= @kpn_read1_value 
+ORDER BY 
+   case when kpn_kenpin_datetime is null then 0 else 1 end, kpn_renban 
+
+@kpn_shiji_no = 4  AnsiString
+@kpn_read1_value = '366076928162'  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:20:40.5207] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 = '366076928162'  AnsiString
+@kpr_value2 IS NULL  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '366076928162'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 1  AnsiString
+@kpr_message IS NULL  AnsiString
+@kpr_kenpin_date = '2026/4/13 11:20:40'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 11:20:40'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 11:20:40'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:20:48.1669] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:20:48.1669] [DEBUG] 
+ UPDATE trn_kenpin 
+ SET 
+      kpn_kenpin_datetime = @kpn_kenpin_datetime ,upd_datetime  = @upd_datetime  ,upd_prog_id = @upd_prog_id  ,upd_user_id = @upd_user_id 
+ WHERE 
+  1 = 1 
+  AND kpn_shiji_no = @kpn_shiji_no 
+  AND kpn_renban = @kpn_renban 
+
+@kpn_kenpin_datetime = '2026/4/13 11:20:48'  AnsiString
+@upd_datetime = '2026/4/13 11:20:48'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@upd_user_id IS NULL  AnsiString
+@kpn_shiji_no = 4  AnsiString
+@kpn_renban = 2  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:20:48.1669] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 = '366076928162'  AnsiString
+@kpr_value2 = '00403'  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '00403'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 1  AnsiString
+@kpr_message IS NULL  AnsiString
+@kpr_kenpin_date = '2026/4/13 11:20:48'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 11:20:48'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 11:20:48'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:21:30.4246] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:21:30.4246] [DEBUG] 
+ UPDATE trn_kenpin 
+ SET 
+      kpn_kenpin_datetime = @kpn_kenpin_datetime ,upd_datetime  = @upd_datetime  ,upd_prog_id = @upd_prog_id  ,upd_user_id = @upd_user_id 
+ WHERE 
+  1 = 1 
+  AND kpn_shiji_no = @kpn_shiji_no 
+  AND kpn_renban = @kpn_renban 
+
+@kpn_kenpin_datetime = '2026/4/13 11:21:30'  AnsiString
+@upd_datetime = '2026/4/13 11:21:30'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@upd_user_id IS NULL  AnsiString
+@kpn_shiji_no = 4  AnsiString
+@kpn_renban = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:21:30.4266] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 = '366076928162'  AnsiString
+@kpr_value2 = '00405'  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '00405'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 1  AnsiString
+@kpr_message IS NULL  AnsiString
+@kpr_kenpin_date = '2026/4/13 11:21:30'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 11:21:30'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 11:21:30'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:21:34.1662] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:21:34.1662] [DEBUG] 
+ UPDATE trn_kenpin 
+ SET 
+      kpn_kenpin_datetime = @kpn_kenpin_datetime ,upd_datetime  = @upd_datetime  ,upd_prog_id = @upd_prog_id  ,upd_user_id = @upd_user_id 
+ WHERE 
+  1 = 1 
+  AND kpn_shiji_no = @kpn_shiji_no 
+  AND kpn_renban = @kpn_renban 
+
+@kpn_kenpin_datetime = '2026/4/13 11:21:34'  AnsiString
+@upd_datetime = '2026/4/13 11:21:34'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@upd_user_id IS NULL  AnsiString
+@kpn_shiji_no = 4  AnsiString
+@kpn_renban = 3  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:21:34.1662] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 = '366076928162'  AnsiString
+@kpr_value2 = '00404'  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '00404'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 1  AnsiString
+@kpr_message IS NULL  AnsiString
+@kpr_kenpin_date = '2026/4/13 11:21:34'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 11:21:34'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 11:21:34'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:21:45.9264] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:21:45.9264] [DEBUG] 
+ UPDATE trn_kenpin 
+ SET 
+      kpn_kenpin_datetime = @kpn_kenpin_datetime ,upd_datetime  = @upd_datetime  ,upd_prog_id = @upd_prog_id  ,upd_user_id = @upd_user_id 
+ WHERE 
+  1 = 1 
+  AND kpn_shiji_no = @kpn_shiji_no 
+  AND kpn_renban = @kpn_renban 
+
+@kpn_kenpin_datetime = '2026/4/13 11:21:46'  AnsiString
+@upd_datetime = '2026/4/13 11:21:46'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@upd_user_id IS NULL  AnsiString
+@kpn_shiji_no = 4  AnsiString
+@kpn_renban = 5  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:21:45.9264] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 = '366076928162'  AnsiString
+@kpr_value2 = '00406'  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '00406'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 1  AnsiString
+@kpr_message IS NULL  AnsiString
+@kpr_kenpin_date = '2026/4/13 11:21:46'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 11:21:46'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 11:21:46'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:15.2646] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:15.2646] [DEBUG] 
+ UPDATE trn_kenpin 
+ SET 
+      kpn_kenpin_datetime = @kpn_kenpin_datetime ,upd_datetime  = @upd_datetime  ,upd_prog_id = @upd_prog_id  ,upd_user_id = @upd_user_id 
+ WHERE 
+  1 = 1 
+  AND kpn_shiji_no = @kpn_shiji_no 
+  AND kpn_renban = @kpn_renban 
+
+@kpn_kenpin_datetime = '2026/4/13 11:28:15'  AnsiString
+@upd_datetime = '2026/4/13 11:28:15'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@upd_user_id IS NULL  AnsiString
+@kpn_shiji_no = 4  AnsiString
+@kpn_renban = 6  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:15.2646] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 = '366076928162'  AnsiString
+@kpr_value2 = '00407'  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '00407'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 1  AnsiString
+@kpr_message IS NULL  AnsiString
+@kpr_kenpin_date = '2026/4/13 11:28:15'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 11:28:15'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 11:28:15'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:16.0895] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:16.0895] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 = '366076928162'  AnsiString
+@kpr_value2 = '00407'  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '00407'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 9  AnsiString
+@kpr_message = '検品済みです。'  AnsiString
+@kpr_kenpin_date = '2026/4/13 11:28:16'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 11:28:16'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 11:28:16'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:16.5549] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:16.5549] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 = '366076928162'  AnsiString
+@kpr_value2 = '00407'  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '00407'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 9  AnsiString
+@kpr_message = '検品済みです。'  AnsiString
+@kpr_kenpin_date = '2026/4/13 11:28:16'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 11:28:16'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 11:28:16'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:19.6705] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:19.6705] [DEBUG] 
+ UPDATE trn_kenpin 
+ SET 
+      kpn_kenpin_datetime = @kpn_kenpin_datetime ,upd_datetime  = @upd_datetime  ,upd_prog_id = @upd_prog_id  ,upd_user_id = @upd_user_id 
+ WHERE 
+  1 = 1 
+  AND kpn_shiji_no = @kpn_shiji_no 
+  AND kpn_renban = @kpn_renban 
+
+@kpn_kenpin_datetime = '2026/4/13 11:28:19'  AnsiString
+@upd_datetime = '2026/4/13 11:28:19'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@upd_user_id IS NULL  AnsiString
+@kpn_shiji_no = 4  AnsiString
+@kpn_renban = 7  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:19.6705] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 = '366076928162'  AnsiString
+@kpr_value2 = '00408'  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '00408'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 1  AnsiString
+@kpr_message IS NULL  AnsiString
+@kpr_kenpin_date = '2026/4/13 11:28:19'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 11:28:19'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 11:28:19'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:22.2512] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:22.2512] [DEBUG] 
+ UPDATE trn_kenpin 
+ SET 
+      kpn_kenpin_datetime = @kpn_kenpin_datetime ,upd_datetime  = @upd_datetime  ,upd_prog_id = @upd_prog_id  ,upd_user_id = @upd_user_id 
+ WHERE 
+  1 = 1 
+  AND kpn_shiji_no = @kpn_shiji_no 
+  AND kpn_renban = @kpn_renban 
+
+@kpn_kenpin_datetime = '2026/4/13 11:28:22'  AnsiString
+@upd_datetime = '2026/4/13 11:28:22'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@upd_user_id IS NULL  AnsiString
+@kpn_shiji_no = 4  AnsiString
+@kpn_renban = 8  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:22.2512] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 = '366076928162'  AnsiString
+@kpr_value2 = '00409'  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '00409'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 1  AnsiString
+@kpr_message IS NULL  AnsiString
+@kpr_kenpin_date = '2026/4/13 11:28:22'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 11:28:22'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 11:28:22'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:26.1364] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:26.1364] [DEBUG] 
+ UPDATE trn_kenpin 
+ SET 
+      kpn_kenpin_datetime = @kpn_kenpin_datetime ,upd_datetime  = @upd_datetime  ,upd_prog_id = @upd_prog_id  ,upd_user_id = @upd_user_id 
+ WHERE 
+  1 = 1 
+  AND kpn_shiji_no = @kpn_shiji_no 
+  AND kpn_renban = @kpn_renban 
+
+@kpn_kenpin_datetime = '2026/4/13 11:28:26'  AnsiString
+@upd_datetime = '2026/4/13 11:28:26'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@upd_user_id IS NULL  AnsiString
+@kpn_shiji_no = 4  AnsiString
+@kpn_renban = 9  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:26.1364] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 = '366076928162'  AnsiString
+@kpr_value2 = '00410'  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '00410'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 1  AnsiString
+@kpr_message IS NULL  AnsiString
+@kpr_kenpin_date = '2026/4/13 11:28:26'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 11:28:26'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 11:28:26'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:32.6509] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:32.6509] [DEBUG] 
+ UPDATE trn_kenpin 
+ SET 
+      kpn_kenpin_datetime = @kpn_kenpin_datetime ,upd_datetime  = @upd_datetime  ,upd_prog_id = @upd_prog_id  ,upd_user_id = @upd_user_id 
+ WHERE 
+  1 = 1 
+  AND kpn_shiji_no = @kpn_shiji_no 
+  AND kpn_renban = @kpn_renban 
+
+@kpn_kenpin_datetime = '2026/4/13 11:28:32'  AnsiString
+@upd_datetime = '2026/4/13 11:28:32'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@upd_user_id IS NULL  AnsiString
+@kpn_shiji_no = 4  AnsiString
+@kpn_renban = 10  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:32.6509] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 = '366076928162'  AnsiString
+@kpr_value2 = '50004218322'  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '50004218322'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 1  AnsiString
+@kpr_message IS NULL  AnsiString
+@kpr_kenpin_date = '2026/4/13 11:28:32'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 11:28:32'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 11:28:32'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:37.0791] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:37.0791] [DEBUG] 
+ UPDATE trn_kenpin 
+ SET 
+      kpn_kenpin_datetime = @kpn_kenpin_datetime ,upd_datetime  = @upd_datetime  ,upd_prog_id = @upd_prog_id  ,upd_user_id = @upd_user_id 
+ WHERE 
+  1 = 1 
+  AND kpn_shiji_no = @kpn_shiji_no 
+  AND kpn_renban = @kpn_renban 
+
+@kpn_kenpin_datetime = '2026/4/13 11:28:37'  AnsiString
+@upd_datetime = '2026/4/13 11:28:37'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@upd_user_id IS NULL  AnsiString
+@kpn_shiji_no = 4  AnsiString
+@kpn_renban = 11  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:37.0791] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 = '366076928162'  AnsiString
+@kpr_value2 = '70001918322'  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '70001918322'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 1  AnsiString
+@kpr_message IS NULL  AnsiString
+@kpr_kenpin_date = '2026/4/13 11:28:37'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 11:28:37'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 11:28:37'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:43.8020] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:43.8020] [DEBUG] 
+ SELECT 
+   kpn_renban,kpn_read1_value ,kpn_read1_display  
+   ,kpn_read2_value ,kpn_read2_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka2   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka2_h  
+   ,kpn_read3_value ,kpn_read3_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka3   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka3_h  
+   ,kpn_kenpin_datetime 
+ FROM 
+    trn_kenpin  
+WHERE 
+  1 = 1 
+ AND    kpn_shiji_no= @kpn_shiji_no  AND    kpn_read1_value= @kpn_read1_value 
+ORDER BY 
+   case when kpn_kenpin_datetime is null then 0 else 1 end, kpn_renban 
+
+@kpn_shiji_no = 4  AnsiString
+@kpn_read1_value = '70001918322'  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:43.8020] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 IS NULL  AnsiString
+@kpr_value2 IS NULL  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '70001918322'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 1  AnsiString
+@kpr_message IS NULL  AnsiString
+@kpr_kenpin_date = '2026/4/13 11:28:43'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 11:28:43'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 11:28:43'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:44.2349] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:44.2349] [DEBUG] 
+ SELECT 
+   kpn_renban,kpn_read1_value ,kpn_read1_display  
+   ,kpn_read2_value ,kpn_read2_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka2   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka2_h  
+   ,kpn_read3_value ,kpn_read3_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka3   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka3_h  
+   ,kpn_kenpin_datetime 
+ FROM 
+    trn_kenpin  
+WHERE 
+  1 = 1 
+ AND    kpn_shiji_no= @kpn_shiji_no  AND    kpn_read1_value= @kpn_read1_value 
+ORDER BY 
+   case when kpn_kenpin_datetime is null then 0 else 1 end, kpn_renban 
+
+@kpn_shiji_no = 4  AnsiString
+@kpn_read1_value = '70001918322'  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:44.2349] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 IS NULL  AnsiString
+@kpr_value2 IS NULL  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '70001918322'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 1  AnsiString
+@kpr_message IS NULL  AnsiString
+@kpr_kenpin_date = '2026/4/13 11:28:44'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 11:28:44'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 11:28:44'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:44.4104] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:44.4114] [DEBUG] 
+ SELECT 
+   kpn_renban,kpn_read1_value ,kpn_read1_display  
+   ,kpn_read2_value ,kpn_read2_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka2   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka2_h  
+   ,kpn_read3_value ,kpn_read3_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka3   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka3_h  
+   ,kpn_kenpin_datetime 
+ FROM 
+    trn_kenpin  
+WHERE 
+  1 = 1 
+ AND    kpn_shiji_no= @kpn_shiji_no  AND    kpn_read1_value= @kpn_read1_value 
+ORDER BY 
+   case when kpn_kenpin_datetime is null then 0 else 1 end, kpn_renban 
+
+@kpn_shiji_no = 4  AnsiString
+@kpn_read1_value = '70001918322'  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:44.4114] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 IS NULL  AnsiString
+@kpr_value2 IS NULL  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '70001918322'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 1  AnsiString
+@kpr_message IS NULL  AnsiString
+@kpr_kenpin_date = '2026/4/13 11:28:44'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 11:28:44'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 11:28:44'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:44.5990] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:44.5990] [DEBUG] 
+ SELECT 
+   kpn_renban,kpn_read1_value ,kpn_read1_display  
+   ,kpn_read2_value ,kpn_read2_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka2   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka2_h  
+   ,kpn_read3_value ,kpn_read3_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka3   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka3_h  
+   ,kpn_kenpin_datetime 
+ FROM 
+    trn_kenpin  
+WHERE 
+  1 = 1 
+ AND    kpn_shiji_no= @kpn_shiji_no  AND    kpn_read1_value= @kpn_read1_value 
+ORDER BY 
+   case when kpn_kenpin_datetime is null then 0 else 1 end, kpn_renban 
+
+@kpn_shiji_no = 4  AnsiString
+@kpn_read1_value = '70001918322'  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:44.5990] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 IS NULL  AnsiString
+@kpr_value2 IS NULL  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '70001918322'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 1  AnsiString
+@kpr_message IS NULL  AnsiString
+@kpr_kenpin_date = '2026/4/13 11:28:44'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 11:28:44'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 11:28:44'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:44.7794] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:44.7794] [DEBUG] 
+ SELECT 
+   kpn_renban,kpn_read1_value ,kpn_read1_display  
+   ,kpn_read2_value ,kpn_read2_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka2   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka2_h  
+   ,kpn_read3_value ,kpn_read3_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka3   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka3_h  
+   ,kpn_kenpin_datetime 
+ FROM 
+    trn_kenpin  
+WHERE 
+  1 = 1 
+ AND    kpn_shiji_no= @kpn_shiji_no  AND    kpn_read1_value= @kpn_read1_value 
+ORDER BY 
+   case when kpn_kenpin_datetime is null then 0 else 1 end, kpn_renban 
+
+@kpn_shiji_no = 4  AnsiString
+@kpn_read1_value = '70001918322'  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:44.7794] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 IS NULL  AnsiString
+@kpr_value2 IS NULL  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '70001918322'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 1  AnsiString
+@kpr_message IS NULL  AnsiString
+@kpr_kenpin_date = '2026/4/13 11:28:44'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 11:28:44'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 11:28:44'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:49.5771] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:49.5771] [DEBUG] 
+ SELECT 
+   kpn_renban,kpn_read1_value ,kpn_read1_display  
+   ,kpn_read2_value ,kpn_read2_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka2   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka2_h  
+   ,kpn_read3_value ,kpn_read3_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka3   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka3_h  
+   ,kpn_kenpin_datetime 
+ FROM 
+    trn_kenpin  
+WHERE 
+  1 = 1 
+ AND    kpn_shiji_no= @kpn_shiji_no  AND    kpn_read1_value= @kpn_read1_value 
+ORDER BY 
+   case when kpn_kenpin_datetime is null then 0 else 1 end, kpn_renban 
+
+@kpn_shiji_no = 4  AnsiString
+@kpn_read1_value = '7000191832212'  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:49.5831] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 IS NULL  AnsiString
+@kpr_value2 IS NULL  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '7000191832212'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 1  AnsiString
+@kpr_message IS NULL  AnsiString
+@kpr_kenpin_date = '2026/4/13 11:28:49'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 11:28:49'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 11:28:49'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:52.8421] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:52.8421] [DEBUG] 
+ SELECT 
+   kpn_renban,kpn_read1_value ,kpn_read1_display  
+   ,kpn_read2_value ,kpn_read2_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka2   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka2_h  
+   ,kpn_read3_value ,kpn_read3_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka3   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka3_h  
+   ,kpn_kenpin_datetime 
+ FROM 
+    trn_kenpin  
+WHERE 
+  1 = 1 
+ AND    kpn_shiji_no= @kpn_shiji_no  AND    kpn_read1_value= @kpn_read1_value 
+ORDER BY 
+   case when kpn_kenpin_datetime is null then 0 else 1 end, kpn_renban 
+
+@kpn_shiji_no = 4  AnsiString
+@kpn_read1_value = '70001918'  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:52.8421] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 IS NULL  AnsiString
+@kpr_value2 IS NULL  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '70001918'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 1  AnsiString
+@kpr_message IS NULL  AnsiString
+@kpr_kenpin_date = '2026/4/13 11:28:52'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 11:28:52'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 11:28:52'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:55.3201] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:55.3201] [DEBUG] 
+ SELECT 
+   kpn_renban,kpn_read1_value ,kpn_read1_display  
+   ,kpn_read2_value ,kpn_read2_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka2   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka2_h  
+   ,kpn_read3_value ,kpn_read3_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka3   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka3_h  
+   ,kpn_kenpin_datetime 
+ FROM 
+    trn_kenpin  
+WHERE 
+  1 = 1 
+ AND    kpn_shiji_no= @kpn_shiji_no  AND    kpn_read1_value= @kpn_read1_value 
+ORDER BY 
+   case when kpn_kenpin_datetime is null then 0 else 1 end, kpn_renban 
+
+@kpn_shiji_no = 4  AnsiString
+@kpn_read1_value = '5555'  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:55.3201] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 IS NULL  AnsiString
+@kpr_value2 IS NULL  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '5555'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 1  AnsiString
+@kpr_message IS NULL  AnsiString
+@kpr_kenpin_date = '2026/4/13 11:28:55'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 11:28:55'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 11:28:55'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:56.0893] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:56.0893] [DEBUG] 
+ SELECT 
+   kpn_renban,kpn_read1_value ,kpn_read1_display  
+   ,kpn_read2_value ,kpn_read2_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka2   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka2_h  
+   ,kpn_read3_value ,kpn_read3_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka3   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka3_h  
+   ,kpn_kenpin_datetime 
+ FROM 
+    trn_kenpin  
+WHERE 
+  1 = 1 
+ AND    kpn_shiji_no= @kpn_shiji_no  AND    kpn_read1_value= @kpn_read1_value 
+ORDER BY 
+   case when kpn_kenpin_datetime is null then 0 else 1 end, kpn_renban 
+
+@kpn_shiji_no = 4  AnsiString
+@kpn_read1_value = '5555'  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:56.0893] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 IS NULL  AnsiString
+@kpr_value2 IS NULL  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '5555'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 1  AnsiString
+@kpr_message IS NULL  AnsiString
+@kpr_kenpin_date = '2026/4/13 11:28:56'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 11:28:56'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 11:28:56'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:59.5302] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:59.5302] [DEBUG] 
+ SELECT 
+   kpn_renban,kpn_read1_value ,kpn_read1_display  
+   ,kpn_read2_value ,kpn_read2_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka2   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka2_h  
+   ,kpn_read3_value ,kpn_read3_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka3   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka3_h  
+   ,kpn_kenpin_datetime 
+ FROM 
+    trn_kenpin  
+WHERE 
+  1 = 1 
+ AND    kpn_shiji_no= @kpn_shiji_no  AND    kpn_read1_value= @kpn_read1_value 
+ORDER BY 
+   case when kpn_kenpin_datetime is null then 0 else 1 end, kpn_renban 
+
+@kpn_shiji_no = 4  AnsiString
+@kpn_read1_value = '123213554898452'  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:28:59.5302] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 IS NULL  AnsiString
+@kpr_value2 IS NULL  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '123213554898452'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 1  AnsiString
+@kpr_message IS NULL  AnsiString
+@kpr_kenpin_date = '2026/4/13 11:28:59'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 11:28:59'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 11:28:59'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:29:41.3858] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:29:41.3858] [DEBUG] 
+ SELECT 
+   kpn_renban,kpn_read1_value ,kpn_read1_display  
+   ,kpn_read2_value ,kpn_read2_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka2   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka2_h  
+   ,kpn_read3_value ,kpn_read3_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka3   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka3_h  
+   ,kpn_kenpin_datetime 
+ FROM 
+    trn_kenpin  
+WHERE 
+  1 = 1 
+ AND    kpn_shiji_no= @kpn_shiji_no  AND    kpn_read1_value= @kpn_read1_value 
+ORDER BY 
+   case when kpn_kenpin_datetime is null then 0 else 1 end, kpn_renban 
+
+@kpn_shiji_no = 4  AnsiString
+@kpn_read1_value = '366076928184'  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:29:41.3858] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 = '366076928184'  AnsiString
+@kpr_value2 IS NULL  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '366076928184'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 1  AnsiString
+@kpr_message IS NULL  AnsiString
+@kpr_kenpin_date = '2026/4/13 11:29:41'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 11:29:41'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 11:29:41'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:32:00.2011] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:32:00.2011] [DEBUG] 
+ UPDATE trn_kenpin 
+ SET 
+      kpn_kenpin_datetime = @kpn_kenpin_datetime ,upd_datetime  = @upd_datetime  ,upd_prog_id = @upd_prog_id  ,upd_user_id = @upd_user_id 
+ WHERE 
+  1 = 1 
+  AND kpn_shiji_no = @kpn_shiji_no 
+  AND kpn_renban = @kpn_renban 
+
+@kpn_kenpin_datetime = '2026/4/13 11:32:00'  AnsiString
+@upd_datetime = '2026/4/13 11:32:00'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@upd_user_id IS NULL  AnsiString
+@kpn_shiji_no = 4  AnsiString
+@kpn_renban = 12  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:32:00.2011] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 = '366076928184'  AnsiString
+@kpr_value2 = '00413'  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '00413'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 1  AnsiString
+@kpr_message IS NULL  AnsiString
+@kpr_kenpin_date = '2026/4/13 11:32:00'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 11:32:00'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 11:32:00'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:32:03.6564] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 11:32:03.6564] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 = '366076928184'  AnsiString
+@kpr_value2 = '00413'  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '00413'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 9  AnsiString
+@kpr_message = '検品済みです。'  AnsiString
+@kpr_kenpin_date = '2026/4/13 11:32:03'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 11:32:03'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 11:32:03'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:19:58.1050] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:20:29.5570] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:20:41.4972] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:20:41.4972] [DEBUG] 
+SELECT 
+   imf_column_no    , imf_header_name    , imf_template_no    , tef_field_name  
+FROM 
+  mst_import_field  
+    INNER JOIN mst_template_field ON tef_template_no = imf_template_no  
+WHERE 
+  imf_shiji_no = @imf_shiji_no 
+ORDER BY 
+    imf_column_no 
+
+@imf_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:20:41.5267] [DEBUG] 
+SELECT 
+   imf_column_no    , imf_header_name    , imf_template_no    , tef_field_name  
+FROM 
+  mst_import_field  
+    INNER JOIN mst_template_field ON tef_template_no = imf_template_no  
+WHERE 
+  imf_shiji_no = @imf_shiji_no 
+ORDER BY 
+    imf_column_no 
+
+@imf_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:20:41.5267] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:20:41.5267] [DEBUG] 
+SELECT 
+kpn_kenpin_datetime , kpn_kenpin_tanto_code
+  ,kpn_kenpin_datetime    , kpn_kenpin_tanto_code  
+FROM 
+  trn_kenpin  
+    LEFT JOIN trn_kenpin_add On kpn_shiji_no = kea_shiji_no and kpn_renban = kea_renban   
+WHERE 
+  kpn_shiji_no = @kpn_shiji_no 
+ AND kpn_kenpin_datetime is null 
+ORDER BY 
+    kpn_renban 
+
+@kpn_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:20:49.2544] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:20:51.9082] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 14  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:20:51.9082] [DEBUG] 
+SELECT 
+   imf_column_no    , imf_header_name    , imf_template_no    , tef_field_name  
+FROM 
+  mst_import_field  
+    INNER JOIN mst_template_field ON tef_template_no = imf_template_no  
+WHERE 
+  imf_shiji_no = @imf_shiji_no 
+ORDER BY 
+    imf_column_no 
+
+@imf_shiji_no = 14  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:20:51.9398] [DEBUG] 
+SELECT 
+   imf_column_no    , imf_header_name    , imf_template_no    , tef_field_name  
+FROM 
+  mst_import_field  
+    INNER JOIN mst_template_field ON tef_template_no = imf_template_no  
+WHERE 
+  imf_shiji_no = @imf_shiji_no 
+ORDER BY 
+    imf_column_no 
+
+@imf_shiji_no = 14  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:20:51.9398] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 14  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:20:51.9398] [DEBUG] 
+SELECT 
+kpn_read1_value , kpn_read1_code_type , kpn_read1_display , kpn_read2_value , kpn_read2_code_type , kpn_read2_display , kea_value01 , kea_value10 , kea_value20 , kpn_kenpin_datetime , kpn_kenpin_tanto_code
+  ,kpn_kenpin_datetime    , kpn_kenpin_tanto_code  
+FROM 
+  trn_kenpin  
+    LEFT JOIN trn_kenpin_add On kpn_shiji_no = kea_shiji_no and kpn_renban = kea_renban   
+WHERE 
+  kpn_shiji_no = @kpn_shiji_no 
+ AND kpn_kenpin_datetime is null 
+ORDER BY 
+    kpn_renban 
+
+@kpn_shiji_no = 14  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:20:58.6315] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:36:33.1548] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:36:33.1548] [DEBUG] 
+SELECT 
+   imf_column_no    , imf_header_name    , imf_template_no    , tef_field_name  
+FROM 
+  mst_import_field  
+    INNER JOIN mst_template_field ON tef_template_no = imf_template_no  
+WHERE 
+  imf_shiji_no = @imf_shiji_no 
+ORDER BY 
+    imf_column_no 
+
+@imf_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:36:33.2362] [DEBUG] 
+SELECT 
+   imf_column_no    , imf_header_name    , imf_template_no    , tef_field_name  
+FROM 
+  mst_import_field  
+    INNER JOIN mst_template_field ON tef_template_no = imf_template_no  
+WHERE 
+  imf_shiji_no = @imf_shiji_no 
+ORDER BY 
+    imf_column_no 
+
+@imf_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:36:33.2362] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:36:33.2502] [DEBUG] 
+SELECT 
+kea_value01 , kea_value02 , kea_value03 , kea_value04 , kea_value05 , kea_value06 , kea_value07 , kea_value08 , kea_value09 , kea_value10 , kpn_kenpin_datetime , kpn_kenpin_tanto_code
+  ,kpn_kenpin_datetime    , kpn_kenpin_tanto_code  
+FROM 
+  trn_kenpin  
+    LEFT JOIN trn_kenpin_add On kpn_shiji_no = kea_shiji_no and kpn_renban = kea_renban   
+WHERE 
+  kpn_shiji_no = @kpn_shiji_no 
+ AND kpn_kenpin_datetime is null 
+ORDER BY 
+    kpn_renban 
+
+@kpn_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:38:03.0905] [DEBUG] 
+SELECT 
+   imf_column_no    , imf_header_name    , imf_template_no    , tef_field_name  
+FROM 
+  mst_import_field  
+    INNER JOIN mst_template_field ON tef_template_no = imf_template_no  
+WHERE 
+  imf_shiji_no = @imf_shiji_no 
+ORDER BY 
+    imf_column_no 
+
+@imf_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:38:03.1315] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:38:03.1385] [DEBUG] 
+SELECT 
+kea_value02 , kea_value03 , kea_value04 , kea_value05 , kea_value06 , kea_value07 , kea_value08 , kea_value09 , kea_value10 , kpn_kenpin_datetime , kpn_kenpin_tanto_code
+  ,kpn_kenpin_datetime    , kpn_kenpin_tanto_code  
+FROM 
+  trn_kenpin  
+    LEFT JOIN trn_kenpin_add On kpn_shiji_no = kea_shiji_no and kpn_renban = kea_renban   
+WHERE 
+  kpn_shiji_no = @kpn_shiji_no 
+ AND kpn_kenpin_datetime is null 
+ORDER BY 
+    kpn_renban 
+
+@kpn_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:38:12.7804] [DEBUG] 
+SELECT 
+   imf_column_no    , imf_header_name    , imf_template_no    , tef_field_name  
+FROM 
+  mst_import_field  
+    INNER JOIN mst_template_field ON tef_template_no = imf_template_no  
+WHERE 
+  imf_shiji_no = @imf_shiji_no 
+ORDER BY 
+    imf_column_no 
+
+@imf_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:38:12.7974] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:38:12.7974] [DEBUG] 
+SELECT 
+kea_value02 , kea_value03 , kea_value04 , kea_value05 , kea_value06 , kea_value07 , kea_value08 , kea_value09 , kea_value10 , kpn_kenpin_datetime , kpn_kenpin_tanto_code
+  ,kpn_kenpin_datetime    , kpn_kenpin_tanto_code  
+FROM 
+  trn_kenpin  
+    LEFT JOIN trn_kenpin_add On kpn_shiji_no = kea_shiji_no and kpn_renban = kea_renban   
+WHERE 
+  kpn_shiji_no = @kpn_shiji_no 
+ORDER BY 
+    kpn_renban 
+
+@kpn_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:38:56.7342] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:39:26.6279] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:39:26.6279] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:40:05.6918] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:40:05.7008] [DEBUG] 
+ SELECT 
+   kpn_renban,kpn_read1_value ,kpn_read1_display  
+   ,kpn_read2_value ,kpn_read2_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka2   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka2_h  
+   ,kpn_read3_value ,kpn_read3_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka3   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka3_h  
+   ,kpn_kenpin_datetime 
+ FROM 
+    trn_kenpin  
+WHERE 
+  1 = 1 
+ AND    kpn_shiji_no= @kpn_shiji_no  AND    kpn_read1_value= @kpn_read1_value 
+ORDER BY 
+   case when kpn_kenpin_datetime is null then 0 else 1 end, kpn_renban 
+
+@kpn_shiji_no = 4  AnsiString
+@kpn_read1_value = '366076928184'  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:40:05.7008] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 = '366076928184'  AnsiString
+@kpr_value2 IS NULL  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '366076928184'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 1  AnsiString
+@kpr_message IS NULL  AnsiString
+@kpr_kenpin_date = '2026/4/13 15:40:05'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 15:40:05'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 15:40:05'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:40:58.8737] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:40:58.8737] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 = '366076928184'  AnsiString
+@kpr_value2 IS NULL  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '366076928184'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 9  AnsiString
+@kpr_message = '検品対象外です。'  AnsiString
+@kpr_kenpin_date = '2026/4/13 15:40:59'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 15:40:59'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 15:40:59'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:41:08.9047] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:41:12.2711] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:41:12.2711] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:41:13.5489] [DEBUG] 
+SELECT CURRENT_TIMESTAMP
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:41:13.5489] [DEBUG] 
+ SELECT 
+   kpn_renban,kpn_read1_value ,kpn_read1_display  
+   ,kpn_read2_value ,kpn_read2_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka2   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka2_h  
+   ,kpn_read3_value ,kpn_read3_display  
+   ,case when kpn_kenpin_datetime is null then '' else '◯' end kekka3   
+   ,case when kpn_kenpin_datetime is null then 0 else 1 end  kekka3_h  
+   ,kpn_kenpin_datetime 
+ FROM 
+    trn_kenpin  
+WHERE 
+  1 = 1 
+ AND    kpn_shiji_no= @kpn_shiji_no  AND    kpn_read1_value= @kpn_read1_value 
+ORDER BY 
+   case when kpn_kenpin_datetime is null then 0 else 1 end, kpn_renban 
+
+@kpn_shiji_no = 4  AnsiString
+@kpn_read1_value = '366076928184'  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:41:13.5489] [DEBUG] 
+ INSERT INTO trn_kenpin_rrk 
+ ( kpr_shiji_no, kpr_value1, kpr_value2, kpr_value3, kpr_kenpin_kb, kpr_read_value, kpr_read_code_type, kpr_result, kpr_message, kpr_kenpin_date, kpr_kenpin_serialno, kpr_kenpin_tanto_code , cre_datetime  , cre_prog_id  , upd_datetime  , upd_prog_id  , cre_user_id  , upd_user_id  ) 
+ VALUES 
+ ( @kpr_shiji_no, @kpr_value1, @kpr_value2, @kpr_value3, @kpr_kenpin_kb, @kpr_read_value, @kpr_read_code_type, @kpr_result, @kpr_message, @kpr_kenpin_date, @kpr_kenpin_serialno, @kpr_kenpin_tanto_code , @cre_datetime  , @cre_prog_id  , @upd_datetime  , @upd_prog_id  , @cre_user_id  , @upd_user_id  ) 
+
+@kpr_shiji_no = 4  AnsiString
+@kpr_value1 = '366076928184'  AnsiString
+@kpr_value2 IS NULL  AnsiString
+@kpr_value3 IS NULL  AnsiString
+@kpr_kenpin_kb = 1  AnsiString
+@kpr_read_value = '366076928184'  AnsiString
+@kpr_read_code_type IS NULL  AnsiString
+@kpr_result = 1  AnsiString
+@kpr_message IS NULL  AnsiString
+@kpr_kenpin_date = '2026/4/13 15:41:13'  AnsiString
+@kpr_kenpin_serialno IS NULL  AnsiString
+@kpr_kenpin_tanto_code IS NULL  AnsiString
+@cre_datetime = '2026/4/13 15:41:13'  AnsiString
+@cre_prog_id = 'CL'  AnsiString
+@upd_datetime = '2026/4/13 15:41:13'  AnsiString
+@upd_prog_id = 'CL'  AnsiString
+@cre_user_id IS NULL  AnsiString
+@upd_user_id IS NULL  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:44:50.1445] [DEBUG] 
+ SELECT 
+   jch_create_date  ,jch_juchu_no  ,jch_tokuisaki_nm  ,jch_shohin_nm  
+    ,headercount  ,kanryocount ,jch_shiji_no ,jch_file_type 
+ FROM 
+    v_juchu_list  
+WHERE 
+  1 = 1 
+ AND    jch_kanryo_kb = @jch_kanryo_kb 
+ORDER BY 
+    jch_shiji_no 
+
+@jch_kanryo_kb = 0  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:47:27.0398] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:47:27.0443] [DEBUG] 
+SELECT 
+   imf_column_no    , imf_header_name    , imf_template_no    , tef_field_name  
+FROM 
+  mst_import_field  
+    INNER JOIN mst_template_field ON tef_template_no = imf_template_no  
+WHERE 
+  imf_shiji_no = @imf_shiji_no 
+ORDER BY 
+    imf_column_no 
+
+@imf_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:47:27.0828] [DEBUG] 
+SELECT 
+   imf_column_no    , imf_header_name    , imf_template_no    , tef_field_name  
+FROM 
+  mst_import_field  
+    INNER JOIN mst_template_field ON tef_template_no = imf_template_no  
+WHERE 
+  imf_shiji_no = @imf_shiji_no 
+ORDER BY 
+    imf_column_no 
+
+@imf_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:47:27.0828] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:47:27.0938] [DEBUG] 
+SELECT 
+kea_value02 , kea_value03 , kea_value04 , kea_value05 , kea_value06 , kea_value07 , kea_value08 , kea_value09 , kea_value10 , kpn_kenpin_datetime , kpn_kenpin_tanto_code
+  ,kpn_kenpin_datetime    , kpn_kenpin_tanto_code  
+FROM 
+  trn_kenpin  
+    LEFT JOIN trn_kenpin_add On kpn_shiji_no = kea_shiji_no and kpn_renban = kea_renban   
+WHERE 
+  kpn_shiji_no = @kpn_shiji_no 
+ AND kpn_kenpin_datetime is null 
+ORDER BY 
+    kpn_renban 
+
+@kpn_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:49:15.9256] [DEBUG] 
+SELECT 
+   imf_column_no    , imf_header_name    , imf_template_no    , tef_field_name  
+FROM 
+  mst_import_field  
+    INNER JOIN mst_template_field ON tef_template_no = imf_template_no  
+WHERE 
+  imf_shiji_no = @imf_shiji_no 
+ORDER BY 
+    imf_column_no 
+
+@imf_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:49:15.9493] [DEBUG] 
+ SELECT * FROM v_juchu_list 
+ WHERE 1 = 1 
+      AND jch_shiji_no = @jch_shiji_no 
+
+@jch_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 
+[2026-04-13 15:49:15.9553] [DEBUG] 
+SELECT 
+kea_value02 , kea_value03 , kea_value04 , kea_value05 , kea_value06 , kea_value07 , kea_value08 , kea_value09 , kea_value10 , kpn_kenpin_datetime , kpn_kenpin_tanto_code
+  ,kpn_kenpin_datetime    , kpn_kenpin_tanto_code  
+FROM 
+  trn_kenpin  
+    LEFT JOIN trn_kenpin_add On kpn_shiji_no = kea_shiji_no and kpn_renban = kea_renban   
+WHERE 
+  kpn_shiji_no = @kpn_shiji_no 
+ AND kpn_kenpin_datetime is null 
+ORDER BY 
+    kpn_renban 
+
+@kpn_shiji_no = 4  AnsiString
+ - SmtLib.DataBaseObjects.Database.OutPutDebugSQLLog() 

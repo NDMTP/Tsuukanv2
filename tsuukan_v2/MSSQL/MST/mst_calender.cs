@@ -125,32 +125,57 @@ namespace tsuukan_v2.MSSQL.MST
 
             InsertCalendar(today, timePattern);
         }
+
         public static void makeNextMonthCalendar(DateTime nowDt)
         {
+            // 翌月の初日
             DateTime insDate = new DateTime(nowDt.Year, nowDt.Month, 1).AddMonths(1);
-            string firstDay = insDate.ToString("yyyy/MM/dd");
-            if(ExistsByDate(firstDay))
-            {
-                return;
-            }
+
+            // 翌々月の初日（翌月の最終日を判定するため）
             DateTime toDate = insDate.AddMonths(1);
-            string holidayPath = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "ini", "holiday.txt");
-            string[] holidays = File.ReadAllLines(holidayPath, Encoding.GetEncoding("Shift_JIS"));
-            while(insDate<toDate)
+
+            // 祝日ファイルの読み込み
+            string holidayPath = Path.Combine(
+                AppDomain.CurrentDomain.BaseDirectory,
+                "ini",
+                "holiday.txt"
+            );
+
+            string[] holidays = File.ReadAllLines(
+                holidayPath,
+                Encoding.GetEncoding("Shift_JIS")
+            );
+
+            // 翌月の日付を1日ずつ処理
+            while (insDate < toDate)
             {
                 string strInsDate = insDate.ToString("yyyy/MM/dd");
-                bool holidayFlg = holidays.Any( holiday => holiday.Trim() == strInsDate);
+
+                // すでに登録されている日付はスキップ
+                if (ExistsByDate(strInsDate))
+                {
+                    insDate = insDate.AddDays(1);
+                    continue;
+                }
+
+                // 祝日判定
+                bool holidayFlg = holidays.Any(
+                    holiday => holiday.Trim() == strInsDate
+                );
+
                 string timePattern;
-                if (holidayFlg || nowDt.DayOfWeek == DayOfWeek.Sunday)
+
+                // 曜日・祝日に応じてパターンを設定
+                if (holidayFlg || insDate.DayOfWeek == DayOfWeek.Sunday)
                 {
                     timePattern = "0";
                 }
-                else if (nowDt.DayOfWeek >= DayOfWeek.Monday &&
-                         nowDt.DayOfWeek <= DayOfWeek.Friday)
+                else if (insDate.DayOfWeek >= DayOfWeek.Monday &&
+                         insDate.DayOfWeek <= DayOfWeek.Friday)
                 {
                     timePattern = "1";
                 }
-                else if (nowDt.DayOfWeek == DayOfWeek.Saturday)
+                else if (insDate.DayOfWeek == DayOfWeek.Saturday)
                 {
                     timePattern = "2";
                 }
@@ -159,11 +184,13 @@ namespace tsuukan_v2.MSSQL.MST
                     timePattern = "9";
                 }
 
+                // カレンダーを登録
                 InsertCalendar(strInsDate, timePattern);
 
                 insDate = insDate.AddDays(1);
             }
         }
+
         /// <summary>
         /// 
         /// </summary>

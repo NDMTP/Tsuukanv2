@@ -1,0 +1,14 @@
+<?xml version="1.0"  encoding="shift_jis" ?>
+
+<SystemSettings>
+
+  <!--SQLServerの接続情報-->
+  <SQLServer>
+    <Host>172.16.101.11</Host>
+    <Port>1433</Port>
+    <Database>tsuukanSystem</Database>
+    <UserID>sa</UserID>
+    <Password>smt</Password>
+  </SQLServer>
+  
+</SystemSettings>

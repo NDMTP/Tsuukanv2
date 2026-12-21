@@ -1,0 +1,300 @@
+[2026-04-13 08:24:04.9060] [ INFO] Begin windows application. - HanyoKenpinSystem.Program.Main() 
+[2026-04-13 08:24:04.9656] [ INFO] MachineName SMT3207-07, UserName smt3207 - HanyoKenpinSystem.Program.Main() 
+[2026-04-13 08:24:08.6582] [ INFO] end windows application. - HanyoKenpinSystem.Program.Main() 
+[2026-04-13 08:24:21.8842] [ INFO] Begin windows application. - HanyoKenpinSystem.Program.Main() 
+[2026-04-13 08:24:21.9072] [ INFO] MachineName SMT3207-07, UserName smt3207 - HanyoKenpinSystem.Program.Main() 
+[2026-04-13 08:24:31.4905] [ INFO] end windows application. - HanyoKenpinSystem.Program.Main() 
+[2026-04-13 09:41:13.5549] [ INFO] Begin windows application. - HanyoKenpinSystem.Program.Main() 
+[2026-04-13 09:41:13.5689] [ INFO] MachineName SMT3207-07, UserName smt3207 - HanyoKenpinSystem.Program.Main() 
+[2026-04-13 09:41:14.2216] [ INFO] フォーム開く： - 受注一覧 - CtrlLib.MyForms.BaseForm.Form_Load() 
+[2026-04-13 09:41:17.7511] [ INFO] 「 F12:検索 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 09:41:40.9028] [ INFO] 「 F1新規 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 09:41:44.7516] [ INFO] 「 F6検品 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 09:41:44.9019] [ INFO] フォーム開く： - 検品処理 - CtrlLib.MyForms.BaseForm.Form_Load() 
+[2026-04-13 09:41:50.3269] [ INFO] 「 F10戻る 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 09:41:50.3269] [ INFO] フォーム開く： - 検品処理 - CtrlLib.MyForms.BaseForm.Form_FormClosed() 
+[2026-04-13 09:42:05.1919] [ INFO] 「 F6検品 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 09:42:05.3333] [ INFO] フォーム開く： - 検品処理 - CtrlLib.MyForms.BaseForm.Form_Load() 
+[2026-04-13 09:42:14.3221] [ INFO] 「 F10戻る 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 09:42:14.3221] [ INFO] フォーム開く： - 検品処理 - CtrlLib.MyForms.BaseForm.Form_FormClosed() 
+[2026-04-13 09:42:17.5837] [ INFO] 「 F6検品 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 09:42:17.7101] [ INFO] フォーム開く： - 検品処理 - CtrlLib.MyForms.BaseForm.Form_Load() 
+[2026-04-13 09:44:00.0726] [ INFO] 「 F10戻る 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 09:44:00.0726] [ INFO] フォーム開く： - 検品処理 - CtrlLib.MyForms.BaseForm.Form_FormClosed() 
+[2026-04-13 09:55:48.7694] [ INFO] 「 F6検品 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 09:55:48.9339] [ INFO] フォーム開く： - 検品処理 - CtrlLib.MyForms.BaseForm.Form_Load() 
+[2026-04-13 09:59:03.5234] [ERROR] System.NullReferenceException: オブジェクト参照がオブジェクト インスタンスに設定されていません。 - CtrlLib.ClsMsgBox.ShowMessage() System.NullReferenceException: オブジェクト参照がオブジェクト インスタンスに設定されていません。
+   場所 DBLib.MSSQL.dbBase`1.UPDATE_ValueNotNullOnly(List`1 lsNullUpd) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\MSSQL\dbBase.cs:行 328
+   場所 HanyoKenpinLib.Classes.clsKenpin.UpdateKenpin(GridColumn gc) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Classes\clsKenpin.cs:行 324
+   場所 HanyoKenpinLib.Classes.clsKenpin.Check_Nayose(String value) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Classes\clsKenpin.cs:行 165
+   場所 HanyoKenpinLib.Classes.clsKenpin.SetData(String value) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Classes\clsKenpin.cs:行 111
+   場所 HanyoKenpinLib.Forms.frmKenpin.SetData() 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Forms\04.検品処理\frmKenpin.cs:行 108
+   場所 HanyoKenpinLib.Forms.frmKenpin.stringBox1_EnterKeyDown(Object sender, KeyEventArgs e) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Forms\04.検品処理\frmKenpin.cs:行 128
+   場所 CtrlLib.MyControls.BaseTextBox.OnKeyDown(KeyEventArgs e) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\90.CtrlLib\99.MyControls\20.Control\Text\BaseTextBox.cs:行 527
+   場所 CtrlLib.MyControls.StringBox.OnKeyDown(KeyEventArgs e) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\90.CtrlLib\99.MyControls\20.Control\Text\StringBox.cs:行 208
+   場所 System.Windows.Forms.Control.ProcessKeyEventArgs(Message& m)
+   場所 System.Windows.Forms.Control.ProcessKeyMessage(Message& m)
+   場所 System.Windows.Forms.Control.WmKeyChar(Message& m)
+   場所 System.Windows.Forms.Control.WndProc(Message& m)
+   場所 System.Windows.Forms.TextBoxBase.WndProc(Message& m)
+   場所 System.Windows.Forms.TextBox.WndProc(Message& m)
+   場所 CtrlLib.MyControls.BaseTextBox.WndProc(Message& m) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\90.CtrlLib\99.MyControls\20.Control\Text\BaseTextBox.cs:行 697
+   場所 System.Windows.Forms.Control.ControlNativeWindow.OnMessage(Message& m)
+   場所 System.Windows.Forms.Control.ControlNativeWindow.WndProc(Message& m)
+   場所 System.Windows.Forms.NativeWindow.DebuggableCallback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+   場所 System.Windows.Forms.UnsafeNativeMethods.DispatchMessageW(MSG& msg)
+   場所 System.Windows.Forms.Application.ComponentManager.System.Windows.Forms.UnsafeNativeMethods.IMsoComponentManager.FPushMessageLoop(IntPtr dwComponentID, Int32 reason, Int32 pvLoopData)
+   場所 System.Windows.Forms.Application.ThreadContext.RunMessageLoopInner(Int32 reason, ApplicationContext context)
+   場所 System.Windows.Forms.Application.ThreadContext.RunMessageLoop(Int32 reason, ApplicationContext context)
+   場所 System.Windows.Forms.Application.RunDialog(Form form)
+   場所 System.Windows.Forms.Form.ShowDialog(IWin32Window owner)
+   場所 System.Windows.Forms.Form.ShowDialog()
+   場所 HanyoKenpinLib.Forms.frmJuchuList.ucFunction1_F6(EventArgsFunctionButtonClick e) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Forms\01.受注\frmJuchuList.cs:行 139
+[2026-04-13 09:59:03.6968] [ERROR] オブジェクト参照がオブジェクト インスタンスに設定されていません。 - CtrlLib.ClsMsgBox.Init() 
+[2026-04-13 09:59:12.0417] [ INFO] 「 F6検品 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 09:59:12.1568] [ INFO] フォーム開く： - 検品処理 - CtrlLib.MyForms.BaseForm.Form_Load() 
+[2026-04-13 10:00:39.5073] [ERROR] System.NullReferenceException: オブジェクト参照がオブジェクト インスタンスに設定されていません。 - CtrlLib.ClsMsgBox.ShowMessage() System.NullReferenceException: オブジェクト参照がオブジェクト インスタンスに設定されていません。
+   場所 DBLib.MSSQL.dbBase`1.UPDATE_ValueNotNullOnly(List`1 lsNullUpd) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\MSSQL\dbBase.cs:行 328
+   場所 HanyoKenpinLib.Classes.clsKenpin.UpdateKenpin(GridColumn gc) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Classes\clsKenpin.cs:行 324
+   場所 HanyoKenpinLib.Classes.clsKenpin.Check_Nayose(String value) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Classes\clsKenpin.cs:行 165
+   場所 HanyoKenpinLib.Classes.clsKenpin.SetData(String value) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Classes\clsKenpin.cs:行 111
+   場所 HanyoKenpinLib.Forms.frmKenpin.SetData() 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Forms\04.検品処理\frmKenpin.cs:行 108
+   場所 HanyoKenpinLib.Forms.frmKenpin.stringBox1_EnterKeyDown(Object sender, KeyEventArgs e) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Forms\04.検品処理\frmKenpin.cs:行 128
+   場所 CtrlLib.MyControls.BaseTextBox.OnKeyDown(KeyEventArgs e) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\90.CtrlLib\99.MyControls\20.Control\Text\BaseTextBox.cs:行 527
+   場所 CtrlLib.MyControls.StringBox.OnKeyDown(KeyEventArgs e) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\90.CtrlLib\99.MyControls\20.Control\Text\StringBox.cs:行 208
+   場所 System.Windows.Forms.Control.ProcessKeyEventArgs(Message& m)
+   場所 System.Windows.Forms.Control.ProcessKeyMessage(Message& m)
+   場所 System.Windows.Forms.Control.WmKeyChar(Message& m)
+   場所 System.Windows.Forms.Control.WndProc(Message& m)
+   場所 System.Windows.Forms.TextBoxBase.WndProc(Message& m)
+   場所 System.Windows.Forms.TextBox.WndProc(Message& m)
+   場所 CtrlLib.MyControls.BaseTextBox.WndProc(Message& m) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\90.CtrlLib\99.MyControls\20.Control\Text\BaseTextBox.cs:行 697
+   場所 System.Windows.Forms.Control.ControlNativeWindow.OnMessage(Message& m)
+   場所 System.Windows.Forms.Control.ControlNativeWindow.WndProc(Message& m)
+   場所 System.Windows.Forms.NativeWindow.DebuggableCallback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+   場所 System.Windows.Forms.UnsafeNativeMethods.DispatchMessageW(MSG& msg)
+   場所 System.Windows.Forms.Application.ComponentManager.System.Windows.Forms.UnsafeNativeMethods.IMsoComponentManager.FPushMessageLoop(IntPtr dwComponentID, Int32 reason, Int32 pvLoopData)
+   場所 System.Windows.Forms.Application.ThreadContext.RunMessageLoopInner(Int32 reason, ApplicationContext context)
+   場所 System.Windows.Forms.Application.ThreadContext.RunMessageLoop(Int32 reason, ApplicationContext context)
+   場所 System.Windows.Forms.Application.RunDialog(Form form)
+   場所 System.Windows.Forms.Form.ShowDialog(IWin32Window owner)
+   場所 System.Windows.Forms.Form.ShowDialog()
+   場所 HanyoKenpinLib.Forms.frmJuchuList.ucFunction1_F6(EventArgsFunctionButtonClick e) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Forms\01.受注\frmJuchuList.cs:行 139
+[2026-04-13 10:00:39.5073] [ERROR] オブジェクト参照がオブジェクト インスタンスに設定されていません。 - CtrlLib.ClsMsgBox.Init() 
+[2026-04-13 10:11:55.3245] [ INFO] 「 F6検品 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 10:11:55.4482] [ INFO] フォーム開く： - 検品処理 - CtrlLib.MyForms.BaseForm.Form_Load() 
+[2026-04-13 10:11:58.4911] [ INFO] 「 F10戻る 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 10:11:58.4911] [ INFO] フォーム開く： - 検品処理 - CtrlLib.MyForms.BaseForm.Form_FormClosed() 
+[2026-04-13 10:12:02.6614] [ INFO] 「 F6検品 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 10:12:02.7802] [ INFO] フォーム開く： - 検品処理 - CtrlLib.MyForms.BaseForm.Form_Load() 
+[2026-04-13 10:12:07.0913] [ INFO] 「 F10戻る 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 10:12:07.0913] [ INFO] フォーム開く： - 検品処理 - CtrlLib.MyForms.BaseForm.Form_FormClosed() 
+[2026-04-13 10:12:11.0744] [ INFO] 「 F6検品 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 10:12:11.1866] [ INFO] フォーム開く： - 検品処理 - CtrlLib.MyForms.BaseForm.Form_Load() 
+[2026-04-13 10:12:12.6905] [ INFO] 「 F10戻る 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 10:12:12.6905] [ INFO] フォーム開く： - 検品処理 - CtrlLib.MyForms.BaseForm.Form_FormClosed() 
+[2026-04-13 10:28:58.2210] [ INFO] 「 F6検品 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 10:28:58.3378] [ INFO] フォーム開く： - 検品処理 - CtrlLib.MyForms.BaseForm.Form_Load() 
+[2026-04-13 10:31:44.3148] [ERROR] System.NullReferenceException: オブジェクト参照がオブジェクト インスタンスに設定されていません。 - CtrlLib.ClsMsgBox.ShowMessage() System.NullReferenceException: オブジェクト参照がオブジェクト インスタンスに設定されていません。
+   場所 DBLib.MSSQL.dbBase`1.UPDATE_ValueNotNullOnly(List`1 lsNullUpd) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\MSSQL\dbBase.cs:行 328
+   場所 HanyoKenpinLib.Classes.clsKenpin.UpdateKenpin(GridColumn gc) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Classes\clsKenpin.cs:行 324
+   場所 HanyoKenpinLib.Classes.clsKenpin.Check_Nayose(String value) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Classes\clsKenpin.cs:行 165
+   場所 HanyoKenpinLib.Classes.clsKenpin.SetData(String value) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Classes\clsKenpin.cs:行 111
+   場所 HanyoKenpinLib.Forms.frmKenpin.SetData() 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Forms\04.検品処理\frmKenpin.cs:行 108
+   場所 HanyoKenpinLib.Forms.frmKenpin.stringBox1_EnterKeyDown(Object sender, KeyEventArgs e) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Forms\04.検品処理\frmKenpin.cs:行 128
+   場所 CtrlLib.MyControls.BaseTextBox.OnKeyDown(KeyEventArgs e) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\90.CtrlLib\99.MyControls\20.Control\Text\BaseTextBox.cs:行 527
+   場所 CtrlLib.MyControls.StringBox.OnKeyDown(KeyEventArgs e) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\90.CtrlLib\99.MyControls\20.Control\Text\StringBox.cs:行 208
+   場所 System.Windows.Forms.Control.ProcessKeyEventArgs(Message& m)
+   場所 System.Windows.Forms.Control.ProcessKeyMessage(Message& m)
+   場所 System.Windows.Forms.Control.WmKeyChar(Message& m)
+   場所 System.Windows.Forms.Control.WndProc(Message& m)
+   場所 System.Windows.Forms.TextBoxBase.WndProc(Message& m)
+   場所 System.Windows.Forms.TextBox.WndProc(Message& m)
+   場所 CtrlLib.MyControls.BaseTextBox.WndProc(Message& m) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\90.CtrlLib\99.MyControls\20.Control\Text\BaseTextBox.cs:行 697
+   場所 System.Windows.Forms.Control.ControlNativeWindow.OnMessage(Message& m)
+   場所 System.Windows.Forms.Control.ControlNativeWindow.WndProc(Message& m)
+   場所 System.Windows.Forms.NativeWindow.DebuggableCallback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+   場所 System.Windows.Forms.UnsafeNativeMethods.DispatchMessageW(MSG& msg)
+   場所 System.Windows.Forms.Application.ComponentManager.System.Windows.Forms.UnsafeNativeMethods.IMsoComponentManager.FPushMessageLoop(IntPtr dwComponentID, Int32 reason, Int32 pvLoopData)
+   場所 System.Windows.Forms.Application.ThreadContext.RunMessageLoopInner(Int32 reason, ApplicationContext context)
+   場所 System.Windows.Forms.Application.ThreadContext.RunMessageLoop(Int32 reason, ApplicationContext context)
+   場所 System.Windows.Forms.Application.RunDialog(Form form)
+   場所 System.Windows.Forms.Form.ShowDialog(IWin32Window owner)
+   場所 System.Windows.Forms.Form.ShowDialog()
+   場所 HanyoKenpinLib.Forms.frmJuchuList.ucFunction1_F6(EventArgsFunctionButtonClick e) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Forms\01.受注\frmJuchuList.cs:行 139
+[2026-04-13 10:31:44.3148] [ERROR] オブジェクト参照がオブジェクト インスタンスに設定されていません。 - CtrlLib.ClsMsgBox.Init() 
+[2026-04-13 10:31:48.2535] [ INFO] 「 F6検品 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 10:31:48.3640] [ INFO] フォーム開く： - 検品処理 - CtrlLib.MyForms.BaseForm.Form_Load() 
+[2026-04-13 10:32:06.3563] [ERROR] System.NullReferenceException: オブジェクト参照がオブジェクト インスタンスに設定されていません。 - CtrlLib.ClsMsgBox.ShowMessage() System.NullReferenceException: オブジェクト参照がオブジェクト インスタンスに設定されていません。
+   場所 DBLib.MSSQL.dbBase`1.UPDATE_ValueNotNullOnly(List`1 lsNullUpd) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\MSSQL\dbBase.cs:行 328
+   場所 HanyoKenpinLib.Classes.clsKenpin.UpdateKenpin(GridColumn gc) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Classes\clsKenpin.cs:行 324
+   場所 HanyoKenpinLib.Classes.clsKenpin.Check_Nayose(String value) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Classes\clsKenpin.cs:行 165
+   場所 HanyoKenpinLib.Classes.clsKenpin.SetData(String value) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Classes\clsKenpin.cs:行 111
+   場所 HanyoKenpinLib.Forms.frmKenpin.SetData() 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Forms\04.検品処理\frmKenpin.cs:行 108
+   場所 HanyoKenpinLib.Forms.frmKenpin.stringBox1_EnterKeyDown(Object sender, KeyEventArgs e) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Forms\04.検品処理\frmKenpin.cs:行 128
+   場所 CtrlLib.MyControls.BaseTextBox.OnKeyDown(KeyEventArgs e) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\90.CtrlLib\99.MyControls\20.Control\Text\BaseTextBox.cs:行 527
+   場所 CtrlLib.MyControls.StringBox.OnKeyDown(KeyEventArgs e) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\90.CtrlLib\99.MyControls\20.Control\Text\StringBox.cs:行 208
+   場所 System.Windows.Forms.Control.ProcessKeyEventArgs(Message& m)
+   場所 System.Windows.Forms.Control.ProcessKeyMessage(Message& m)
+   場所 System.Windows.Forms.Control.WmKeyChar(Message& m)
+   場所 System.Windows.Forms.Control.WndProc(Message& m)
+   場所 System.Windows.Forms.TextBoxBase.WndProc(Message& m)
+   場所 System.Windows.Forms.TextBox.WndProc(Message& m)
+   場所 CtrlLib.MyControls.BaseTextBox.WndProc(Message& m) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\90.CtrlLib\99.MyControls\20.Control\Text\BaseTextBox.cs:行 697
+   場所 System.Windows.Forms.Control.ControlNativeWindow.OnMessage(Message& m)
+   場所 System.Windows.Forms.Control.ControlNativeWindow.WndProc(Message& m)
+   場所 System.Windows.Forms.NativeWindow.DebuggableCallback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+   場所 System.Windows.Forms.UnsafeNativeMethods.DispatchMessageW(MSG& msg)
+   場所 System.Windows.Forms.Application.ComponentManager.System.Windows.Forms.UnsafeNativeMethods.IMsoComponentManager.FPushMessageLoop(IntPtr dwComponentID, Int32 reason, Int32 pvLoopData)
+   場所 System.Windows.Forms.Application.ThreadContext.RunMessageLoopInner(Int32 reason, ApplicationContext context)
+   場所 System.Windows.Forms.Application.ThreadContext.RunMessageLoop(Int32 reason, ApplicationContext context)
+   場所 System.Windows.Forms.Application.RunDialog(Form form)
+   場所 System.Windows.Forms.Form.ShowDialog(IWin32Window owner)
+   場所 System.Windows.Forms.Form.ShowDialog()
+   場所 HanyoKenpinLib.Forms.frmJuchuList.ucFunction1_F6(EventArgsFunctionButtonClick e) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Forms\01.受注\frmJuchuList.cs:行 139
+[2026-04-13 10:32:06.3573] [ERROR] オブジェクト参照がオブジェクト インスタンスに設定されていません。 - CtrlLib.ClsMsgBox.Init() 
+[2026-04-13 10:32:49.2657] [ INFO] 「 F6検品 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 10:32:49.3946] [ INFO] フォーム開く： - 検品処理 - CtrlLib.MyForms.BaseForm.Form_Load() 
+[2026-04-13 10:35:32.6523] [ERROR] System.NullReferenceException: オブジェクト参照がオブジェクト インスタンスに設定されていません。 - CtrlLib.ClsMsgBox.ShowMessage() System.NullReferenceException: オブジェクト参照がオブジェクト インスタンスに設定されていません。
+   場所 DBLib.MSSQL.dbBase`1.UPDATE_ValueNotNullOnly(List`1 lsNullUpd) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\MSSQL\dbBase.cs:行 328
+   場所 HanyoKenpinLib.Classes.clsKenpin.UpdateKenpin(GridColumn gc) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Classes\clsKenpin.cs:行 324
+   場所 HanyoKenpinLib.Classes.clsKenpin.Check_Nayose(String value) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Classes\clsKenpin.cs:行 165
+   場所 HanyoKenpinLib.Classes.clsKenpin.SetData(String value) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Classes\clsKenpin.cs:行 111
+   場所 HanyoKenpinLib.Forms.frmKenpin.SetData() 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Forms\04.検品処理\frmKenpin.cs:行 108
+   場所 HanyoKenpinLib.Forms.frmKenpin.stringBox1_EnterKeyDown(Object sender, KeyEventArgs e) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Forms\04.検品処理\frmKenpin.cs:行 128
+   場所 CtrlLib.MyControls.BaseTextBox.OnKeyDown(KeyEventArgs e) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\90.CtrlLib\99.MyControls\20.Control\Text\BaseTextBox.cs:行 527
+   場所 CtrlLib.MyControls.StringBox.OnKeyDown(KeyEventArgs e) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\90.CtrlLib\99.MyControls\20.Control\Text\StringBox.cs:行 208
+   場所 System.Windows.Forms.Control.ProcessKeyEventArgs(Message& m)
+   場所 System.Windows.Forms.Control.ProcessKeyMessage(Message& m)
+   場所 System.Windows.Forms.Control.WmKeyChar(Message& m)
+   場所 System.Windows.Forms.Control.WndProc(Message& m)
+   場所 System.Windows.Forms.TextBoxBase.WndProc(Message& m)
+   場所 System.Windows.Forms.TextBox.WndProc(Message& m)
+   場所 CtrlLib.MyControls.BaseTextBox.WndProc(Message& m) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\90.CtrlLib\99.MyControls\20.Control\Text\BaseTextBox.cs:行 697
+   場所 System.Windows.Forms.Control.ControlNativeWindow.OnMessage(Message& m)
+   場所 System.Windows.Forms.Control.ControlNativeWindow.WndProc(Message& m)
+   場所 System.Windows.Forms.NativeWindow.DebuggableCallback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+   場所 System.Windows.Forms.UnsafeNativeMethods.DispatchMessageW(MSG& msg)
+   場所 System.Windows.Forms.Application.ComponentManager.System.Windows.Forms.UnsafeNativeMethods.IMsoComponentManager.FPushMessageLoop(IntPtr dwComponentID, Int32 reason, Int32 pvLoopData)
+   場所 System.Windows.Forms.Application.ThreadContext.RunMessageLoopInner(Int32 reason, ApplicationContext context)
+   場所 System.Windows.Forms.Application.ThreadContext.RunMessageLoop(Int32 reason, ApplicationContext context)
+   場所 System.Windows.Forms.Application.RunDialog(Form form)
+   場所 System.Windows.Forms.Form.ShowDialog(IWin32Window owner)
+   場所 System.Windows.Forms.Form.ShowDialog()
+   場所 HanyoKenpinLib.Forms.frmJuchuList.ucFunction1_F6(EventArgsFunctionButtonClick e) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Forms\01.受注\frmJuchuList.cs:行 139
+[2026-04-13 10:35:32.6523] [ERROR] オブジェクト参照がオブジェクト インスタンスに設定されていません。 - CtrlLib.ClsMsgBox.Init() 
+[2026-04-13 10:35:34.7418] [ INFO] 「 F10戻る 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 10:35:34.7418] [ INFO] フォーム開く： - 受注一覧 - CtrlLib.MyForms.BaseForm.Form_FormClosed() 
+[2026-04-13 10:35:34.7888] [ INFO] end windows application. - HanyoKenpinSystem.Program.Main() 
+[2026-04-13 10:36:23.7052] [ INFO] Begin windows application. - HanyoKenpinSystem.Program.Main() 
+[2026-04-13 10:36:23.7442] [ INFO] MachineName SMT3207-07, UserName smt3207 - HanyoKenpinSystem.Program.Main() 
+[2026-04-13 10:36:24.3769] [ INFO] フォーム開く： - 受注一覧 - CtrlLib.MyForms.BaseForm.Form_Load() 
+[2026-04-13 10:36:40.2944] [ INFO] 「 F12:検索 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 10:44:24.3030] [ INFO] 「 F6検品 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 10:44:25.1610] [ INFO] フォーム開く： - 検品処理 - CtrlLib.MyForms.BaseForm.Form_Load() 
+[2026-04-13 10:48:38.4362] [ERROR] System.Data.SqlClient.SqlException: ',' 付近に不適切な構文があります。 - CtrlLib.ClsMsgBox.ShowMessage() System.Data.SqlClient.SqlException (0x80131904): ',' 付近に不適切な構文があります。
+   場所 SmtLib.DataBaseObjects.SQLServer.ExecuteNonQuery(String query, SqlParameter[] params) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\99.SmtLib\00.DataBaseObjects\SQLServer.cs:行 243
+   場所 SmtLib.DataBaseObjects.SQLServer.ExecuteNonQuery(StringBuilder query, List`1 params) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\99.SmtLib\00.DataBaseObjects\SQLServer.cs:行 262
+   場所 DBLib.MSSQL.dbBase`1.UPDATE_ValueNotNullOnly(List`1 lsNullUpd) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\MSSQL\dbBase.cs:行 364
+   場所 HanyoKenpinLib.Classes.clsKenpin.UpdateKenpin(GridColumn gc) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Classes\clsKenpin.cs:行 324
+   場所 HanyoKenpinLib.Classes.clsKenpin.Check_Nayose(String value) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Classes\clsKenpin.cs:行 165
+   場所 HanyoKenpinLib.Classes.clsKenpin.SetData(String value) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Classes\clsKenpin.cs:行 111
+   場所 HanyoKenpinLib.Forms.frmKenpin.SetData() 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Forms\04.検品処理\frmKenpin.cs:行 108
+   場所 HanyoKenpinLib.Forms.frmKenpin.stringBox1_EnterKeyDown(Object sender, KeyEventArgs e) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Forms\04.検品処理\frmKenpin.cs:行 128
+   場所 CtrlLib.MyControls.BaseTextBox.OnKeyDown(KeyEventArgs e) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\90.CtrlLib\99.MyControls\20.Control\Text\BaseTextBox.cs:行 527
+   場所 CtrlLib.MyControls.StringBox.OnKeyDown(KeyEventArgs e) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\90.CtrlLib\99.MyControls\20.Control\Text\StringBox.cs:行 208
+   場所 System.Windows.Forms.Control.ProcessKeyEventArgs(Message& m)
+   場所 System.Windows.Forms.Control.ProcessKeyMessage(Message& m)
+   場所 System.Windows.Forms.Control.WmKeyChar(Message& m)
+   場所 System.Windows.Forms.Control.WndProc(Message& m)
+   場所 System.Windows.Forms.TextBoxBase.WndProc(Message& m)
+   場所 System.Windows.Forms.TextBox.WndProc(Message& m)
+   場所 CtrlLib.MyControls.BaseTextBox.WndProc(Message& m) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\90.CtrlLib\99.MyControls\20.Control\Text\BaseTextBox.cs:行 697
+   場所 System.Windows.Forms.Control.ControlNativeWindow.OnMessage(Message& m)
+   場所 System.Windows.Forms.Control.ControlNativeWindow.WndProc(Message& m)
+   場所 System.Windows.Forms.NativeWindow.DebuggableCallback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+   場所 System.Windows.Forms.UnsafeNativeMethods.DispatchMessageW(MSG& msg)
+   場所 System.Windows.Forms.Application.ComponentManager.System.Windows.Forms.UnsafeNativeMethods.IMsoComponentManager.FPushMessageLoop(IntPtr dwComponentID, Int32 reason, Int32 pvLoopData)
+   場所 System.Windows.Forms.Application.ThreadContext.RunMessageLoopInner(Int32 reason, ApplicationContext context)
+   場所 System.Windows.Forms.Application.ThreadContext.RunMessageLoop(Int32 reason, ApplicationContext context)
+   場所 System.Windows.Forms.Application.RunDialog(Form form)
+   場所 System.Windows.Forms.Form.ShowDialog(IWin32Window owner)
+   場所 System.Windows.Forms.Form.ShowDialog()
+   場所 HanyoKenpinLib.Forms.frmJuchuList.ucFunction1_F6(EventArgsFunctionButtonClick e) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Forms\01.受注\frmJuchuList.cs:行 155
+ClientConnectionId:97f57a00-edcc-4f1b-a280-b3cb46aac79b
+Error Number: 102、State: 1、Class: 15
+[2026-04-13 10:48:38.5053] [ERROR] ',' 付近に不適切な構文があります。 - CtrlLib.ClsMsgBox.Init() 
+[2026-04-13 10:49:03.5316] [ INFO] 「 F6検品 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 10:49:03.6624] [ INFO] フォーム開く： - 検品処理 - CtrlLib.MyForms.BaseForm.Form_Load() 
+[2026-04-13 10:49:15.6802] [ERROR] System.Data.SqlClient.SqlException: ',' 付近に不適切な構文があります。 - CtrlLib.ClsMsgBox.ShowMessage() System.Data.SqlClient.SqlException (0x80131904): ',' 付近に不適切な構文があります。
+   場所 SmtLib.DataBaseObjects.SQLServer.ExecuteNonQuery(String query, SqlParameter[] params) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\99.SmtLib\00.DataBaseObjects\SQLServer.cs:行 243
+   場所 SmtLib.DataBaseObjects.SQLServer.ExecuteNonQuery(StringBuilder query, List`1 params) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\99.SmtLib\00.DataBaseObjects\SQLServer.cs:行 262
+   場所 DBLib.MSSQL.dbBase`1.UPDATE_ValueNotNullOnly(List`1 lsNullUpd) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\MSSQL\dbBase.cs:行 364
+   場所 HanyoKenpinLib.Classes.clsKenpin.UpdateKenpin(GridColumn gc) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Classes\clsKenpin.cs:行 324
+   場所 HanyoKenpinLib.Classes.clsKenpin.Check_Nayose(String value) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Classes\clsKenpin.cs:行 165
+   場所 HanyoKenpinLib.Classes.clsKenpin.SetData(String value) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Classes\clsKenpin.cs:行 111
+   場所 HanyoKenpinLib.Forms.frmKenpin.SetData() 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Forms\04.検品処理\frmKenpin.cs:行 108
+   場所 HanyoKenpinLib.Forms.frmKenpin.stringBox1_EnterKeyDown(Object sender, KeyEventArgs e) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Forms\04.検品処理\frmKenpin.cs:行 128
+   場所 CtrlLib.MyControls.BaseTextBox.OnKeyDown(KeyEventArgs e) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\90.CtrlLib\99.MyControls\20.Control\Text\BaseTextBox.cs:行 527
+   場所 CtrlLib.MyControls.StringBox.OnKeyDown(KeyEventArgs e) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\90.CtrlLib\99.MyControls\20.Control\Text\StringBox.cs:行 208
+   場所 System.Windows.Forms.Control.ProcessKeyEventArgs(Message& m)
+   場所 System.Windows.Forms.Control.ProcessKeyMessage(Message& m)
+   場所 System.Windows.Forms.Control.WmKeyChar(Message& m)
+   場所 System.Windows.Forms.Control.WndProc(Message& m)
+   場所 System.Windows.Forms.TextBoxBase.WndProc(Message& m)
+   場所 System.Windows.Forms.TextBox.WndProc(Message& m)
+   場所 CtrlLib.MyControls.BaseTextBox.WndProc(Message& m) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\90.CtrlLib\99.MyControls\20.Control\Text\BaseTextBox.cs:行 697
+   場所 System.Windows.Forms.Control.ControlNativeWindow.OnMessage(Message& m)
+   場所 System.Windows.Forms.Control.ControlNativeWindow.WndProc(Message& m)
+   場所 System.Windows.Forms.NativeWindow.DebuggableCallback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+   場所 System.Windows.Forms.UnsafeNativeMethods.DispatchMessageW(MSG& msg)
+   場所 System.Windows.Forms.Application.ComponentManager.System.Windows.Forms.UnsafeNativeMethods.IMsoComponentManager.FPushMessageLoop(IntPtr dwComponentID, Int32 reason, Int32 pvLoopData)
+   場所 System.Windows.Forms.Application.ThreadContext.RunMessageLoopInner(Int32 reason, ApplicationContext context)
+   場所 System.Windows.Forms.Application.ThreadContext.RunMessageLoop(Int32 reason, ApplicationContext context)
+   場所 System.Windows.Forms.Application.RunDialog(Form form)
+   場所 System.Windows.Forms.Form.ShowDialog(IWin32Window owner)
+   場所 System.Windows.Forms.Form.ShowDialog()
+   場所 HanyoKenpinLib.Forms.frmJuchuList.ucFunction1_F6(EventArgsFunctionButtonClick e) 場所 D:\ProgramDev\svn\埼玉CSC\汎用版\PC\50.HanyoKenpinLib\Forms\01.受注\frmJuchuList.cs:行 155
+ClientConnectionId:97f57a00-edcc-4f1b-a280-b3cb46aac79b
+Error Number: 102、State: 1、Class: 15
+[2026-04-13 10:49:15.6802] [ERROR] ',' 付近に不適切な構文があります。 - CtrlLib.ClsMsgBox.Init() 
+[2026-04-13 11:20:25.1176] [ INFO] Begin windows application. - HanyoKenpinSystem.Program.Main() 
+[2026-04-13 11:20:25.1316] [ INFO] MachineName SMT3207-07, UserName smt3207 - HanyoKenpinSystem.Program.Main() 
+[2026-04-13 11:20:25.6764] [ INFO] フォーム開く： - 受注一覧 - CtrlLib.MyForms.BaseForm.Form_Load() 
+[2026-04-13 11:20:27.9311] [ INFO] 「 F12:検索 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 11:20:31.1732] [ INFO] 「 F6検品 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 11:20:31.3288] [ INFO] フォーム開く： - 検品処理 - CtrlLib.MyForms.BaseForm.Form_Load() 
+[2026-04-13 15:19:57.9289] [ INFO] 「 F10戻る 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 15:19:57.9674] [ INFO] フォーム開く： - 検品処理 - CtrlLib.MyForms.BaseForm.Form_FormClosed() 
+[2026-04-13 15:19:58.8619] [ INFO] 「 F10戻る 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 15:19:58.8619] [ INFO] フォーム開く： - 受注一覧 - CtrlLib.MyForms.BaseForm.Form_FormClosed() 
+[2026-04-13 15:19:58.9209] [ INFO] end windows application. - HanyoKenpinSystem.Program.Main() 
+[2026-04-13 15:20:18.3062] [ INFO] Begin windows application. - HanyoKenpinSystem.Program.Main() 
+[2026-04-13 15:20:18.3334] [ INFO] MachineName SMT3207-07, UserName smt3207 - HanyoKenpinSystem.Program.Main() 
+[2026-04-13 15:20:20.3154] [ INFO] フォーム開く： - 受注一覧 - CtrlLib.MyForms.BaseForm.Form_Load() 
+[2026-04-13 15:20:29.2064] [ INFO] 「 F12:検索 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 15:20:41.3188] [ INFO] 「 F8状況照会 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 15:20:41.4972] [ INFO] フォーム開く： - 検品状況照会 - CtrlLib.MyForms.BaseForm.Form_Load() 
+[2026-04-13 15:20:49.1509] [ INFO] 「 F10戻る 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 15:20:49.1509] [ INFO] フォーム開く： - 検品状況照会 - CtrlLib.MyForms.BaseForm.Form_FormClosed() 
+[2026-04-13 15:20:51.7585] [ INFO] 「 F8状況照会 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 15:20:51.9082] [ INFO] フォーム開く： - 検品状況照会 - CtrlLib.MyForms.BaseForm.Form_Load() 
+[2026-04-13 15:20:58.5347] [ INFO] 「 F10戻る 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 15:20:58.5347] [ INFO] フォーム開く： - 検品状況照会 - CtrlLib.MyForms.BaseForm.Form_FormClosed() 
+[2026-04-13 15:36:33.0165] [ INFO] 「 F8状況照会 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 15:36:33.1505] [ INFO] フォーム開く： - 検品状況照会 - CtrlLib.MyForms.BaseForm.Form_Load() 
+[2026-04-13 15:38:02.9274] [ INFO] 「 F12:検索 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 15:38:12.6648] [ INFO] 「 F12:検索 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 15:38:56.6392] [ INFO] 「 F10戻る 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 15:38:56.6392] [ INFO] フォーム開く： - 検品状況照会 - CtrlLib.MyForms.BaseForm.Form_FormClosed() 
+[2026-04-13 15:39:26.4787] [ INFO] 「 F6検品 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 15:39:26.6279] [ INFO] フォーム開く： - 検品処理 - CtrlLib.MyForms.BaseForm.Form_Load() 
+[2026-04-13 15:41:08.7911] [ INFO] 「 F10戻る 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 15:41:08.7911] [ INFO] フォーム開く： - 検品処理 - CtrlLib.MyForms.BaseForm.Form_FormClosed() 
+[2026-04-13 15:41:12.1437] [ INFO] 「 F6検品 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 15:41:12.2711] [ INFO] フォーム開く： - 検品処理 - CtrlLib.MyForms.BaseForm.Form_Load() 
+[2026-04-13 15:44:50.0000] [ INFO] 「 F10戻る 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 15:44:50.0000] [ INFO] フォーム開く： - 検品処理 - CtrlLib.MyForms.BaseForm.Form_FormClosed() 
+[2026-04-13 15:47:26.9223] [ INFO] 「 F8状況照会 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
+[2026-04-13 15:47:27.0398] [ INFO] フォーム開く： - 検品状況照会 - CtrlLib.MyForms.BaseForm.Form_Load() 
+[2026-04-13 15:49:08.1690] [ INFO] 「 F1出力 」 ボタンを押下 - CtrlLib.ucFunction.FunctionButton_Click() 
