@@ -61,11 +61,11 @@
     <Compile Include="Controls\RoundedLabel.cs">
       <SubType>Component</SubType>
     </Compile>
-    <Compile Include="Form\frmBase.cs">
+    <Compile Include="Form\frmCalendar.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Form\frmBase.Designer.cs">
-      <DependentUpon>frmBase.cs</DependentUpon>
+    <Compile Include="Form\frmCalendar.Designer.cs">
+      <DependentUpon>frmCalendar.cs</DependentUpon>
     </Compile>
     <Compile Include="Form\frmdairinin.cs">
       <SubType>Form</SubType>
@@ -85,6 +85,12 @@
     <Compile Include="Form\MainForm.Designer.cs">
       <DependentUpon>MainForm.cs</DependentUpon>
     </Compile>
+    <Compile Include="Form\MainTanto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\MainTanto.Designer.cs">
+      <DependentUpon>MainTanto.cs</DependentUpon>
+    </Compile>
     <Compile Include="kernel32.cs" />
     <Compile Include="MSSQL\DAT\dat_jisseki.cs" />
     <Compile Include="MSSQL\DAT\dat_saisun_shukei.cs" />
@@ -99,8 +105,8 @@
     <Content Include="ini\holiday.txt">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
-    <EmbeddedResource Include="Form\frmBase.resx">
-      <DependentUpon>frmBase.cs</DependentUpon>
+    <EmbeddedResource Include="Form\frmCalendar.resx">
+      <DependentUpon>frmCalendar.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Form\frmdairinin.resx">
       <DependentUpon>frmdairinin.cs</DependentUpon>
@@ -110,6 +116,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Form\MainForm.resx">
       <DependentUpon>MainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\MainTanto.resx">
+      <DependentUpon>MainTanto.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>

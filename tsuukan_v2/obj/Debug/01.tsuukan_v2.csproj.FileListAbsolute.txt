@@ -57,6 +57,7 @@ D:\docs\Git_Tsuukan\tsuukan_v2\tsuukan_v2\obj\Debug\01.tsuukan_v2.csproj.CoreCom
 D:\docs\Git_Tsuukan\tsuukan_v2\tsuukan_v2\obj\Debug\01.tsuukan_v2.csproj.CopyComplete
 D:\docs\Git_Tsuukan\tsuukan_v2\tsuukan_v2\obj\Debug\tsuukan_v2.exe
 D:\docs\Git_Tsuukan\tsuukan_v2\tsuukan_v2\obj\Debug\tsuukan_v2.pdb
-D:\docs\Git_Tsuukan\tsuukan_v2\tsuukan_v2\obj\Debug\tsuukan_v2.Form.frmBase.resources
 D:\docs\Git_Tsuukan\tsuukan_v2\tsuukan_v2\obj\Debug\tsuukan_v2.Form.frmdairinin.resources
 D:\docs\Git_Tsuukan\tsuukan_v2\tsuukan_v2\obj\Debug\tsuukan_v2.Form.frmtanto.resources
+D:\docs\Git_Tsuukan\tsuukan_v2\tsuukan_v2\obj\Debug\tsuukan_v2.Form.frmCalendar.resources
+D:\docs\Git_Tsuukan\tsuukan_v2\tsuukan_v2\obj\Debug\tsuukan_v2.Form.MainTanto.resources

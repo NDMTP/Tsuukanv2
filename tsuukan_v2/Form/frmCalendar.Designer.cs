@@ -1,7 +1,7 @@
 ﻿
 namespace tsuukan_v2.Form
 {
-    partial class frmBase
+    partial class frmCalendar
     {
         /// <summary>
         /// Required designer variable.
@@ -99,6 +99,7 @@ namespace tsuukan_v2.Form
             this.labelBox54 = new CtrlLib.MyControls.LabelBox();
             this.panel7 = new System.Windows.Forms.Panel();
             this.baseButton1 = new CtrlLib.MyControls.BaseButton();
+            this.label2 = new CtrlLib.MyControls.Label();
             this.pnHeader.SuspendLayout();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
@@ -215,7 +216,7 @@ namespace tsuukan_v2.Form
             this.labelBox52.Name = "labelBox52";
             this.labelBox52.Size = new System.Drawing.Size(120, 38);
             this.labelBox52.TabIndex = 3;
-            this.labelBox52.Text = "土日祝";
+            this.labelBox52.Text = "土曜日";
             this.labelBox52.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // labelBox51
@@ -371,7 +372,7 @@ namespace tsuukan_v2.Form
             this.lb_50.BackColor = System.Drawing.Color.White;
             this.lb_50.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lb_50.Font = new System.Drawing.Font("MS Gothic", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
-            this.lb_50.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(149)))), ((int)(((byte)(46)))), ((int)(((byte)(47)))));
+            this.lb_50.ForeColor = System.Drawing.SystemColors.ControlText;
             this.lb_50.Location = new System.Drawing.Point(1, 352);
             this.lb_50.Name = "lb_50";
             this.lb_50.Size = new System.Drawing.Size(72, 63);
@@ -457,7 +458,7 @@ namespace tsuukan_v2.Form
             this.lb_40.BackColor = System.Drawing.Color.White;
             this.lb_40.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lb_40.Font = new System.Drawing.Font("MS Gothic", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
-            this.lb_40.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(149)))), ((int)(((byte)(46)))), ((int)(((byte)(47)))));
+            this.lb_40.ForeColor = System.Drawing.SystemColors.ControlText;
             this.lb_40.Location = new System.Drawing.Point(1, 289);
             this.lb_40.Name = "lb_40";
             this.lb_40.Size = new System.Drawing.Size(72, 63);
@@ -543,7 +544,7 @@ namespace tsuukan_v2.Form
             this.lb_30.BackColor = System.Drawing.Color.White;
             this.lb_30.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lb_30.Font = new System.Drawing.Font("MS Gothic", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
-            this.lb_30.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(149)))), ((int)(((byte)(46)))), ((int)(((byte)(47)))));
+            this.lb_30.ForeColor = System.Drawing.SystemColors.ControlText;
             this.lb_30.Location = new System.Drawing.Point(1, 226);
             this.lb_30.Name = "lb_30";
             this.lb_30.Size = new System.Drawing.Size(72, 63);
@@ -629,7 +630,7 @@ namespace tsuukan_v2.Form
             this.lb_20.BackColor = System.Drawing.Color.White;
             this.lb_20.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lb_20.Font = new System.Drawing.Font("MS Gothic", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
-            this.lb_20.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(149)))), ((int)(((byte)(46)))), ((int)(((byte)(47)))));
+            this.lb_20.ForeColor = System.Drawing.SystemColors.ControlText;
             this.lb_20.Location = new System.Drawing.Point(1, 163);
             this.lb_20.Name = "lb_20";
             this.lb_20.Size = new System.Drawing.Size(72, 63);
@@ -715,7 +716,7 @@ namespace tsuukan_v2.Form
             this.lb_10.BackColor = System.Drawing.Color.White;
             this.lb_10.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lb_10.Font = new System.Drawing.Font("MS Gothic", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
-            this.lb_10.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(149)))), ((int)(((byte)(46)))), ((int)(((byte)(47)))));
+            this.lb_10.ForeColor = System.Drawing.SystemColors.ControlText;
             this.lb_10.Location = new System.Drawing.Point(1, 100);
             this.lb_10.Name = "lb_10";
             this.lb_10.Size = new System.Drawing.Size(72, 63);
@@ -930,6 +931,7 @@ namespace tsuukan_v2.Form
             this.richTextBox2.Size = new System.Drawing.Size(209, 392);
             this.richTextBox2.TabIndex = 7;
             this.richTextBox2.Text = "";
+            this.richTextBox2.TextChanged += new System.EventHandler(this.richTextBox2_TextChanged);
             // 
             // labelBox53
             // 
@@ -961,6 +963,7 @@ namespace tsuukan_v2.Form
             this.richTextBox1.Size = new System.Drawing.Size(217, 392);
             this.richTextBox1.TabIndex = 6;
             this.richTextBox1.Text = "";
+            this.richTextBox1.TextChanged += new System.EventHandler(this.richTextBox1_TextChanged);
             // 
             // labelBox54
             // 
@@ -972,12 +975,13 @@ namespace tsuukan_v2.Form
             this.labelBox54.Name = "labelBox54";
             this.labelBox54.Size = new System.Drawing.Size(209, 40);
             this.labelBox54.TabIndex = 5;
-            this.labelBox54.Text = "土日祝";
+            this.labelBox54.Text = "土曜日";
             this.labelBox54.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // panel7
             // 
             this.panel7.BackColor = System.Drawing.Color.White;
+            this.panel7.Controls.Add(this.label2);
             this.panel7.Controls.Add(this.baseButton1);
             this.panel7.Location = new System.Drawing.Point(556, 527);
             this.panel7.Name = "panel7";
@@ -996,8 +1000,19 @@ namespace tsuukan_v2.Form
             this.baseButton1.TabIndex = 0;
             this.baseButton1.Text = "保存";
             this.baseButton1.UseVisualStyleBackColor = false;
+            this.baseButton1.Click += new System.EventHandler(this.btnSave_Click);
             // 
-            // frmBase
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.BackColor = System.Drawing.Color.White;
+            this.label2.Location = new System.Drawing.Point(13, 13);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(280, 13);
+            this.label2.TabIndex = 1;
+            this.label2.Text = "*形式：yyyy/mm/dd（備考があれば括弧内）";
+            // 
+            // frmCalendar
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -1008,8 +1023,8 @@ namespace tsuukan_v2.Form
             this.Controls.Add(this.panel4);
             this.Controls.Add(this.panel2);
             this.Controls.Add(this.panel1);
-            this.Name = "frmBase";
-            this.Text = "frmBase";
+            this.Name = "frmCalendar";
+            this.Text = "frmCalender";
             this.Load += new System.EventHandler(this.frmBase_Load);
             this.Controls.SetChildIndex(this.panel1, 0);
             this.Controls.SetChildIndex(this.panel2, 0);
@@ -1028,6 +1043,7 @@ namespace tsuukan_v2.Form
             this.panel6.ResumeLayout(false);
             this.panel5.ResumeLayout(false);
             this.panel7.ResumeLayout(false);
+            this.panel7.PerformLayout();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -1105,5 +1121,6 @@ namespace tsuukan_v2.Form
         private CtrlLib.MyControls.LabelBox labelBox54;
         private System.Windows.Forms.Panel panel7;
         private CtrlLib.MyControls.BaseButton baseButton1;
+        private CtrlLib.MyControls.Label label2;
     }
 }

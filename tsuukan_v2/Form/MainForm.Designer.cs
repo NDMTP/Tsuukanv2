@@ -45,12 +45,12 @@
             this.label3 = new CtrlLib.MyControls.Label();
             this.label1 = new CtrlLib.MyControls.Label();
             this.lbl_check1 = new CtrlLib.MyControls.Label();
-            this.pnl_todayTanto = new System.Windows.Forms.TableLayoutPanel();
-            this.lbl_tanto = new CtrlLib.MyControls.Label();
-            this.label = new CtrlLib.MyControls.Label();
             this.lbl_DateTimeNow = new CtrlLib.MyControls.Label();
             this.timer1 = new System.Windows.Forms.Timer(this.components);
             this.timer2 = new System.Windows.Forms.Timer(this.components);
+            this.pnl_todayTanto = new System.Windows.Forms.TableLayoutPanel();
+            this.lbl_tanto = new CtrlLib.MyControls.Label();
+            this.label = new CtrlLib.MyControls.Label();
             this.lbl_oshiraseMessage = new tsuukan_v2.Controls.RoundedLabel();
             this.lbl_jissekiLog_click = new tsuukan_v2.Controls.RoundedLabel();
             this.lbl_tanto_click = new tsuukan_v2.Controls.RoundedLabel();
@@ -91,7 +91,7 @@
             this.pnl_jisseki.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 53.46062F));
             this.pnl_jisseki.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 249F));
             this.pnl_jisseki.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 261F));
-            this.pnl_jisseki.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 267F));
+            this.pnl_jisseki.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 301F));
             this.pnl_jisseki.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 147F));
             this.pnl_jisseki.Controls.Add(this.lbl_check4, 4, 1);
             this.pnl_jisseki.Controls.Add(this.lbl_check3, 3, 1);
@@ -129,10 +129,10 @@
             this.lbl_check4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(240)))), ((int)(((byte)(253)))));
             this.lbl_check4.Font = new System.Drawing.Font("Times New Roman", 26.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lbl_check4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(7)))), ((int)(((byte)(40)))), ((int)(((byte)(85)))));
-            this.lbl_check4.Location = new System.Drawing.Point(928, 55);
+            this.lbl_check4.Location = new System.Drawing.Point(894, 55);
             this.lbl_check4.Margin = new System.Windows.Forms.Padding(0);
             this.lbl_check4.Name = "lbl_check4";
-            this.lbl_check4.Size = new System.Drawing.Size(268, 55);
+            this.lbl_check4.Size = new System.Drawing.Size(302, 55);
             this.lbl_check4.TabIndex = 16;
             this.lbl_check4.Text = "担当";
             this.lbl_check4.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -142,7 +142,7 @@
             this.lbl_check3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(240)))), ((int)(((byte)(253)))));
             this.lbl_check3.Font = new System.Drawing.Font("Times New Roman", 26.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lbl_check3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(7)))), ((int)(((byte)(40)))), ((int)(((byte)(85)))));
-            this.lbl_check3.Location = new System.Drawing.Point(666, 55);
+            this.lbl_check3.Location = new System.Drawing.Point(632, 55);
             this.lbl_check3.Margin = new System.Windows.Forms.Padding(0);
             this.lbl_check3.Name = "lbl_check3";
             this.lbl_check3.Size = new System.Drawing.Size(261, 55);
@@ -155,7 +155,7 @@
             this.lbl_check2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(240)))), ((int)(((byte)(253)))));
             this.lbl_check2.Font = new System.Drawing.Font("Times New Roman", 26.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lbl_check2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(7)))), ((int)(((byte)(40)))), ((int)(((byte)(85)))));
-            this.lbl_check2.Location = new System.Drawing.Point(416, 55);
+            this.lbl_check2.Location = new System.Drawing.Point(382, 55);
             this.lbl_check2.Margin = new System.Windows.Forms.Padding(0);
             this.lbl_check2.Name = "lbl_check2";
             this.lbl_check2.Size = new System.Drawing.Size(249, 55);
@@ -171,10 +171,10 @@
             this.lbl_time4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(185)))), ((int)(((byte)(214)))), ((int)(((byte)(254)))));
             this.lbl_time4.Font = new System.Drawing.Font("Times New Roman", 26.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lbl_time4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(7)))), ((int)(((byte)(40)))), ((int)(((byte)(85)))));
-            this.lbl_time4.Location = new System.Drawing.Point(928, 1);
+            this.lbl_time4.Location = new System.Drawing.Point(894, 1);
             this.lbl_time4.Margin = new System.Windows.Forms.Padding(0);
             this.lbl_time4.Name = "lbl_time4";
-            this.lbl_time4.Size = new System.Drawing.Size(268, 53);
+            this.lbl_time4.Size = new System.Drawing.Size(302, 53);
             this.lbl_time4.TabIndex = 6;
             this.lbl_time4.Text = "17:30";
             this.lbl_time4.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -184,7 +184,7 @@
             this.lbl_time3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(185)))), ((int)(((byte)(214)))), ((int)(((byte)(254)))));
             this.lbl_time3.Font = new System.Drawing.Font("Times New Roman", 26.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lbl_time3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(7)))), ((int)(((byte)(40)))), ((int)(((byte)(85)))));
-            this.lbl_time3.Location = new System.Drawing.Point(666, 1);
+            this.lbl_time3.Location = new System.Drawing.Point(632, 1);
             this.lbl_time3.Margin = new System.Windows.Forms.Padding(0);
             this.lbl_time3.Name = "lbl_time3";
             this.lbl_time3.Size = new System.Drawing.Size(261, 53);
@@ -203,7 +203,7 @@
             this.label2.Location = new System.Drawing.Point(1, 55);
             this.label2.Margin = new System.Windows.Forms.Padding(0);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(192, 55);
+            this.label2.Size = new System.Drawing.Size(176, 55);
             this.label2.TabIndex = 1;
             this.label2.Text = "実施者";
             this.label2.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -213,10 +213,10 @@
             this.lbl_time1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(185)))), ((int)(((byte)(214)))), ((int)(((byte)(254)))));
             this.lbl_time1.Font = new System.Drawing.Font("Times New Roman", 26.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lbl_time1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(7)))), ((int)(((byte)(40)))), ((int)(((byte)(85)))));
-            this.lbl_time1.Location = new System.Drawing.Point(194, 1);
+            this.lbl_time1.Location = new System.Drawing.Point(178, 1);
             this.lbl_time1.Margin = new System.Windows.Forms.Padding(0);
             this.lbl_time1.Name = "lbl_time1";
-            this.lbl_time1.Size = new System.Drawing.Size(221, 53);
+            this.lbl_time1.Size = new System.Drawing.Size(203, 53);
             this.lbl_time1.TabIndex = 3;
             this.lbl_time1.Text = "09:30";
             this.lbl_time1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -226,7 +226,7 @@
             this.lbl_time2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(185)))), ((int)(((byte)(214)))), ((int)(((byte)(254)))));
             this.lbl_time2.Font = new System.Drawing.Font("Times New Roman", 26.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lbl_time2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(7)))), ((int)(((byte)(40)))), ((int)(((byte)(85)))));
-            this.lbl_time2.Location = new System.Drawing.Point(416, 1);
+            this.lbl_time2.Location = new System.Drawing.Point(382, 1);
             this.lbl_time2.Margin = new System.Windows.Forms.Padding(0);
             this.lbl_time2.Name = "lbl_time2";
             this.lbl_time2.Size = new System.Drawing.Size(249, 53);
@@ -239,10 +239,10 @@
             this.lbl_checkTime1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(240)))), ((int)(((byte)(253)))));
             this.lbl_checkTime1.Font = new System.Drawing.Font("Times New Roman", 26.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lbl_checkTime1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(7)))), ((int)(((byte)(40)))), ((int)(((byte)(85)))));
-            this.lbl_checkTime1.Location = new System.Drawing.Point(194, 111);
+            this.lbl_checkTime1.Location = new System.Drawing.Point(178, 111);
             this.lbl_checkTime1.Margin = new System.Windows.Forms.Padding(0);
             this.lbl_checkTime1.Name = "lbl_checkTime1";
-            this.lbl_checkTime1.Size = new System.Drawing.Size(221, 51);
+            this.lbl_checkTime1.Size = new System.Drawing.Size(203, 51);
             this.lbl_checkTime1.TabIndex = 8;
             this.lbl_checkTime1.Text = "09:30";
             this.lbl_checkTime1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -252,7 +252,7 @@
             this.lbl_checkTime2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(240)))), ((int)(((byte)(253)))));
             this.lbl_checkTime2.Font = new System.Drawing.Font("Times New Roman", 26.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lbl_checkTime2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(7)))), ((int)(((byte)(40)))), ((int)(((byte)(85)))));
-            this.lbl_checkTime2.Location = new System.Drawing.Point(416, 111);
+            this.lbl_checkTime2.Location = new System.Drawing.Point(382, 111);
             this.lbl_checkTime2.Margin = new System.Windows.Forms.Padding(0);
             this.lbl_checkTime2.Name = "lbl_checkTime2";
             this.lbl_checkTime2.Size = new System.Drawing.Size(249, 51);
@@ -265,7 +265,7 @@
             this.lbl_checkTime3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(240)))), ((int)(((byte)(253)))));
             this.lbl_checkTime3.Font = new System.Drawing.Font("Times New Roman", 26.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lbl_checkTime3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(7)))), ((int)(((byte)(40)))), ((int)(((byte)(85)))));
-            this.lbl_checkTime3.Location = new System.Drawing.Point(666, 111);
+            this.lbl_checkTime3.Location = new System.Drawing.Point(632, 111);
             this.lbl_checkTime3.Margin = new System.Windows.Forms.Padding(0);
             this.lbl_checkTime3.Name = "lbl_checkTime3";
             this.lbl_checkTime3.Size = new System.Drawing.Size(261, 51);
@@ -281,10 +281,10 @@
             this.lbl_checkTime4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(240)))), ((int)(((byte)(253)))));
             this.lbl_checkTime4.Font = new System.Drawing.Font("Times New Roman", 26.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lbl_checkTime4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(7)))), ((int)(((byte)(40)))), ((int)(((byte)(85)))));
-            this.lbl_checkTime4.Location = new System.Drawing.Point(928, 111);
+            this.lbl_checkTime4.Location = new System.Drawing.Point(894, 111);
             this.lbl_checkTime4.Margin = new System.Windows.Forms.Padding(0);
             this.lbl_checkTime4.Name = "lbl_checkTime4";
-            this.lbl_checkTime4.Size = new System.Drawing.Size(268, 51);
+            this.lbl_checkTime4.Size = new System.Drawing.Size(302, 51);
             this.lbl_checkTime4.TabIndex = 11;
             this.lbl_checkTime4.Text = "17:30";
             this.lbl_checkTime4.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -300,7 +300,7 @@
             this.label3.Location = new System.Drawing.Point(1, 111);
             this.label3.Margin = new System.Windows.Forms.Padding(0);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(192, 51);
+            this.label3.Size = new System.Drawing.Size(176, 51);
             this.label3.TabIndex = 2;
             this.label3.Text = "実施時間";
             this.label3.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -317,7 +317,7 @@
             this.label1.Location = new System.Drawing.Point(1, 1);
             this.label1.Margin = new System.Windows.Forms.Padding(0);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(192, 53);
+            this.label1.Size = new System.Drawing.Size(176, 53);
             this.label1.TabIndex = 0;
             this.label1.Text = "通函時間";
             this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -327,13 +327,25 @@
             this.lbl_check1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(240)))), ((int)(((byte)(253)))));
             this.lbl_check1.Font = new System.Drawing.Font("Times New Roman", 26.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lbl_check1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(7)))), ((int)(((byte)(40)))), ((int)(((byte)(85)))));
-            this.lbl_check1.Location = new System.Drawing.Point(194, 55);
+            this.lbl_check1.Location = new System.Drawing.Point(178, 55);
             this.lbl_check1.Margin = new System.Windows.Forms.Padding(0);
             this.lbl_check1.Name = "lbl_check1";
-            this.lbl_check1.Size = new System.Drawing.Size(221, 55);
+            this.lbl_check1.Size = new System.Drawing.Size(203, 55);
             this.lbl_check1.TabIndex = 13;
             this.lbl_check1.Text = "担当";
             this.lbl_check1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // lbl_DateTimeNow
+            // 
+            this.lbl_DateTimeNow.BackColor = System.Drawing.Color.Transparent;
+            this.lbl_DateTimeNow.Font = new System.Drawing.Font("Yu Gothic UI", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_DateTimeNow.ForeColor = System.Drawing.SystemColors.Control;
+            this.lbl_DateTimeNow.Location = new System.Drawing.Point(985, 0);
+            this.lbl_DateTimeNow.Name = "lbl_DateTimeNow";
+            this.lbl_DateTimeNow.Size = new System.Drawing.Size(362, 52);
+            this.lbl_DateTimeNow.TabIndex = 3;
+            this.lbl_DateTimeNow.Text = "2026年12月07日(月) 11:44";
+            this.lbl_DateTimeNow.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
             // pnl_todayTanto
             // 
@@ -380,18 +392,6 @@
             this.label.TabIndex = 3;
             this.label.Text = "本日の担当";
             this.label.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
-            // lbl_DateTimeNow
-            // 
-            this.lbl_DateTimeNow.BackColor = System.Drawing.Color.Transparent;
-            this.lbl_DateTimeNow.Font = new System.Drawing.Font("Yu Gothic UI", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_DateTimeNow.ForeColor = System.Drawing.SystemColors.Control;
-            this.lbl_DateTimeNow.Location = new System.Drawing.Point(985, 0);
-            this.lbl_DateTimeNow.Name = "lbl_DateTimeNow";
-            this.lbl_DateTimeNow.Size = new System.Drawing.Size(362, 52);
-            this.lbl_DateTimeNow.TabIndex = 3;
-            this.lbl_DateTimeNow.Text = "2026年12月07日(月) 11:44";
-            this.lbl_DateTimeNow.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
             // lbl_oshiraseMessage
             // 
