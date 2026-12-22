@@ -17,6 +17,7 @@ namespace tsuukan_v2.Form
         public frmCalendar()
         {
             InitializeComponent();
+            
         }
 
         private int year = 2027;
@@ -43,6 +44,7 @@ namespace tsuukan_v2.Form
             };
 
             LoadCalendar(year, month);
+            InitRichTextBoxStyle(richTextBox1);
         }
 
         private void LoadCalendar(int y, int m)
@@ -115,10 +117,38 @@ namespace tsuukan_v2.Form
             RefreshCalendarColors();
         }
 
-        private string FormatLineWithBiko(string dateKey)
+        private string FormatLineWithBiko(string dateKey, string biko)
         {
-            string biko = monthBikos.ContainsKey(dateKey) ? monthBikos[dateKey] : string.Empty;
-            return string.IsNullOrWhiteSpace(biko) ? dateKey : $"{dateKey} ({biko})";
+            string cleanBiko = (biko ?? string.Empty).Trim();
+            return string.IsNullOrEmpty(cleanBiko) ? dateKey : $"{dateKey} ({cleanBiko})";
+        }
+
+        private void InitRichTextBoxStyle(RichTextBox rtb)
+        {
+            if (rtb == null) return;
+
+            rtb.DetectUrls = false; // tránh tự tô màu xanh kiểu link
+            rtb.LanguageOption = RichTextBoxLanguageOptions.UIFonts; // hạn chế đổi font ngầm khi gõ/IME
+            rtb.Font = new Font("MS Gothic", 10f, FontStyle.Regular); // hoặc Meiryo / Consolas tùy form
+            rtb.ForeColor = Color.Black;
+        }
+
+        private void ForceUniformStyle(RichTextBox rtb)
+        {
+            if (rtb == null || rtb.TextLength == 0) return;
+
+            int start = rtb.SelectionStart;
+            int len = rtb.SelectionLength;
+
+            // Ép toàn bộ văn bản về đúng Font & màu của control
+            rtb.SelectAll();
+            rtb.SelectionFont = rtb.Font;
+            rtb.SelectionColor = rtb.ForeColor;
+
+            rtb.SelectionStart = start;
+            rtb.SelectionLength = len;
+            rtb.SelectionFont = rtb.Font;
+            rtb.SelectionColor = rtb.ForeColor;
         }
 
         private void SyncTextBoxesFromPatterns()
@@ -129,12 +159,12 @@ namespace tsuukan_v2.Form
                 var holidays = monthPatterns
                     .Where(kv => kv.Value == "0")
                     .OrderBy(kv => kv.Key)
-                    .Select(kv => FormatLineWithBiko(kv.Key));
+                    .Select(kv => FormatLineWithBiko(kv.Key, monthBikos.ContainsKey(kv.Key) ? monthBikos[kv.Key] : string.Empty));
 
                 var saturdays = monthPatterns
                     .Where(kv => kv.Value == "2")
                     .OrderBy(kv => kv.Key)
-                    .Select(kv => FormatLineWithBiko(kv.Key));
+                    .Select(kv => FormatLineWithBiko(kv.Key, monthBikos.ContainsKey(kv.Key) ? monthBikos[kv.Key] : string.Empty));
 
                 richTextBox2.Text = string.Join(Environment.NewLine, holidays);
                 richTextBox1.Text = string.Join(Environment.NewLine, saturdays);
@@ -149,19 +179,44 @@ namespace tsuukan_v2.Form
         private void richTextBox2_TextChanged(object sender, EventArgs e)
         {
             if (isSyncing) return;
-            ApplyTextBoxToPattern(richTextBox2, "0");
+
+            isSyncing = true;
+            try
+            {
+                ForceUniformStyle(richTextBox2);
+            }
+            finally
+            {
+                isSyncing = false;
+            }
+
+            ApplyTextBoxToPattern(richTextBox2, "0", allowErrors: true);
         }
 
         // richTextBox1: cột 土曜日 -> pattern "2"
         private void richTextBox1_TextChanged(object sender, EventArgs e)
         {
             if (isSyncing) return;
-            ApplyTextBoxToPattern(richTextBox1, "2");
+
+            isSyncing = true;
+            try
+            {
+                ForceUniformStyle(richTextBox1);
+            }
+            finally
+            {
+                isSyncing = false;
+            }
+
+            ApplyTextBoxToPattern(richTextBox1, "2", allowErrors: true);
         }
 
-        private void ApplyTextBoxToPattern(RichTextBox rtb, string targetPattern)
+        private void ApplyTextBoxToPattern(RichTextBox rtb, string targetPattern, bool allowErrors)
         {
-            var parsed = ParseDatesWithBiko(rtb);
+            ParseBox(rtb, targetPattern, out var parsed, out var errors);
+
+            if (!allowErrors && errors.Count > 0)
+                return;
 
             // Trả các ngày từng mang pattern này nhưng đã bị xóa khỏi ô về "1" và xóa biko
             foreach (var key in monthPatterns.Keys.ToList())
@@ -186,47 +241,105 @@ namespace tsuukan_v2.Form
             RefreshCalendarColors();
         }
 
-        private Dictionary<string, string> ParseDatesWithBiko(RichTextBox rtb)
+        private void ParseBox(
+            RichTextBox rtb,
+            string targetPattern,
+            out Dictionary<string, string> parsed,
+            out List<string> errors)
         {
-            var result = new Dictionary<string, string>();
-            if (rtb == null || string.IsNullOrWhiteSpace(rtb.Text)) return result;
+            parsed = new Dictionary<string, string>();
+            errors = new List<string>();
+
+            string boxLabel = targetPattern == "0" ? "日/祝日 (richTextBox2)" : "土曜日 (richTextBox1)";
+            if (rtb == null || string.IsNullOrWhiteSpace(rtb.Text)) return;
 
             var lines = rtb.Text.Split(new[] { "\r\n", "\n", "\r" }, StringSplitOptions.RemoveEmptyEntries);
-            foreach (var rawLine in lines)
+
+            for (int i = 0; i < lines.Length; i++)
             {
-                string line = rawLine.Trim();
+                string line = lines[i].Trim();
                 if (string.IsNullOrEmpty(line)) continue;
 
                 string biko = string.Empty;
                 string datePart = line;
-
-                // Tách phần trong ngoặc (...) hoặc （...） làm cal_biko
+                // sai ngoặc thì bỏ
                 int openIdx = line.IndexOfAny(new[] { '(', '（' });
                 if (openIdx >= 0)
                 {
                     int closeIdx = line.LastIndexOfAny(new[] { ')', '）' });
-                    if (closeIdx > openIdx)
-                    {
-                        biko = line.Substring(openIdx + 1, closeIdx - openIdx - 1).Trim();
-                    }
-                    else
-                    {
-                        biko = line.Substring(openIdx + 1).Trim();
-                    }
+                    biko = closeIdx > openIdx
+                        ? line.Substring(openIdx + 1, closeIdx - openIdx - 1).Trim()
+                        : line.Substring(openIdx + 1).Trim();
                     datePart = line.Substring(0, openIdx).Trim();
                 }
 
-                string s = datePart.Replace('-', '/');
-                if (s.Length <= 5 && s.Contains("/"))
-                    s = string.Format("{0:D4}/{1}", year, s);
+                string normalizedDate = datePart.Replace('-', '/');
+                // nếu ai nhập ngày không có thì check nó 29/02/2027, không có thì cấm lưu và báo lỗi
+                // Cho phép nhập tắt MM/dd -> ghép năm hiện tại để kiểm tra
+                if (normalizedDate.Length <= 5 && normalizedDate.Contains("/"))
+                    normalizedDate = string.Format("{0:D4}/{1}", year, normalizedDate);
 
-                if (DateTime.TryParseExact(s, "yyyy/MM/dd", CultureInfo.InvariantCulture,
-                    DateTimeStyles.None, out DateTime dt))
+                // Chuẩn hóa M/d hoặc yyyy/M/d nếu người dùng gõ thiếu số 0 đầu
+                DateTime dt;
+                bool validFormat = DateTime.TryParseExact(
+                    normalizedDate,
+                    new[] { "yyyy/MM/dd", "yyyy/M/d" },
+                    CultureInfo.InvariantCulture,
+                    DateTimeStyles.None,
+                    out dt);
+
+                if (!validFormat)
                 {
-                    result[dt.ToString("yyyy/MM/dd")] = biko;
+                    errors.Add($"[{boxLabel}] Dòng {i + 1}: \"{datePart}\" không phải ngày tồn tại (VD: {year}/{month:D2}/01).");
+                    continue;
                 }
+                //check lịch xem bắt buộc đúng năm đúng tháng không thì báo lỗi
+                if (dt.Year != year || dt.Month != month)
+                {
+                    errors.Add($"[{boxLabel}] Dòng {i + 1}: \"{dt:yyyy/MM/dd}\" nhập sai tháng (lịch đang là {year}/{month:D2}).");
+                    continue;
+                }
+
+                string key = dt.ToString("yyyy/MM/dd");
+
+                if (parsed.ContainsKey(key))
+                {
+                    errors.Add($"[{boxLabel}] Ngày {key} bị nhập trùng lặp trong cùng một ô.");
+                    continue;
+                }
+
+                parsed[key] = biko;
             }
-            return result;
+        }
+
+        private bool ValidateAllBeforeSave(
+            out Dictionary<string, string> holidays,
+            out Dictionary<string, string> saturdays,
+            out string errorMessage)
+        {
+            var allErrors = new List<string>();
+
+            ParseBox(richTextBox2, "0", out holidays, out var err2);
+            ParseBox(richTextBox1, "2", out saturdays, out var err1);
+
+            allErrors.AddRange(err2);
+            allErrors.AddRange(err1);
+
+            // Kiểm tra trùng ngày giữa 2 ô (VD: 2027/01/09 là Thứ 7 nhưng lại nhập cả ở 日/祝日)
+            var overlap = holidays.Keys.Intersect(saturdays.Keys).OrderBy(x => x).ToList();
+            foreach (var dupDate in overlap)
+            {
+                allErrors.Add($"Ngày {dupDate} bị trùng ở cả 日/祝日 và 土曜日.");
+            }
+
+            if (allErrors.Count > 0)
+            {
+                errorMessage = string.Join(Environment.NewLine, allErrors);
+                return false;
+            }
+
+            errorMessage = string.Empty;
+            return true;
         }
 
         private void RefreshCalendarColors()
@@ -257,15 +370,37 @@ namespace tsuukan_v2.Form
 
         private void btnSave_Click(object sender, EventArgs e)
         {
+            if (!ValidateAllBeforeSave(out var holidays, out var saturdays, out var errorMessage))
+            {
+                MessageBox.Show("入力内容にエラーがあります：\n\n" + errorMessage, "入力エラー",
+                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
             if (MessageBox.Show(year + "年" + month + "月のカレンダーを保存しますか？", "保存確認",
                 MessageBoxButtons.YesNo, MessageBoxIcon.Question) != DialogResult.Yes)
                 return;
 
             try
             {
-                // Đồng bộ lần cuối từ cả 2 RichTextBox trước khi lưu
-                ApplyTextBoxToPattern(richTextBox2, "0");
-                ApplyTextBoxToPattern(richTextBox1, "2");
+                // Reset tháng về mặc định "1" & biko rỗng trước khi áp dụng dữ liệu đã validate
+                foreach (var key in monthPatterns.Keys.ToList())
+                {
+                    monthPatterns[key] = "1";
+                    monthBikos[key] = string.Empty;
+                }
+
+                foreach (var kv in holidays)
+                {
+                    monthPatterns[kv.Key] = "0";
+                    monthBikos[kv.Key] = kv.Value;
+                }
+
+                foreach (var kv in saturdays)
+                {
+                    monthPatterns[kv.Key] = "2";
+                    monthBikos[kv.Key] = kv.Value;
+                }
 
                 foreach (var kv in monthPatterns.OrderBy(x => x.Key))
                 {
@@ -290,6 +425,10 @@ namespace tsuukan_v2.Form
                     if (affected <= 0)
                         throw new Exception("保存に失敗しました: " + calDate);
                 }
+
+                // Chuẩn hóa lại format hiển thị trên cả 2 RichTextBox cho khớp hoàn toàn
+                SyncTextBoxesFromPatterns();
+                RefreshCalendarColors();
 
                 MessageBox.Show("保存しました。", "保存完了",
                     MessageBoxButtons.OK, MessageBoxIcon.Information);
@@ -343,7 +482,7 @@ namespace tsuukan_v2.Form
 
         private void btn_close_Click(object sender, EventArgs e)
         {
-            this.Close(); 
+            this.Close();
         }
     }
 }
