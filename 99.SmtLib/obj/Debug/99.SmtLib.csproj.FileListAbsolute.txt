@@ -78,3 +78,4 @@ D:\docs\Git_Tsuukan\tsuukan_v2\99.SmtLib\obj\Debug\99.SmtLib.csproj.CoreCompileI
 D:\docs\Git_Tsuukan\tsuukan_v2\99.SmtLib\obj\Debug\99.SmtLib.csproj.CopyComplete
 D:\docs\Git_Tsuukan\tsuukan_v2\99.SmtLib\obj\Debug\SmtLib.dll
 D:\docs\Git_Tsuukan\tsuukan_v2\99.SmtLib\obj\Debug\SmtLib.pdb
+D:\docs\Git_Tsuukan\tsuukan_v2\99.SmtLib\obj\Debug\99.SmtLib.csproj.AssemblyReference.cache

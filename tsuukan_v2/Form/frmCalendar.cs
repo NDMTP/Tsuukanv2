@@ -340,5 +340,10 @@ namespace tsuukan_v2.Form
             }
             LoadCalendar(year, month);
         }
+
+        private void btn_close_Click(object sender, EventArgs e)
+        {
+            this.Close(); 
+        }
     }
 }
