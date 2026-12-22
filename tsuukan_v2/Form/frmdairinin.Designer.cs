@@ -79,7 +79,7 @@ namespace tsuukan_v2.Form
             this.panel2.Controls.Add(this.btn_add);
             this.panel2.Controls.Add(this.btn_close);
             this.panel2.Controls.Add(this.panel3);
-            this.panel2.Location = new System.Drawing.Point(12, 51);
+            this.panel2.Location = new System.Drawing.Point(12, 62);
             this.panel2.Name = "panel2";
             this.panel2.Size = new System.Drawing.Size(911, 215);
             this.panel2.TabIndex = 9;
@@ -230,9 +230,9 @@ namespace tsuukan_v2.Form
             // panel1
             // 
             this.panel1.Controls.Add(this.dataGridView1);
-            this.panel1.Location = new System.Drawing.Point(12, 272);
+            this.panel1.Location = new System.Drawing.Point(12, 293);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(911, 290);
+            this.panel1.Size = new System.Drawing.Size(911, 256);
             this.panel1.TabIndex = 10;
             // 
             // dataGridView1
@@ -248,7 +248,7 @@ namespace tsuukan_v2.Form
             this.dataGridView1.ReadOnly = true;
             this.dataGridView1.RowTemplate.Height = 21;
             this.dataGridView1.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dataGridView1.Size = new System.Drawing.Size(911, 290);
+            this.dataGridView1.Size = new System.Drawing.Size(911, 256);
             this.dataGridView1.TabIndex = 0;
             this.dataGridView1.SelectionChanged += new System.EventHandler(this.dataGridView1_SelectionChanged);
             // 
