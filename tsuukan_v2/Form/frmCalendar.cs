@@ -44,7 +44,7 @@ namespace tsuukan_v2.Form
             };
 
             LoadCalendar(year, month);
-            InitRichTextBoxStyle(richTextBox1);
+            InitRichTextBoxStyle(doyobi);
         }
 
         private void LoadCalendar(int y, int m)
@@ -166,8 +166,8 @@ namespace tsuukan_v2.Form
                     .OrderBy(kv => kv.Key)
                     .Select(kv => FormatLineWithBiko(kv.Key, monthBikos.ContainsKey(kv.Key) ? monthBikos[kv.Key] : string.Empty));
 
-                richTextBox2.Text = string.Join(Environment.NewLine, holidays);
-                richTextBox1.Text = string.Join(Environment.NewLine, saturdays);
+                nichishuku.Text = string.Join(Environment.NewLine, holidays);
+                doyobi.Text = string.Join(Environment.NewLine, saturdays);
             }
             finally
             {
@@ -183,14 +183,14 @@ namespace tsuukan_v2.Form
             isSyncing = true;
             try
             {
-                ForceUniformStyle(richTextBox2);
+                ForceUniformStyle(nichishuku);
             }
             finally
             {
                 isSyncing = false;
             }
 
-            ApplyTextBoxToPattern(richTextBox2, "0", allowErrors: true);
+            ApplyTextBoxToPattern(nichishuku, "0", allowErrors: true);
         }
 
         // richTextBox1: cột 土曜日 -> pattern "2"
@@ -201,14 +201,14 @@ namespace tsuukan_v2.Form
             isSyncing = true;
             try
             {
-                ForceUniformStyle(richTextBox1);
+                ForceUniformStyle(doyobi);
             }
             finally
             {
                 isSyncing = false;
             }
 
-            ApplyTextBoxToPattern(richTextBox1, "2", allowErrors: true);
+            ApplyTextBoxToPattern(doyobi, "2", allowErrors: true);
         }
 
         private void ApplyTextBoxToPattern(RichTextBox rtb, string targetPattern, bool allowErrors)
@@ -250,7 +250,7 @@ namespace tsuukan_v2.Form
             parsed = new Dictionary<string, string>();
             errors = new List<string>();
 
-            string boxLabel = targetPattern == "0" ? "日/祝日 (richTextBox2)" : "土曜日 (richTextBox1)";
+            string boxLabel = targetPattern == "0" ? "日/祝日 (日・祝日欄)" : "土曜日 (土曜日欄)";
             if (rtb == null || string.IsNullOrWhiteSpace(rtb.Text)) return;
 
             var lines = rtb.Text.Split(new[] { "\r\n", "\n", "\r" }, StringSplitOptions.RemoveEmptyEntries);
@@ -287,16 +287,15 @@ namespace tsuukan_v2.Form
                     CultureInfo.InvariantCulture,
                     DateTimeStyles.None,
                     out dt);
-
                 if (!validFormat)
                 {
-                    errors.Add($"[{boxLabel}] Dòng {i + 1}: \"{datePart}\" không phải ngày tồn tại (VD: {year}/{month:D2}/01).");
+                    errors.Add($"[{boxLabel}] {i + 1}行目: \"{datePart}\" は存在しない日付です（例: {year}/{month:D2}/01）。");
                     continue;
                 }
                 //check lịch xem bắt buộc đúng năm đúng tháng không thì báo lỗi
                 if (dt.Year != year || dt.Month != month)
                 {
-                    errors.Add($"[{boxLabel}] Dòng {i + 1}: \"{dt:yyyy/MM/dd}\" nhập sai tháng (lịch đang là {year}/{month:D2}).");
+                    errors.Add($"[{boxLabel}] {i + 1}行目: \"{dt:yyyy/MM/dd}\" は表示中の年月（{year}/{month:D2}）と異なります。");
                     continue;
                 }
 
@@ -304,7 +303,7 @@ namespace tsuukan_v2.Form
 
                 if (parsed.ContainsKey(key))
                 {
-                    errors.Add($"[{boxLabel}] Ngày {key} bị nhập trùng lặp trong cùng một ô.");
+                    errors.Add($"[{boxLabel}] 日付 {key} が同じ欄内で重複しています。");
                     continue;
                 }
 
@@ -319,8 +318,8 @@ namespace tsuukan_v2.Form
         {
             var allErrors = new List<string>();
 
-            ParseBox(richTextBox2, "0", out holidays, out var err2);
-            ParseBox(richTextBox1, "2", out saturdays, out var err1);
+            ParseBox(nichishuku, "0", out holidays, out var err2);
+            ParseBox(doyobi, "2", out saturdays, out var err1);
 
             allErrors.AddRange(err2);
             allErrors.AddRange(err1);
@@ -411,14 +410,14 @@ namespace tsuukan_v2.Form
                     int affected;
                     if (MST.mst_calender.ExistsByDate(calDate))
                     {
-                        affected = UpdateCalendar(calDate, calPattern, calBiko);
+                        affected = MST.mst_calender.UpdateCalendar(calDate, calPattern, calBiko);
                     }
                     else
                     {
                         affected = MST.mst_calender.InsertCalendar(calDate, calPattern);
                         if (affected > 0 && !string.IsNullOrEmpty(calBiko))
                         {
-                            UpdateCalendar(calDate, calPattern, calBiko);
+                            affected = MST.mst_calender.UpdateCalendar(calDate, calPattern, calBiko);
                         }
                     }
 
@@ -440,23 +439,7 @@ namespace tsuukan_v2.Form
             }
         }
 
-        private int UpdateCalendar(string calDate, string calPattern, string calBiko)
-        {
-            var query = new StringBuilder();
-            query.AppendLine("UPDATE mst_calender");
-            query.AppendLine(" SET cal_pattern = @cal_pattern");
-            query.AppendLine("    ,cal_biko    = @cal_biko");
-            query.AppendLine(" WHERE cal_date = @cal_date");
 
-            var prm = new List<SqlParameter>
-            {
-                new SqlParameter("@cal_pattern", calPattern),
-                new SqlParameter("@cal_biko", calBiko ?? string.Empty),
-                new SqlParameter("@cal_date", calDate)
-            };
-
-            return SQLServer.Instance.ExecuteNonQuery(query, prm);
-        }
 
         private void btnPrev_Click(object sender, EventArgs e)
         {

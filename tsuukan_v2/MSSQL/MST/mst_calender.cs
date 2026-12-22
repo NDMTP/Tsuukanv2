@@ -81,6 +81,23 @@ namespace tsuukan_v2.MSSQL.MST
 
             return SQLServer.Instance.ExecuteNonQuery(query, prm);
         }
+
+        public static int UpdateCalendar(string cal_date, string cal_pattern, string cal_biko)
+        {
+            StringBuilder query = new StringBuilder();
+            List<SqlParameter> prm = new List<SqlParameter>();
+
+            query.AppendLine(" UPDATE mst_calender ");
+            query.AppendLine(" SET cal_pattern = @cal_pattern ");
+            query.AppendLine("    ,cal_biko    = @cal_biko ");
+            query.AppendLine(" WHERE cal_date = @cal_date ");
+
+            prm.Add(new SqlParameter("@cal_pattern", cal_pattern));
+            prm.Add(new SqlParameter("@cal_biko", cal_biko ?? string.Empty));
+            prm.Add(new SqlParameter("@cal_date", cal_date));
+
+            return SQLServer.Instance.ExecuteNonQuery(query, prm);
+        }
         public static int DeleteBeforeDate(string cal_date)
         {
             StringBuilder query = new StringBuilder();

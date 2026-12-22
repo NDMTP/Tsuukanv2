@@ -92,10 +92,10 @@ namespace tsuukan_v2.Form
             this.panel4 = new System.Windows.Forms.Panel();
             this.panel6 = new System.Windows.Forms.Panel();
             this.baseButton3 = new CtrlLib.MyControls.BaseButton();
-            this.richTextBox2 = new System.Windows.Forms.RichTextBox();
+            this.nichishuku = new System.Windows.Forms.RichTextBox();
             this.labelBox53 = new CtrlLib.MyControls.LabelBox();
             this.panel5 = new System.Windows.Forms.Panel();
-            this.richTextBox1 = new System.Windows.Forms.RichTextBox();
+            this.doyobi = new System.Windows.Forms.RichTextBox();
             this.labelBox54 = new CtrlLib.MyControls.LabelBox();
             this.panel7 = new System.Windows.Forms.Panel();
             this.label2 = new CtrlLib.MyControls.Label();
@@ -896,7 +896,7 @@ namespace tsuukan_v2.Form
             // 
             this.panel4.BackColor = System.Drawing.Color.White;
             this.panel4.Controls.Add(this.panel6);
-            this.panel4.Controls.Add(this.richTextBox2);
+            this.panel4.Controls.Add(this.nichishuku);
             this.panel4.Controls.Add(this.labelBox53);
             this.panel4.Location = new System.Drawing.Point(556, 51);
             this.panel4.Name = "panel4";
@@ -925,14 +925,14 @@ namespace tsuukan_v2.Form
             this.baseButton3.Text = "保存";
             this.baseButton3.UseVisualStyleBackColor = false;
             // 
-            // richTextBox2
+            // nichishuku
             // 
-            this.richTextBox2.Location = new System.Drawing.Point(13, 70);
-            this.richTextBox2.Name = "richTextBox2";
-            this.richTextBox2.Size = new System.Drawing.Size(209, 392);
-            this.richTextBox2.TabIndex = 7;
-            this.richTextBox2.Text = "";
-            this.richTextBox2.TextChanged += new System.EventHandler(this.richTextBox2_TextChanged);
+            this.nichishuku.Location = new System.Drawing.Point(13, 70);
+            this.nichishuku.Name = "nichishuku";
+            this.nichishuku.Size = new System.Drawing.Size(209, 392);
+            this.nichishuku.TabIndex = 7;
+            this.nichishuku.Text = "";
+            this.nichishuku.TextChanged += new System.EventHandler(this.richTextBox2_TextChanged);
             // 
             // labelBox53
             // 
@@ -950,21 +950,21 @@ namespace tsuukan_v2.Form
             // panel5
             // 
             this.panel5.BackColor = System.Drawing.Color.White;
-            this.panel5.Controls.Add(this.richTextBox1);
+            this.panel5.Controls.Add(this.doyobi);
             this.panel5.Controls.Add(this.labelBox54);
             this.panel5.Location = new System.Drawing.Point(815, 51);
             this.panel5.Name = "panel5";
             this.panel5.Size = new System.Drawing.Size(233, 476);
             this.panel5.TabIndex = 12;
             // 
-            // richTextBox1
+            // doyobi
             // 
-            this.richTextBox1.Location = new System.Drawing.Point(13, 70);
-            this.richTextBox1.Name = "richTextBox1";
-            this.richTextBox1.Size = new System.Drawing.Size(217, 392);
-            this.richTextBox1.TabIndex = 6;
-            this.richTextBox1.Text = "";
-            this.richTextBox1.TextChanged += new System.EventHandler(this.richTextBox1_TextChanged);
+            this.doyobi.Location = new System.Drawing.Point(13, 70);
+            this.doyobi.Name = "doyobi";
+            this.doyobi.Size = new System.Drawing.Size(217, 392);
+            this.doyobi.TabIndex = 6;
+            this.doyobi.Text = "";
+            this.doyobi.TextChanged += new System.EventHandler(this.richTextBox1_TextChanged);
             // 
             // labelBox54
             // 
@@ -1130,10 +1130,10 @@ namespace tsuukan_v2.Form
         private System.Windows.Forms.Panel panel4;
         private System.Windows.Forms.Panel panel6;
         private CtrlLib.MyControls.BaseButton baseButton3;
-        private System.Windows.Forms.RichTextBox richTextBox2;
+        private System.Windows.Forms.RichTextBox nichishuku;
         private CtrlLib.MyControls.LabelBox labelBox53;
         private System.Windows.Forms.Panel panel5;
-        private System.Windows.Forms.RichTextBox richTextBox1;
+        private System.Windows.Forms.RichTextBox doyobi;
         private CtrlLib.MyControls.LabelBox labelBox54;
         private System.Windows.Forms.Panel panel7;
         private CtrlLib.MyControls.BaseButton baseButton1;
