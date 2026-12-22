@@ -57,12 +57,12 @@ namespace tsuukan_v2.Form
             // 
             // pnHeader
             // 
-            this.pnHeader.Size = new System.Drawing.Size(978, 45);
+            this.pnHeader.Size = new System.Drawing.Size(935, 45);
             // 
             // ucFunction1
             // 
-            this.ucFunction1.Location = new System.Drawing.Point(0, 509);
-            this.ucFunction1.Size = new System.Drawing.Size(978, 90);
+            this.ucFunction1.Location = new System.Drawing.Point(0, 570);
+            this.ucFunction1.Size = new System.Drawing.Size(935, 90);
             // 
             // panel2
             // 
@@ -85,13 +85,13 @@ namespace tsuukan_v2.Form
             this.panel2.Controls.Add(this.panel3);
             this.panel2.Location = new System.Drawing.Point(12, 62);
             this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(957, 211);
+            this.panel2.Size = new System.Drawing.Size(918, 211);
             this.panel2.TabIndex = 9;
             // 
             // btn_close
             // 
             this.btn_close.Caption = null;
-            this.btn_close.Location = new System.Drawing.Point(818, 168);
+            this.btn_close.Location = new System.Drawing.Point(789, 172);
             this.btn_close.Name = "btn_close";
             this.btn_close.Size = new System.Drawing.Size(111, 32);
             this.btn_close.TabIndex = 28;
@@ -127,7 +127,7 @@ namespace tsuukan_v2.Form
             this.txt_biko.Location = new System.Drawing.Point(505, 132);
             this.txt_biko.Name = "txt_biko";
             this.txt_biko.PasteType = CtrlLib.MyControls.PasteTypes.RangeAndRemove;
-            this.txt_biko.Size = new System.Drawing.Size(424, 22);
+            this.txt_biko.Size = new System.Drawing.Size(395, 22);
             this.txt_biko.TabIndex = 24;
             // 
             // txt_filename
@@ -156,16 +156,16 @@ namespace tsuukan_v2.Form
             this.txt_tanto2.Location = new System.Drawing.Point(650, 80);
             this.txt_tanto2.Name = "txt_tanto2";
             this.txt_tanto2.PasteType = CtrlLib.MyControls.PasteTypes.RangeAndRemove;
-            this.txt_tanto2.Size = new System.Drawing.Size(279, 21);
+            this.txt_tanto2.Size = new System.Drawing.Size(250, 21);
             this.txt_tanto2.TabIndex = 21;
             // 
             // txt_tanto1
             // 
             this.txt_tanto1.Caption = null;
-            this.txt_tanto1.Location = new System.Drawing.Point(317, 80);
+            this.txt_tanto1.Location = new System.Drawing.Point(317, 82);
             this.txt_tanto1.Name = "txt_tanto1";
             this.txt_tanto1.PasteType = CtrlLib.MyControls.PasteTypes.RangeAndRemove;
-            this.txt_tanto1.Size = new System.Drawing.Size(284, 21);
+            this.txt_tanto1.Size = new System.Drawing.Size(250, 19);
             this.txt_tanto1.TabIndex = 20;
             // 
             // 備考
@@ -245,7 +245,7 @@ namespace tsuukan_v2.Form
             this.panel3.Controls.Add(this.label1);
             this.panel3.Location = new System.Drawing.Point(0, 0);
             this.panel3.Name = "panel3";
-            this.panel3.Size = new System.Drawing.Size(1033, 42);
+            this.panel3.Size = new System.Drawing.Size(924, 33);
             this.panel3.TabIndex = 0;
             // 
             // label1
@@ -266,7 +266,7 @@ namespace tsuukan_v2.Form
             this.panel4.Controls.Add(this.dataGridView1);
             this.panel4.Location = new System.Drawing.Point(12, 279);
             this.panel4.Name = "panel4";
-            this.panel4.Size = new System.Drawing.Size(957, 217);
+            this.panel4.Size = new System.Drawing.Size(918, 266);
             this.panel4.TabIndex = 10;
             // 
             // dataGridView1
@@ -283,7 +283,7 @@ namespace tsuukan_v2.Form
             this.dataGridView1.ReadOnly = true;
             this.dataGridView1.RowTemplate.Height = 21;
             this.dataGridView1.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dataGridView1.Size = new System.Drawing.Size(953, 213);
+            this.dataGridView1.Size = new System.Drawing.Size(914, 262);
             this.dataGridView1.TabIndex = 0;
             this.dataGridView1.SelectionChanged += new System.EventHandler(this.dataGridView1_SelectionChanged);
             // 
@@ -291,7 +291,7 @@ namespace tsuukan_v2.Form
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(978, 622);
+            this.ClientSize = new System.Drawing.Size(935, 683);
             this.Controls.Add(this.panel4);
             this.Controls.Add(this.panel2);
             this.Name = "frmtanto";
