@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.Drawing;
 using System.Globalization;
+using System.IO;
 using System.Linq;
 using System.Text;
 using System.Windows.Forms;
@@ -17,7 +18,6 @@ namespace tsuukan_v2.Form
         public frmCalendar()
         {
             InitializeComponent();
-            
         }
 
         private int year = 2027;
@@ -45,6 +45,7 @@ namespace tsuukan_v2.Form
 
             LoadCalendar(year, month);
             InitRichTextBoxStyle(doyobi);
+            InitRichTextBoxStyle(nichishuku);
         }
 
         private void LoadCalendar(int y, int m)
@@ -68,6 +69,7 @@ namespace tsuukan_v2.Form
             }
 
             // 2. Đọc dữ liệu đã lưu từ DB (nếu có)
+            bool hasDbRowsInMonth = false;
             try
             {
                 var rows = MST.mst_calender.SELECT_ALL() ?? new List<OBJ.mst_calender>();
@@ -78,6 +80,8 @@ namespace tsuukan_v2.Form
                     if (string.IsNullOrWhiteSpace(r.cal_date)) continue;
                     string key = r.cal_date.Trim().Replace('-', '/');
                     if (!key.StartsWith(prefix)) continue;
+
+                    hasDbRowsInMonth = true;
 
                     string p = (r.cal_pattern ?? "1").Trim();
                     if (p == "0" || p == "1" || p == "2")
@@ -91,6 +95,9 @@ namespace tsuukan_v2.Form
                 MessageBox.Show("カレンダー読み込みエラー：\n" + ex.Message, "エラー",
                     MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
+
+            // 2b. Tháng chưa có dữ liệu trong DB -> tự chèn sẵn Thứ 7 / Chủ nhật / ngày lễ
+            SeedDefaultWeekends(y, m, hasDbRowsInMonth);
 
             // 3. Đổ số ngày lên Label
             int currentDay = 1;
@@ -117,6 +124,51 @@ namespace tsuukan_v2.Form
             RefreshCalendarColors();
         }
 
+        private HashSet<string> LoadHolidaysFromIni(int y)
+        {
+            var result = new HashSet<string>();
+            try
+            {
+                string holidayPath = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "ini", "holiday.txt");
+                if (!File.Exists(holidayPath)) return result;
+
+                foreach (string line in File.ReadAllLines(holidayPath, Encoding.GetEncoding("Shift_JIS")))
+                {
+                    string s = line.Trim().Replace('-', '/');
+                    if (s.StartsWith(y + "/"))
+                        result.Add(s);
+                }
+            }
+            catch
+            {
+                // Bỏ qua nếu không có file hoặc lỗi đọc, vẫn tự chèn Chủ nhật/Thứ 7
+            }
+            return result;
+        }
+
+        private void SeedDefaultWeekends(int y, int m, bool hasDbRowsInMonth)
+        {
+            if (hasDbRowsInMonth) return;
+
+            HashSet<string> holidays = LoadHolidaysFromIni(y);
+            int totalDays = DateTime.DaysInMonth(y, m);
+
+            for (int d = 1; d <= totalDays; d++)
+            {
+                DateTime dt = new DateTime(y, m, d);
+                string key = dt.ToString("yyyy/MM/dd");
+
+                if (dt.DayOfWeek == DayOfWeek.Sunday || holidays.Contains(key))
+                {
+                    monthPatterns[key] = "0";
+                }
+                else if (dt.DayOfWeek == DayOfWeek.Saturday)
+                {
+                    monthPatterns[key] = "2";
+                }
+            }
+        }
+
         private string FormatLineWithBiko(string dateKey, string biko)
         {
             string cleanBiko = (biko ?? string.Empty).Trim();
@@ -127,9 +179,9 @@ namespace tsuukan_v2.Form
         {
             if (rtb == null) return;
 
-            rtb.DetectUrls = false; // tránh tự tô màu xanh kiểu link
-            rtb.LanguageOption = RichTextBoxLanguageOptions.UIFonts; // hạn chế đổi font ngầm khi gõ/IME
-            rtb.Font = new Font("MS Gothic", 10f, FontStyle.Regular); // hoặc Meiryo / Consolas tùy form
+            rtb.DetectUrls = false;
+            rtb.LanguageOption = RichTextBoxLanguageOptions.UIFonts;
+            rtb.Font = new Font("MS Gothic", 10f, FontStyle.Regular);
             rtb.ForeColor = Color.Black;
         }
 
@@ -140,7 +192,6 @@ namespace tsuukan_v2.Form
             int start = rtb.SelectionStart;
             int len = rtb.SelectionLength;
 
-            // Ép toàn bộ văn bản về đúng Font & màu của control
             rtb.SelectAll();
             rtb.SelectionFont = rtb.Font;
             rtb.SelectionColor = rtb.ForeColor;
@@ -168,6 +219,9 @@ namespace tsuukan_v2.Form
 
                 nichishuku.Text = string.Join(Environment.NewLine, holidays);
                 doyobi.Text = string.Join(Environment.NewLine, saturdays);
+
+                ForceUniformStyle(nichishuku);
+                ForceUniformStyle(doyobi);
             }
             finally
             {
@@ -175,7 +229,7 @@ namespace tsuukan_v2.Form
             }
         }
 
-        // richTextBox2: cột 日/祝日 -> pattern "0", chữ đỏ trên lịch
+        // nichishuku: cột 日/祝日 -> pattern "0", chữ đỏ trên lịch
         private void richTextBox2_TextChanged(object sender, EventArgs e)
         {
             if (isSyncing) return;
@@ -193,7 +247,7 @@ namespace tsuukan_v2.Form
             ApplyTextBoxToPattern(nichishuku, "0", allowErrors: true);
         }
 
-        // richTextBox1: cột 土曜日 -> pattern "2"
+        // doyobi: cột 土曜日 -> pattern "2"
         private void richTextBox1_TextChanged(object sender, EventArgs e)
         {
             if (isSyncing) return;
@@ -218,7 +272,6 @@ namespace tsuukan_v2.Form
             if (!allowErrors && errors.Count > 0)
                 return;
 
-            // Trả các ngày từng mang pattern này nhưng đã bị xóa khỏi ô về "1" và xóa biko
             foreach (var key in monthPatterns.Keys.ToList())
             {
                 if (monthPatterns[key] == targetPattern && !parsed.ContainsKey(key))
@@ -228,7 +281,6 @@ namespace tsuukan_v2.Form
                 }
             }
 
-            // Gán pattern + biko mới cho các ngày hợp lệ đang có trong ô
             foreach (var kv in parsed)
             {
                 if (monthPatterns.ContainsKey(kv.Key))
@@ -262,7 +314,7 @@ namespace tsuukan_v2.Form
 
                 string biko = string.Empty;
                 string datePart = line;
-                // sai ngoặc thì bỏ
+
                 int openIdx = line.IndexOfAny(new[] { '(', '（' });
                 if (openIdx >= 0)
                 {
@@ -274,12 +326,10 @@ namespace tsuukan_v2.Form
                 }
 
                 string normalizedDate = datePart.Replace('-', '/');
-                // nếu ai nhập ngày không có thì check nó 29/02/2027, không có thì cấm lưu và báo lỗi
-                // Cho phép nhập tắt MM/dd -> ghép năm hiện tại để kiểm tra
+
                 if (normalizedDate.Length <= 5 && normalizedDate.Contains("/"))
                     normalizedDate = string.Format("{0:D4}/{1}", year, normalizedDate);
 
-                // Chuẩn hóa M/d hoặc yyyy/M/d nếu người dùng gõ thiếu số 0 đầu
                 DateTime dt;
                 bool validFormat = DateTime.TryParseExact(
                     normalizedDate,
@@ -287,12 +337,13 @@ namespace tsuukan_v2.Form
                     CultureInfo.InvariantCulture,
                     DateTimeStyles.None,
                     out dt);
+
                 if (!validFormat)
                 {
                     errors.Add($"[{boxLabel}] {i + 1}行目: \"{datePart}\" は存在しない日付です（例: {year}/{month:D2}/01）。");
                     continue;
                 }
-                //check lịch xem bắt buộc đúng năm đúng tháng không thì báo lỗi
+
                 if (dt.Year != year || dt.Month != month)
                 {
                     errors.Add($"[{boxLabel}] {i + 1}行目: \"{dt:yyyy/MM/dd}\" は表示中の年月（{year}/{month:D2}）と異なります。");
@@ -300,6 +351,13 @@ namespace tsuukan_v2.Form
                 }
 
                 string key = dt.ToString("yyyy/MM/dd");
+
+                // Ô Thứ 7 chỉ nhận ngày là Thứ 7; ô 日/祝日 không giới hạn thứ
+                if (targetPattern == "2" && dt.DayOfWeek != DayOfWeek.Saturday)
+                {
+                    errors.Add($"[{boxLabel}] {i + 1}行目: \"{key}\" は土曜日ではありません。");
+                    continue;
+                }
 
                 if (parsed.ContainsKey(key))
                 {
@@ -324,11 +382,10 @@ namespace tsuukan_v2.Form
             allErrors.AddRange(err2);
             allErrors.AddRange(err1);
 
-            // Kiểm tra trùng ngày giữa 2 ô (VD: 2027/01/09 là Thứ 7 nhưng lại nhập cả ở 日/祝日)
             var overlap = holidays.Keys.Intersect(saturdays.Keys).OrderBy(x => x).ToList();
             foreach (var dupDate in overlap)
             {
-                allErrors.Add($"Ngày {dupDate} bị trùng ở cả 日/祝日 và 土曜日.");
+                allErrors.Add($"日付 {dupDate} が「日/祝日」と「土曜日」の両方で重複しています。");
             }
 
             if (allErrors.Count > 0)
@@ -382,7 +439,6 @@ namespace tsuukan_v2.Form
 
             try
             {
-                // Reset tháng về mặc định "1" & biko rỗng trước khi áp dụng dữ liệu đã validate
                 foreach (var key in monthPatterns.Keys.ToList())
                 {
                     monthPatterns[key] = "1";
@@ -425,7 +481,6 @@ namespace tsuukan_v2.Form
                         throw new Exception("保存に失敗しました: " + calDate);
                 }
 
-                // Chuẩn hóa lại format hiển thị trên cả 2 RichTextBox cho khớp hoàn toàn
                 SyncTextBoxesFromPatterns();
                 RefreshCalendarColors();
 
@@ -438,8 +493,6 @@ namespace tsuukan_v2.Form
                     MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
-
-
 
         private void btnPrev_Click(object sender, EventArgs e)
         {

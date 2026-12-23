@@ -49,10 +49,10 @@ namespace tsuukan_v2.Form
         {
             data = null;
 
-            string id = txt_tantoid.Text.Trim();
-            string name = txt_tantomei.Text.Trim();
-            string scoreText = txt_score.Text.Trim();
-            string biko = txt_biko.Text.Trim();
+            string id = txt_tantoid.Text.Trim(); //9999
+            string name = txt_tantomei.Text.Trim();  //""
+            string scoreText = txt_score.Text.Trim(); //0
+            string biko = txt_biko.Text.Trim(); //null
 
             if (string.IsNullOrEmpty(id) || string.IsNullOrEmpty(name))
             {
