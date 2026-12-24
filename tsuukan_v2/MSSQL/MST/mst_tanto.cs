@@ -121,7 +121,32 @@ namespace tsuukan_v2.MSSQL.MST
 
             return SQLServer.Instance.ExecuteNonQuery(query.ToString(), prm);
         }
+        // Cập nhật cả khóa tnt_dayOfWeek + tnt_youbi theo oldDayOfWeek
+        public static int UpdateTantoWithDay(string oldDayOfWeek, OBJ.mst_tanto data)
+        {
+            var query = new StringBuilder();
+            query.AppendLine("UPDATE mst_tanto");
+            query.Append(" SET tnt_dayOfWeek = @new_dayOfWeek");
+            query.Append(", tnt_youbi = @tnt_youbi");
+            query.Append(", tnt_tanto1 = @tnt_tanto1");
+            query.Append(", tnt_tanto2 = @tnt_tanto2");
+            query.Append(", tnt_mp3 = @tnt_mp3");
+            query.AppendLine(", tnt_biko = @tnt_biko");
+            query.AppendLine(" WHERE tnt_dayOfWeek = @old_dayOfWeek");
 
+            var prm = new[]
+            {
+                new SmtLib.DataBaseObjects.SqlParameter("@new_dayOfWeek", data.tnt_dayOfWeek ?? string.Empty),
+                new SmtLib.DataBaseObjects.SqlParameter("@tnt_youbi", data.tnt_youbi ?? string.Empty),
+                new SmtLib.DataBaseObjects.SqlParameter("@tnt_tanto1", string.IsNullOrEmpty(data.tnt_tanto1) ? (object)DBNull.Value : data.tnt_tanto1),
+                new SmtLib.DataBaseObjects.SqlParameter("@tnt_tanto2", string.IsNullOrEmpty(data.tnt_tanto2) ? (object)DBNull.Value : data.tnt_tanto2),
+                new SmtLib.DataBaseObjects.SqlParameter("@tnt_mp3", string.IsNullOrEmpty(data.tnt_mp3) ? (object)DBNull.Value : data.tnt_mp3),
+                new SmtLib.DataBaseObjects.SqlParameter("@tnt_biko", string.IsNullOrEmpty(data.tnt_biko) ? (object)DBNull.Value : data.tnt_biko),
+                new SmtLib.DataBaseObjects.SqlParameter("@old_dayOfWeek", oldDayOfWeek ?? string.Empty)
+            };
+
+            return SQLServer.Instance.ExecuteNonQuery(query.ToString(), prm);
+        }
         // [BỔ SUNG] Xóa theo khóa chính tnt_dayOfWeek.
         public static int DeleteTanto(string tnt_dayOfWeek)
         {

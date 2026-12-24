@@ -95,6 +95,27 @@ namespace tsuukan_v2.MSSQL.MST
 
             return SQLServer.Instance.ExecuteNonQuery(query.ToString(), prm);
         }
+        public static int UpdatePersonWithId(string oldPsnId, OBJ.mst_person data)
+        {
+            var query = new StringBuilder();
+            query.AppendLine("UPDATE mst_person");
+            query.Append(" SET psn_ID = @new_psn_ID");
+            query.Append(", psn_name = @psn_name");
+            query.Append(", psn_score = @psn_score");
+            query.AppendLine(", psn_biko = @psn_biko");
+            query.AppendLine(" WHERE psn_ID = @old_psn_ID");
+
+            var prm = new[]
+            {
+                new SmtLib.DataBaseObjects.SqlParameter("@new_psn_ID", data.psn_ID ?? string.Empty),
+                new SmtLib.DataBaseObjects.SqlParameter("@psn_name", data.psn_name ?? string.Empty),
+                new SmtLib.DataBaseObjects.SqlParameter("@psn_score", data.psn_score),
+                new SmtLib.DataBaseObjects.SqlParameter("@psn_biko", string.IsNullOrEmpty(data.psn_biko) ? (object)DBNull.Value : data.psn_biko),
+                new SmtLib.DataBaseObjects.SqlParameter("@old_psn_ID", oldPsnId ?? string.Empty)
+            };
+
+            return SQLServer.Instance.ExecuteNonQuery(query.ToString(), prm);
+        }
 
         public static int DeletePerson(string psn_ID)
         {

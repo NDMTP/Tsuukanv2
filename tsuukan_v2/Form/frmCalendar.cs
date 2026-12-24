@@ -413,7 +413,7 @@ namespace tsuukan_v2.Form
                 }
                 else if (p == "2")
                 {
-                    lbl.BackColor = Color.FromArgb(250, 236, 199);
+                    lbl.BackColor = Color.FromArgb(233, 246, 254);
                     lbl.ForeColor = Color.Black;
                 }
                 else

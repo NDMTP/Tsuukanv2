@@ -23,7 +23,7 @@ namespace tsuukan_v2
 
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new frmCalendar());
+            Application.Run(new frmtanto());
         }
     }
 }

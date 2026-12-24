@@ -98,9 +98,9 @@ namespace tsuukan_v2.Form
             this.doyobi = new System.Windows.Forms.RichTextBox();
             this.labelBox54 = new CtrlLib.MyControls.LabelBox();
             this.panel7 = new System.Windows.Forms.Panel();
+            this.btn_close = new CtrlLib.MyControls.BaseButton();
             this.label2 = new CtrlLib.MyControls.Label();
             this.baseButton1 = new CtrlLib.MyControls.BaseButton();
-            this.btn_close = new CtrlLib.MyControls.BaseButton();
             this.pnHeader.SuspendLayout();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
@@ -209,10 +209,10 @@ namespace tsuukan_v2.Form
             // 
             // labelBox52
             // 
-            this.labelBox52.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(254)))), ((int)(((byte)(241)))), ((int)(((byte)(199)))));
+            this.labelBox52.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(233)))), ((int)(((byte)(246)))), ((int)(((byte)(254)))));
             this.labelBox52.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.labelBox52.Font = new System.Drawing.Font("MS Gothic", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
-            this.labelBox52.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(167)))), ((int)(((byte)(113)))), ((int)(((byte)(53)))));
+            this.labelBox52.ForeColor = System.Drawing.Color.MidnightBlue;
             this.labelBox52.Location = new System.Drawing.Point(375, 455);
             this.labelBox52.Name = "labelBox52";
             this.labelBox52.Size = new System.Drawing.Size(120, 38);
@@ -727,10 +727,10 @@ namespace tsuukan_v2.Form
             // 
             // labelBox14
             // 
-            this.labelBox14.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(244)))), ((int)(((byte)(249)))));
+            this.labelBox14.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(233)))), ((int)(((byte)(246)))), ((int)(((byte)(254)))));
             this.labelBox14.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.labelBox14.Font = new System.Drawing.Font("MS Gothic", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
-            this.labelBox14.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(167)))), ((int)(((byte)(113)))), ((int)(((byte)(53)))));
+            this.labelBox14.ForeColor = System.Drawing.Color.MidnightBlue;
             this.labelBox14.Location = new System.Drawing.Point(433, 1);
             this.labelBox14.Name = "labelBox14";
             this.labelBox14.Size = new System.Drawing.Size(72, 36);
@@ -800,10 +800,11 @@ namespace tsuukan_v2.Form
             // 
             // labelBox8
             // 
-            this.labelBox8.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(244)))), ((int)(((byte)(249)))));
+            this.labelBox8.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(252)))), ((int)(((byte)(228)))), ((int)(((byte)(228)))));
             this.labelBox8.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.labelBox8.CausesValidation = false;
             this.labelBox8.Font = new System.Drawing.Font("MS Gothic", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
-            this.labelBox8.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(199)))), ((int)(((byte)(113)))), ((int)(((byte)(114)))));
+            this.labelBox8.ForeColor = System.Drawing.Color.Red;
             this.labelBox8.Location = new System.Drawing.Point(1, 1);
             this.labelBox8.Name = "labelBox8";
             this.labelBox8.Size = new System.Drawing.Size(72, 36);
@@ -968,10 +969,10 @@ namespace tsuukan_v2.Form
             // 
             // labelBox54
             // 
-            this.labelBox54.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(254)))), ((int)(((byte)(241)))), ((int)(((byte)(199)))));
+            this.labelBox54.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(233)))), ((int)(((byte)(246)))), ((int)(((byte)(254)))));
             this.labelBox54.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.labelBox54.Font = new System.Drawing.Font("MS Gothic", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
-            this.labelBox54.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(167)))), ((int)(((byte)(113)))), ((int)(((byte)(53)))));
+            this.labelBox54.ForeColor = System.Drawing.Color.MidnightBlue;
             this.labelBox54.Location = new System.Drawing.Point(13, 11);
             this.labelBox54.Name = "labelBox54";
             this.labelBox54.Size = new System.Drawing.Size(209, 40);
@@ -989,6 +990,20 @@ namespace tsuukan_v2.Form
             this.panel7.Name = "panel7";
             this.panel7.Size = new System.Drawing.Size(492, 107);
             this.panel7.TabIndex = 13;
+            // 
+            // btn_close
+            // 
+            this.btn_close.BackColor = System.Drawing.Color.White;
+            this.btn_close.Caption = null;
+            this.btn_close.Font = new System.Drawing.Font("MS UI Gothic", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
+            this.btn_close.ForeColor = System.Drawing.Color.Black;
+            this.btn_close.Location = new System.Drawing.Point(189, 53);
+            this.btn_close.Name = "btn_close";
+            this.btn_close.Size = new System.Drawing.Size(139, 47);
+            this.btn_close.TabIndex = 2;
+            this.btn_close.Text = "➜] 閉じる";
+            this.btn_close.UseVisualStyleBackColor = false;
+            this.btn_close.Click += new System.EventHandler(this.btn_close_Click);
             // 
             // label2
             // 
@@ -1013,20 +1028,6 @@ namespace tsuukan_v2.Form
             this.baseButton1.Text = "保存";
             this.baseButton1.UseVisualStyleBackColor = false;
             this.baseButton1.Click += new System.EventHandler(this.btnSave_Click);
-            // 
-            // btn_close
-            // 
-            this.btn_close.BackColor = System.Drawing.Color.White;
-            this.btn_close.Caption = null;
-            this.btn_close.Font = new System.Drawing.Font("MS UI Gothic", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
-            this.btn_close.ForeColor = System.Drawing.Color.Black;
-            this.btn_close.Location = new System.Drawing.Point(189, 53);
-            this.btn_close.Name = "btn_close";
-            this.btn_close.Size = new System.Drawing.Size(139, 47);
-            this.btn_close.TabIndex = 2;
-            this.btn_close.Text = "➜] 閉じる";
-            this.btn_close.UseVisualStyleBackColor = false;
-            this.btn_close.Click += new System.EventHandler(this.btn_close_Click);
             // 
             // frmCalendar
             // 
