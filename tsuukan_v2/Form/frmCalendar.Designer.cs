@@ -36,9 +36,9 @@ namespace tsuukan_v2.Form
             this.btnNext = new CtrlLib.MyControls.BaseButton();
             this.btnPrev = new CtrlLib.MyControls.BaseButton();
             this.panel2 = new System.Windows.Forms.Panel();
-            this.labelBox52 = new CtrlLib.MyControls.LabelBox();
-            this.labelBox51 = new CtrlLib.MyControls.LabelBox();
-            this.labelBox50 = new CtrlLib.MyControls.LabelBox();
+            this.土曜日 = new CtrlLib.MyControls.LabelBox();
+            this.祝日 = new CtrlLib.MyControls.LabelBox();
+            this.平日 = new CtrlLib.MyControls.LabelBox();
             this.panel3 = new System.Windows.Forms.Panel();
             this.lb_56 = new CtrlLib.MyControls.LabelBox();
             this.lb_55 = new CtrlLib.MyControls.LabelBox();
@@ -95,12 +95,13 @@ namespace tsuukan_v2.Form
             this.nichishuku = new System.Windows.Forms.RichTextBox();
             this.labelBox53 = new CtrlLib.MyControls.LabelBox();
             this.panel5 = new System.Windows.Forms.Panel();
-            this.doyobi = new System.Windows.Forms.RichTextBox();
+            this.rtbLastWorkday = new System.Windows.Forms.RichTextBox();
             this.labelBox54 = new CtrlLib.MyControls.LabelBox();
             this.panel7 = new System.Windows.Forms.Panel();
             this.btn_close = new CtrlLib.MyControls.BaseButton();
             this.label2 = new CtrlLib.MyControls.Label();
             this.baseButton1 = new CtrlLib.MyControls.BaseButton();
+            this.最終出勤日 = new CtrlLib.MyControls.LabelBox();
             this.pnHeader.SuspendLayout();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
@@ -114,6 +115,11 @@ namespace tsuukan_v2.Form
             // pnHeader
             // 
             this.pnHeader.Size = new System.Drawing.Size(1069, 45);
+            // 
+            // lblScreenName
+            // 
+            this.lblScreenName.Size = new System.Drawing.Size(184, 33);
+            this.lblScreenName.Text = "カレンダー設定";
             // 
             // ucFunction1
             // 
@@ -156,6 +162,7 @@ namespace tsuukan_v2.Form
             this.lb_month.Name = "lb_month";
             this.lb_month.Size = new System.Drawing.Size(65, 40);
             this.lb_month.TabIndex = 3;
+            this.lb_month.TabStop = false;
             this.lb_month.Text = "1月";
             this.lb_month.UseVisualStyleBackColor = true;
             // 
@@ -168,6 +175,7 @@ namespace tsuukan_v2.Form
             this.lb_year.Name = "lb_year";
             this.lb_year.Size = new System.Drawing.Size(102, 40);
             this.lb_year.TabIndex = 2;
+            this.lb_year.TabStop = false;
             this.lb_year.Text = "2027年";
             this.lb_year.UseVisualStyleBackColor = true;
             // 
@@ -198,52 +206,53 @@ namespace tsuukan_v2.Form
             // panel2
             // 
             this.panel2.BackColor = System.Drawing.Color.White;
-            this.panel2.Controls.Add(this.labelBox52);
-            this.panel2.Controls.Add(this.labelBox51);
-            this.panel2.Controls.Add(this.labelBox50);
+            this.panel2.Controls.Add(this.最終出勤日);
+            this.panel2.Controls.Add(this.土曜日);
+            this.panel2.Controls.Add(this.祝日);
+            this.panel2.Controls.Add(this.平日);
             this.panel2.Controls.Add(this.panel3);
             this.panel2.Location = new System.Drawing.Point(12, 122);
             this.panel2.Name = "panel2";
             this.panel2.Size = new System.Drawing.Size(538, 512);
             this.panel2.TabIndex = 10;
             // 
-            // labelBox52
+            // 土曜日
             // 
-            this.labelBox52.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(233)))), ((int)(((byte)(246)))), ((int)(((byte)(254)))));
-            this.labelBox52.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.labelBox52.Font = new System.Drawing.Font("MS Gothic", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
-            this.labelBox52.ForeColor = System.Drawing.Color.MidnightBlue;
-            this.labelBox52.Location = new System.Drawing.Point(375, 455);
-            this.labelBox52.Name = "labelBox52";
-            this.labelBox52.Size = new System.Drawing.Size(120, 38);
-            this.labelBox52.TabIndex = 3;
-            this.labelBox52.Text = "土曜日";
-            this.labelBox52.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.土曜日.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(233)))), ((int)(((byte)(246)))), ((int)(((byte)(254)))));
+            this.土曜日.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.土曜日.Font = new System.Drawing.Font("MS Gothic", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
+            this.土曜日.ForeColor = System.Drawing.Color.MidnightBlue;
+            this.土曜日.Location = new System.Drawing.Point(271, 455);
+            this.土曜日.Name = "土曜日";
+            this.土曜日.Size = new System.Drawing.Size(120, 38);
+            this.土曜日.TabIndex = 3;
+            this.土曜日.Text = "土曜日";
+            this.土曜日.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
-            // labelBox51
+            // 祝日
             // 
-            this.labelBox51.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(227)))), ((int)(((byte)(226)))));
-            this.labelBox51.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.labelBox51.Font = new System.Drawing.Font("MS Gothic", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
-            this.labelBox51.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(149)))), ((int)(((byte)(46)))), ((int)(((byte)(47)))));
-            this.labelBox51.Location = new System.Drawing.Point(209, 455);
-            this.labelBox51.Name = "labelBox51";
-            this.labelBox51.Size = new System.Drawing.Size(120, 38);
-            this.labelBox51.TabIndex = 2;
-            this.labelBox51.Text = "日/祝日";
-            this.labelBox51.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.祝日.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(227)))), ((int)(((byte)(226)))));
+            this.祝日.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.祝日.Font = new System.Drawing.Font("MS Gothic", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
+            this.祝日.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(149)))), ((int)(((byte)(46)))), ((int)(((byte)(47)))));
+            this.祝日.Location = new System.Drawing.Point(143, 455);
+            this.祝日.Name = "祝日";
+            this.祝日.Size = new System.Drawing.Size(120, 38);
+            this.祝日.TabIndex = 2;
+            this.祝日.Text = "日/祝日";
+            this.祝日.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
-            // labelBox50
+            // 平日
             // 
-            this.labelBox50.BackColor = System.Drawing.Color.White;
-            this.labelBox50.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.labelBox50.Font = new System.Drawing.Font("MS Gothic", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
-            this.labelBox50.Location = new System.Drawing.Point(39, 455);
-            this.labelBox50.Name = "labelBox50";
-            this.labelBox50.Size = new System.Drawing.Size(120, 38);
-            this.labelBox50.TabIndex = 1;
-            this.labelBox50.Text = "平日";
-            this.labelBox50.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.平日.BackColor = System.Drawing.Color.White;
+            this.平日.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.平日.Font = new System.Drawing.Font("MS Gothic", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
+            this.平日.Location = new System.Drawing.Point(15, 455);
+            this.平日.Name = "平日";
+            this.平日.Size = new System.Drawing.Size(120, 38);
+            this.平日.TabIndex = 1;
+            this.平日.Text = "平日";
+            this.平日.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // panel3
             // 
@@ -740,7 +749,7 @@ namespace tsuukan_v2.Form
             // 
             // labelBox13
             // 
-            this.labelBox13.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(244)))), ((int)(((byte)(249)))));
+            this.labelBox13.BackColor = System.Drawing.Color.White;
             this.labelBox13.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.labelBox13.Font = new System.Drawing.Font("MS Gothic", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
             this.labelBox13.Location = new System.Drawing.Point(361, 1);
@@ -752,7 +761,7 @@ namespace tsuukan_v2.Form
             // 
             // labelBox12
             // 
-            this.labelBox12.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(244)))), ((int)(((byte)(249)))));
+            this.labelBox12.BackColor = System.Drawing.Color.White;
             this.labelBox12.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.labelBox12.Font = new System.Drawing.Font("MS Gothic", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
             this.labelBox12.Location = new System.Drawing.Point(289, 1);
@@ -764,7 +773,7 @@ namespace tsuukan_v2.Form
             // 
             // labelBox11
             // 
-            this.labelBox11.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(244)))), ((int)(((byte)(249)))));
+            this.labelBox11.BackColor = System.Drawing.Color.White;
             this.labelBox11.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.labelBox11.Font = new System.Drawing.Font("MS Gothic", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
             this.labelBox11.Location = new System.Drawing.Point(217, 1);
@@ -776,7 +785,7 @@ namespace tsuukan_v2.Form
             // 
             // labelBox10
             // 
-            this.labelBox10.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(244)))), ((int)(((byte)(249)))));
+            this.labelBox10.BackColor = System.Drawing.Color.White;
             this.labelBox10.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.labelBox10.Font = new System.Drawing.Font("MS Gothic", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
             this.labelBox10.Location = new System.Drawing.Point(145, 1);
@@ -788,7 +797,7 @@ namespace tsuukan_v2.Form
             // 
             // labelBox9
             // 
-            this.labelBox9.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(244)))), ((int)(((byte)(249)))));
+            this.labelBox9.BackColor = System.Drawing.Color.White;
             this.labelBox9.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.labelBox9.Font = new System.Drawing.Font("MS Gothic", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
             this.labelBox9.Location = new System.Drawing.Point(73, 1);
@@ -931,7 +940,7 @@ namespace tsuukan_v2.Form
             this.nichishuku.Location = new System.Drawing.Point(13, 70);
             this.nichishuku.Name = "nichishuku";
             this.nichishuku.Size = new System.Drawing.Size(209, 392);
-            this.nichishuku.TabIndex = 7;
+            this.nichishuku.TabIndex = 3;
             this.nichishuku.Text = "";
             this.nichishuku.TextChanged += new System.EventHandler(this.richTextBox2_TextChanged);
             // 
@@ -945,31 +954,31 @@ namespace tsuukan_v2.Form
             this.labelBox53.Name = "labelBox53";
             this.labelBox53.Size = new System.Drawing.Size(209, 40);
             this.labelBox53.TabIndex = 3;
-            this.labelBox53.Text = "日/祝日";
+            this.labelBox53.Text = "祝日";
             this.labelBox53.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // panel5
             // 
             this.panel5.BackColor = System.Drawing.Color.White;
-            this.panel5.Controls.Add(this.doyobi);
+            this.panel5.Controls.Add(this.rtbLastWorkday);
             this.panel5.Controls.Add(this.labelBox54);
             this.panel5.Location = new System.Drawing.Point(815, 51);
             this.panel5.Name = "panel5";
             this.panel5.Size = new System.Drawing.Size(233, 476);
             this.panel5.TabIndex = 12;
             // 
-            // doyobi
+            // rtbLastWorkday
             // 
-            this.doyobi.Location = new System.Drawing.Point(13, 70);
-            this.doyobi.Name = "doyobi";
-            this.doyobi.Size = new System.Drawing.Size(217, 392);
-            this.doyobi.TabIndex = 6;
-            this.doyobi.Text = "";
-            this.doyobi.TextChanged += new System.EventHandler(this.richTextBox1_TextChanged);
+            this.rtbLastWorkday.Location = new System.Drawing.Point(13, 70);
+            this.rtbLastWorkday.Name = "rtbLastWorkday";
+            this.rtbLastWorkday.Size = new System.Drawing.Size(217, 392);
+            this.rtbLastWorkday.TabIndex = 4;
+            this.rtbLastWorkday.Text = "";
+            this.rtbLastWorkday.TextChanged += new System.EventHandler(this.richTextBox1_TextChanged);
             // 
             // labelBox54
             // 
-            this.labelBox54.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(233)))), ((int)(((byte)(246)))), ((int)(((byte)(254)))));
+            this.labelBox54.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(248)))), ((int)(((byte)(214)))));
             this.labelBox54.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.labelBox54.Font = new System.Drawing.Font("MS Gothic", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
             this.labelBox54.ForeColor = System.Drawing.Color.MidnightBlue;
@@ -977,7 +986,7 @@ namespace tsuukan_v2.Form
             this.labelBox54.Name = "labelBox54";
             this.labelBox54.Size = new System.Drawing.Size(209, 40);
             this.labelBox54.TabIndex = 5;
-            this.labelBox54.Text = "土曜日";
+            this.labelBox54.Text = "最終出勤日";
             this.labelBox54.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // panel7
@@ -1000,7 +1009,7 @@ namespace tsuukan_v2.Form
             this.btn_close.Location = new System.Drawing.Point(189, 53);
             this.btn_close.Name = "btn_close";
             this.btn_close.Size = new System.Drawing.Size(139, 47);
-            this.btn_close.TabIndex = 2;
+            this.btn_close.TabIndex = 5;
             this.btn_close.Text = "➜] 閉じる";
             this.btn_close.UseVisualStyleBackColor = false;
             this.btn_close.Click += new System.EventHandler(this.btn_close_Click);
@@ -1024,10 +1033,23 @@ namespace tsuukan_v2.Form
             this.baseButton1.Location = new System.Drawing.Point(334, 53);
             this.baseButton1.Name = "baseButton1";
             this.baseButton1.Size = new System.Drawing.Size(139, 47);
-            this.baseButton1.TabIndex = 0;
+            this.baseButton1.TabIndex = 6;
             this.baseButton1.Text = "保存";
             this.baseButton1.UseVisualStyleBackColor = false;
             this.baseButton1.Click += new System.EventHandler(this.btnSave_Click);
+            // 
+            // 最終出勤日
+            // 
+            this.最終出勤日.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(248)))), ((int)(((byte)(214)))));
+            this.最終出勤日.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.最終出勤日.Font = new System.Drawing.Font("MS Gothic", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(128)));
+            this.最終出勤日.ForeColor = System.Drawing.Color.Black;
+            this.最終出勤日.Location = new System.Drawing.Point(399, 455);
+            this.最終出勤日.Name = "最終出勤日";
+            this.最終出勤日.Size = new System.Drawing.Size(120, 38);
+            this.最終出勤日.TabIndex = 4;
+            this.最終出勤日.Text = "最終出勤日";
+            this.最終出勤日.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // frmCalendar
             // 
@@ -1075,9 +1097,9 @@ namespace tsuukan_v2.Form
         private CtrlLib.MyControls.BaseButton btnNext;
         private CtrlLib.MyControls.BaseButton btnPrev;
         private System.Windows.Forms.Panel panel2;
-        private CtrlLib.MyControls.LabelBox labelBox52;
-        private CtrlLib.MyControls.LabelBox labelBox51;
-        private CtrlLib.MyControls.LabelBox labelBox50;
+        private CtrlLib.MyControls.LabelBox 土曜日;
+        private CtrlLib.MyControls.LabelBox 祝日;
+        private CtrlLib.MyControls.LabelBox 平日;
         private System.Windows.Forms.Panel panel3;
         private CtrlLib.MyControls.LabelBox lb_56;
         private CtrlLib.MyControls.LabelBox lb_55;
@@ -1134,11 +1156,12 @@ namespace tsuukan_v2.Form
         private System.Windows.Forms.RichTextBox nichishuku;
         private CtrlLib.MyControls.LabelBox labelBox53;
         private System.Windows.Forms.Panel panel5;
-        private System.Windows.Forms.RichTextBox doyobi;
+        private System.Windows.Forms.RichTextBox rtbLastWorkday;
         private CtrlLib.MyControls.LabelBox labelBox54;
         private System.Windows.Forms.Panel panel7;
         private CtrlLib.MyControls.BaseButton baseButton1;
         private CtrlLib.MyControls.Label label2;
         private CtrlLib.MyControls.BaseButton btn_close;
+        private CtrlLib.MyControls.LabelBox 最終出勤日;
     }
 }

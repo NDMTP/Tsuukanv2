@@ -57,6 +57,11 @@ namespace tsuukan_v2.Form
             // 
             this.pnHeader.Size = new System.Drawing.Size(935, 45);
             // 
+            // lblScreenName
+            // 
+            this.lblScreenName.Size = new System.Drawing.Size(162, 33);
+            this.lblScreenName.Text = "■代理人設定";
+            // 
             // ucFunction1
             // 
             this.ucFunction1.Location = new System.Drawing.Point(0, 570);

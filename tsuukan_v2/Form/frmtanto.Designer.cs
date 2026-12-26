@@ -31,7 +31,6 @@ namespace tsuukan_v2.Form
         {
             this.panel2 = new System.Windows.Forms.Panel();
             this.btn_close = new CtrlLib.MyControls.BaseButton();
-            this.btn_delele = new CtrlLib.MyControls.BaseButton();
             this.btn_update = new CtrlLib.MyControls.BaseButton();
             this.txt_biko = new CtrlLib.MyControls.BaseTextBox();
             this.txt_filename = new CtrlLib.MyControls.Label();
@@ -59,6 +58,11 @@ namespace tsuukan_v2.Form
             // 
             this.pnHeader.Size = new System.Drawing.Size(935, 45);
             // 
+            // lblScreenName
+            // 
+            this.lblScreenName.Size = new System.Drawing.Size(162, 33);
+            this.lblScreenName.Text = "■担当者設定";
+            // 
             // ucFunction1
             // 
             this.ucFunction1.Location = new System.Drawing.Point(0, 570);
@@ -69,7 +73,6 @@ namespace tsuukan_v2.Form
             this.panel2.BackColor = System.Drawing.Color.White;
             this.panel2.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
             this.panel2.Controls.Add(this.btn_close);
-            this.panel2.Controls.Add(this.btn_delele);
             this.panel2.Controls.Add(this.btn_update);
             this.panel2.Controls.Add(this.txt_biko);
             this.panel2.Controls.Add(this.txt_filename);
@@ -98,17 +101,6 @@ namespace tsuukan_v2.Form
             this.btn_close.Text = "➜] 閉じる";
             this.btn_close.UseVisualStyleBackColor = true;
             this.btn_close.Click += new System.EventHandler(this.btn_close_Click);
-            // 
-            // btn_delele
-            // 
-            this.btn_delele.Caption = null;
-            this.btn_delele.Location = new System.Drawing.Point(156, 168);
-            this.btn_delele.Name = "btn_delele";
-            this.btn_delele.Size = new System.Drawing.Size(137, 30);
-            this.btn_delele.TabIndex = 27;
-            this.btn_delele.Text = "🗑 削除 ";
-            this.btn_delele.UseVisualStyleBackColor = true;
-            this.btn_delele.Click += new System.EventHandler(this.btn_delete_Click);
             // 
             // btn_update
             // 
@@ -318,7 +310,6 @@ namespace tsuukan_v2.Form
 
         private System.Windows.Forms.Panel panel2;
         private CtrlLib.MyControls.BaseButton btn_close;
-        private CtrlLib.MyControls.BaseButton btn_delele;
         private CtrlLib.MyControls.BaseButton btn_update;
         private CtrlLib.MyControls.BaseTextBox txt_biko;
         private CtrlLib.MyControls.Label txt_filename;
